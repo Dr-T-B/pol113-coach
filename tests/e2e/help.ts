@@ -10,7 +10,7 @@ export async function begin(page: Page, when?: string) {
 export async function signIn(page: Page, email = 'her@example.com', password = PASSWORD) {
   await page.getByLabel('Email').fill(email); await page.getByLabel('Password', { exact: true }).fill(password);
   await page.getByRole('button', { name: 'Sign in' }).click();
-  await expect(page.locator('.cover')).toBeVisible();
+  await expect(page.locator(email.startsWith('parent') ? 'h1:text("Her progress")' : '.cover')).toBeVisible();
 }
 export const rows = async () => await (await fetch('http://localhost:4310/__rows')).json() as { kind: string; id: string; data: any; user_id: string }[];
 export const go = (page: Page, hash: string) => page.evaluate(h => { location.hash = '#/' + h; }, hash);

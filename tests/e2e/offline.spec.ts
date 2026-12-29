@@ -1,5 +1,5 @@
 import { expect, test } from '@playwright/test';
-import { begin, go, heading, rows } from './help';
+import { begin, go, heading, rows, signIn } from './help';
 
 test('aeroplane mode: everything in version 1 works after a cold start, then saves online later', async ({ page, context }) => {
   await begin(page, '2027-01-02T12:58:00Z');
@@ -18,6 +18,7 @@ test('aeroplane mode: everything in version 1 works after a cold start, then sav
     await go(page, `lab/${book === 'Begum' ? 'Q2-05' : 'Q1-05'}`); await page.getByRole('button', { name: 'Start 10 minutes' }).click();
     await page.getByLabel('Your answer in one sentence').fill(`${book} offline`); await page.getByLabel('Your points, in order').fill('One'); await page.getByRole('button', { name: /Show the notes/ }).click(); await expect(page.getByRole('heading', { name: 'The trap' })).toBeVisible();
   }
+  for (const [h, t] of [['lessons/LS14', 'Priority reading'], ['practice/DB-B-1', 'You decide'], ['reference', 'People'], ['find', 'Find It']]) { await go(page, h!); await expect(page.getByRole('heading', { name: new RegExp(t!) }).first()).toBeVisible(); }
   await go(page, 'clock/2027-01-02:3'); await page.getByRole('button', { name: 'Set the clock for 1:00pm' }).click();
   await page.clock.fastForward('45:00'); await expect(heading(page, 'Write')).toBeVisible();
   await page.clock.fastForward('50:00'); await expect(heading(page, 'Pens down')).toBeVisible();
@@ -31,4 +32,18 @@ test('aeroplane mode: everything in version 1 works after a cold start, then sav
   await context.setOffline(false); await fetch('http://localhost:4310/__cut?on=0'); await page.evaluate(() => dispatchEvent(new Event('online')));
   await expect.poll(async () => (await rows()).map(r => r.kind).filter((k, i, a) => a.indexOf(k) === i).sort(), { timeout: 15_000 }).toEqual(['attempt', 'card', 'clock', 'mark', 'sitting', 'step']);
   await expect(page.locator('.sync')).toHaveText('Saved');
+});
+
+test('a first visit never claims that a new version is ready', async ({ browser, contextOptions }) => {
+  for (let i = 0; i < 12; i++) {
+    await fetch('http://localhost:4310/__reset'); const c = await browser.newContext({ ...contextOptions, baseURL: 'http://localhost:4310' }), p = await c.newPage();
+    await p.goto('/'); await signIn(p); await p.waitForFunction(() => navigator.serviceWorker.ready.then(() => true)); await p.waitForTimeout(400);
+    await expect(p.getByText('A new version is ready')).toHaveCount(0); await c.close();
+  }
+});
+test('a real new version is offered, waits for her, and then takes over', async ({ page }) => {
+  await begin(page); await page.waitForFunction(() => navigator.serviceWorker.ready.then(() => true)); await page.reload(); await expect(page.locator('.cover')).toBeVisible();
+  await fetch('http://localhost:4310/__release'); await page.evaluate(() => navigator.serviceWorker.ready.then(r => r.update()).then(() => {}));
+  await page.getByRole('link', { name: 'A new version is ready' }).click(); await page.getByRole('button', { name: 'Update now' }).click();
+  await page.waitForTimeout(1500); await expect(page.getByRole('heading', { level: 1, name: 'About this app' })).toBeVisible(); await expect(page.getByRole('button', { name: 'Update now' })).toHaveCount(0);
 });

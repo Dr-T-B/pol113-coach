@@ -3,7 +3,7 @@ import { createClient, type Session } from '@supabase/supabase-js';
 import { disk } from './disk.ts';
 import { merge, type Remote } from './merge.ts';
 import { store } from './store.ts';
-import type { Pack } from './types.ts';
+import type { Pack, Progress } from './types.ts';
 
 const url = import.meta.env.VITE_SUPABASE_URL as string, publishable = import.meta.env.VITE_SUPABASE_PUBLISHABLE_KEY as string;
 export const supabase = createClient(url, publishable, { auth: { persistSession: true, autoRefreshToken: true, detectSessionInUrl: false } });
@@ -41,6 +41,12 @@ async function fetchPack(session: Session, has: string | null): Promise<Result> 
   await store.setAccount({ id: session.user.id, email: session.user.email ?? '', role: body.role });
   if (body.pack) await store.setPack(body.pack);
   return 'ok';
+}
+
+/** For the parent account: what she has finished, as dates and counts. */
+export async function fetchProgress(): Promise<Progress | 'offline' | 'trouble'> {
+  const { data, error, status } = await supabase.rpc('student_progress');
+  return error ? (status ? 'trouble' : 'offline') : data as Progress;
 }
 
 /** Sends her changes, then fetches changes from her other device. Safe to call at any time. */

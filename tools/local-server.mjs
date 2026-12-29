@@ -20,7 +20,7 @@ let db = await makeDatabase();
 const people = { 'her@example.com': HER, 'parent@example.com': PARENT, 'stranger@example.com': STRANGER };
 const PASSWORD = 'local-test-only';
 const tokens = new Map(), refresh = new Map();
-let tokenLife = 3600, down = false, cut = false, cuts = 0;
+let tokenLife = 3600, down = false, cut = false, cuts = 0, release = 0;
 const b64 = o => Buffer.from(JSON.stringify(o)).toString('base64url');
 const session = id => {
   const now = Math.floor(Date.now() / 1000), exp = now + tokenLife;
@@ -47,6 +47,8 @@ http.createServer(async (req, res) => {
     if (p === '/__cuts') return send(200, { cuts });
     if (down && (p.startsWith('/sb/') || p.startsWith('/api/'))) return send(503, { message: 'down' });
     if (p === '/__expire') { for (const t of tokens.values()) t.exp = 0; return send(200, { ok: true }); }
+    // Makes the offline worker look like a newer version, as a real release would.
+    if (p === '/__release') { release++; return send(200, { release }); }
     if (p === '/__rows') return send(200, (await db.query('select user_id, kind, id, data, updated_at from public.records order by kind, id')).rows);
     if (p === '/api/content') {
       const r = await content(new Request(origin + req.url, { headers: req.headers }));
@@ -65,6 +67,7 @@ http.createServer(async (req, res) => {
       const run = as(db, me);
       if (p.endsWith('/members')) return send(200, await run('select role from public.members'));
       if (p.endsWith('/rpc/save_records')) return send(200, await run('select * from public.save_records($1::jsonb)', [JSON.stringify(JSON.parse(text).items)]));
+      if (p.endsWith('/rpc/student_progress')) return send(200, (await run('select public.student_progress() as p'))[0].p);
       if (p.endsWith('/records')) {
         const since = (url.searchParams.get('server_at') ?? '').replace('gte.', '') || '1970-01-01';
         const from = Number(url.searchParams.get('offset') ?? 0), limit = Number(url.searchParams.get('limit') ?? 1000);
@@ -75,6 +78,7 @@ http.createServer(async (req, res) => {
     const file = path.join(root, p === '/' ? 'index.html' : path.normalize(p));
     let body, ext = path.extname(file);
     try { body = await readFile(file); } catch { body = await readFile(path.join(root, 'index.html')); ext = '.html'; }
+    if (p === '/sw.js' && release) body = body + `\n// release ${release}\n`;
     res.writeHead(200, { 'content-type': types[ext] ?? 'application/octet-stream', 'cache-control': 'no-store', ...live }); res.end(body);
   } catch (e) { send(/row-level|permission denied/.test(e.message) ? 403 : 500, { message: e.message }); }
 }).listen(port, () => console.log(`Local test server at ${origin}`));

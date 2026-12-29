@@ -13,6 +13,7 @@ const need = (ok, why) => { if (!ok) throw new Error(`build-pack: ${why}`); };
 
 // Lines in a question map that speak to the marker and not to her.
 export const MARKER_LINE = /^(Reward|Test the claim|Look for a real|The issue must|The question must|The doubt must)/;
+export const BRIEF_NOTE = 'The brief’s seed E5 could be read as a loss to Indian owners. ';
 const POSSIBLE = /^Possible line \d: /;
 
 // Headings in capitals are cut after seven words, exactly as in the approved Word packs, so that she can still find the place.
@@ -21,6 +22,10 @@ const heading = t => {
   if (t === t.toUpperCase()) { const w = t.split(/\s+/); t = w.slice(0, 7).join(' ') + (w.length > 7 ? ' …' : ''); }
   return /^(Early|Middle|Late)\b/.test(t) ? t[0].toLowerCase() + t.slice(1) : t;
 };
+
+// The start of a passage. It stops at the end of a sentence if there is one, as in the approved Word packs.
+const firstWords = t => { const m = /^(.{20,}?[.?!])(?: |$)/.exec(t); return m ? m[1] : `${t} …`; };
+const AUTHOR = { begum: 'Begum', tharoor: 'Tharoor' };
 
 export function buildPack() {
   const manifest = read('manifest.json');
@@ -54,6 +59,7 @@ export function buildPack() {
       if (s.url) step.url = s.url;
       if (s.cards) step.cards = s.cards;
       if (s.lesson) step.lesson = s.lesson;
+      if (s.items) step.items = s.items;
       if (s.type === 'plan') {
         const q = open.find(x => x.wording === s.question);
         need(q, `${d.date} plan step does not match an open question`);
@@ -115,6 +121,41 @@ export function buildPack() {
   for (const b of Object.values(books)) need(b.maps_after, 'argument maps have no timed essay to wait for');
 
   const band = id => marking.bands.find(b => b.id === id).name;
+
+  // --- Version 1.1: lessons, Find It, practice and reference
+  const standards = read('standards.json');
+  const lessonText = Object.fromEntries(programme.lesson_order.map(({ id, day }) => {
+    const l = lessonFile(id), t = l.student, note = programme.days.find(d => d.date === day).content_note;
+    need(t.recall.prompts.length === l.tutor.recall_answers.length && t.exit_check.questions.length === l.tutor.exit_answers.length, `${id} has a question without an answer`);
+    const sample = t.task.paragraphs_from && standards.find(s => s.id === t.task.paragraphs_from);
+    return [id, {
+      minutes: l.minutes, book: l.book, chapter: l.chapter, question: t.lesson_question,
+      content_note: note && l.chapter !== null && note.includes(`${AUTHOR[l.book]}’s Chapter ${l.chapter} `) ? note : null,
+      recall: { minutes: t.recall.minutes, intro: t.recall.intro, prompts: t.recall.prompts, answers: l.tutor.recall_answers.map(a => a.answer) },
+      reading: t.priority_reading ? { minutes: t.priority_reading.minutes, passages: t.priority_reading.passages.map(p => ({ ...p, section: heading(p.section) })), optional: t.priority_reading.optional ? { ...t.priority_reading.optional, section: heading(t.priority_reading.optional.section) } : null } : null,
+      example: t.worked_example ? { minutes: t.worked_example.minutes, title: t.worked_example.title, intro: t.worked_example.intro, header: t.worked_example.header, rows: t.worked_example.rows, after: t.worked_example.after } : null,
+      notes: t.notes, terms: t.key_terms,
+      task: { minutes: t.task.minutes, title: t.task.title, instructions: t.task.instructions, check: t.task_check,
+        // The three paragraphs carry no band here. Working out the bands is the task.
+        sample: sample ? { question: sample.question, paragraphs: t.task.paragraph_order.map(o => sample.paragraphs.find(p => p.standard === o).text) } : null },
+      exit: { minutes: t.exit_check.minutes, questions: t.exit_check.questions, answers: l.tutor.exit_answers },
+    }];
+  }));
+  const cardOf = id => { const c = cards.find(x => x.id === id); need(c, `no card ${id}`); return c; };
+  const lastDay = ids => ids.map(id => cardOf(id).from).sort().at(-1);
+  const more = {
+    lessons: lessonText,
+    find: read('find-it.json').map(f => ({ id: f.id, book: f.book, card: f.card, find: f.find, write_down: f.write_down, answer: f.answer, seconds: f.seconds, chapter: f.chapter, section: heading(f.section), words: firstWords(f.first_words), from: cardOf(f.card).from })),
+    debates: read('debates.json').map(d => ({ id: d.id, book: d.book, title: d.title, question: d.question, positions: d.positions, judge: d.judge, note: d.note || null, sources: d.outside_sources, from: lastDay(d.positions.flatMap(p => p.cards)) })),
+    tasks: read('workshop.json').map(t => ({ id: t.id, book: t.book, title: t.title, helps: marking.criteria.find(c => c.id === t.criterion).name, minutes: t.minutes, question: t.question, start_with: t.start_with, steps: t.steps, check: t.self_check, cards: t.cards, from: lastDay(t.cards) })),
+    people: read('people.json').map(p => ({ name: p.name, book: p.book, who: p.who, use_for: p.use_for, cards: p.cards })),
+    dates: read('timeline.json').map(t => ({ date: t.date, book: t.book, event: t.event, card: t.card })),
+    terms: read('glossary.json').map(t => ({ term: t.term, book: t.book, meaning: t.meaning, card: t.card })),
+    // One entry has a sentence about how the pack was written. HANDOVER.md says to leave it out.
+    wording: read('conflicts.json').map(c => ({ book: c.book, topic: c.topic, problem: c.problem.replace(BRIEF_NOTE, ''), write: c.safe_wording })),
+  };
+  need(!JSON.stringify(more).includes('The brief'), 'a note about the brief is still in the data');
+
   const pack = {
     version: manifest.version, approved: manifest.approved,
     days, lessons, cards, questions, books, essays,
@@ -125,6 +166,7 @@ export function buildPack() {
         standards: ['first', 'high_21', 'low_21', 'two_two'].map(id => ({ name: band(id), text: c.bands[id] })),
       })),
     },
+    more,
   };
   pack.hash = createHash('sha256').update(JSON.stringify(pack)).digest('hex').slice(0, 16);
   return pack;
@@ -141,6 +183,6 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
   } else {
     writeFileSync(file, text);
     const p = JSON.parse(text);
-    console.log(`Wrote server/pack.json: ${p.cards.length} cards, ${p.questions.length} questions, ${p.days.length} days, ${Math.round(text.length / 1024)} KB`);
+    console.log(`Wrote server/pack.json: ${p.cards.length} cards, ${p.questions.length} questions, ${p.days.length} days, ${Object.keys(p.more.lessons).length} lessons, ${p.more.find.length} Find It, ${p.more.debates.length} debates, ${p.more.tasks.length} writing tasks, ${Math.round(text.length / 1024)} KB`);
   }
 }

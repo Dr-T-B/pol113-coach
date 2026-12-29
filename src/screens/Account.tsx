@@ -3,6 +3,7 @@ import { timeOf, dateOf, longDay } from '../lib/rules.ts';
 import { signIn, signOut, syncNow } from '../lib/sync.ts';
 import { useStore } from '../lib/store.ts';
 import { applyUpdate, useUpdate } from '../lib/update.ts';
+import { landParent } from '../lib/route.ts';
 import { Confirm, Page } from '../ui/bits.tsx';
 
 const SAY = {
@@ -21,7 +22,7 @@ export function SignIn({ again = false, onDone }: { again?: boolean; onDone?: ()
     setBusy(true); setProblem('');
     const r = await signIn(email.trim(), password).catch(() => 'trouble' as const);
     setBusy(false);
-    if (r === 'ok') onDone?.(); else setProblem(SAY[r]);
+    if (r === 'ok') { landParent(); onDone?.(); } else setProblem(SAY[r]);
   };
   return (
     <main id="main" className="signin">
@@ -47,6 +48,7 @@ export function About() {
       <p>{!s.canSave ? 'This browser is not letting the app save. Turn off private browsing, then open it again.' : waiting ? `Saved on this device. ${waiting} ${waiting === 1 ? 'change is' : 'changes are'} waiting to be saved online.` : 'Everything is saved on this device and online.'}
         {s.lastSync ? ` Last saved online at ${timeOf(s.lastSync)} on ${longDay(dateOf(s.lastSync))}.` : ''}</p>
       <div className="row"><button type="button" className="btn" onClick={() => void syncNow()}>Save online now</button>{s.sync === 'signed-out' && <a className="btn main" href="#/signin">Sign in again</a>}</div>
+      {s.account?.role === 'student' && <><h2>Who can see it</h2><p>Your parent’s account shows which steps you’ve finished and how many attempts you’ve made. It never shows what you write, your marks or your targets.</p></>}
       <h2>What this is</h2>
       <p>Practice material written for this module. It isn’t from Queen Mary, and it doesn’t predict the questions or your grade. For study only: nothing here goes into the exam room.</p>
       <p>Study content: version {s.pack?.version}, approved {s.pack?.approved.replace(/ Europe\/London$/, '')}.</p>

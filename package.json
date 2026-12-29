@@ -1,10 +1,10 @@
 {
   "name": "pol113-coach",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "private": true,
   "type": "module",
   "engines": {
-    "node": ">=22"
+    "node": "22.x"
   },
   "scripts": {
     "content": "node tools/manifest.mjs && node tools/build-pack.mjs",

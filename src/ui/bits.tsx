@@ -15,8 +15,11 @@ export function Rich({ text, codes = false }: { text: string; codes?: boolean })
   const open = useContext(OpenCard), { pack } = useStore();
   const bold = text.split(/\*\*(.+?)\*\*/g);
   return <>{bold.map((part, i) => i % 2 ? <strong key={i}>{part}</strong> : !codes ? part :
-    part.split(/\b([A-Z]\d{1,2})\b/g).map((t, j) => j % 2 && pack?.cards.some(c => c.id === t)
-      ? <button key={`${i}.${j}`} type="button" className="code" onClick={() => open(t)} aria-label={`Card ${t}`}>{t}</button> : t))}</>;
+    // A bracket or comma stays on the same line as the code beside it.
+    part.split(/(\(?\b[A-Z]\d{1,2}\b[),.;:]*)/g).map((t, j) => {
+      const m = j % 2 ? /^(\(?)([A-Z]\d{1,2})(.*)$/.exec(t) : null;
+      return m && pack?.cards.some(c => c.id === m[2]) ? <span key={`${i}.${j}`} className="nb">{m[1]}<button type="button" className="code" onClick={() => open(m[2]!)} aria-label={`Card ${m[2]}`}>{m[2]}</button>{m[3]}</span> : t;
+    }))}</>;
 }
 
 /** A native dialog. The browser handles focus, Escape and the page behind it. */
@@ -76,7 +79,7 @@ export function CardAnswer({ card }: { card: Card }) {
     </div>
   );
 }
-function PageBox({ id }: { id: string }) {
+export function PageBox({ id }: { id: string }) {
   const s = useStore(), field = useId();
   return (
     <p className="pagebox">
@@ -115,6 +118,8 @@ export function Page({ title, intro, children }: { title: string; intro?: ReactN
   useEffect(() => { document.title = `${title}. POL113 Coach`; scrollTo(0, 0); h.current?.focus({ preventScroll: true }); }, [title]);
   return <main id="main"><h1 ref={h} tabIndex={-1}>{title}</h1>{intro && <p className="intro">{intro}</p>}{children}</main>;
 }
+/** Shown only if this device still holds the data from the first version and has not been online since. */
+export const NotYet = ({ title }: { title: string }) => <Page title={title}><p className="note">This part needs a connection the first time. Connect to the internet and it will appear in a few seconds.</p></Page>;
 export const Field = ({ label, hint, value, onChange, rows = 2 }: { label: string; hint?: string; value: string; onChange: (v: string) => void; rows?: number }) => {
   const id = useId();
   return <p className="field"><label htmlFor={id}>{label}</label>{hint && <span id={id + 'h'} className="hint">{hint}</span>}<textarea id={id} aria-describedby={hint ? id + 'h' : undefined} rows={rows} value={value} onChange={e => onChange(e.target.value)} /></p>;

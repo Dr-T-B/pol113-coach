@@ -1,5 +1,5 @@
 // The rules about days, order and what may be seen when. No screen decides these for itself.
-import type { Card, CardData, Day, Essay, MarkData, Pack, Question } from './types.ts';
+import type { Card, CardData, Day, Essay, FindData, FindItem, MarkData, Pack, Question } from './types.ts';
 
 export const EXAM_DATE = '2027-01-07';
 export const FIRST_DATE = '2026-12-30';
@@ -38,6 +38,15 @@ function essayWait(pack: Pack, key: string, today: string, marks: MarkData[]): W
   const essay = pack.essays.find(e => e.key === key)!;
   if (today < essay.mark_from) return { why: 'day', date: essay.mark_from };
   return isMarked(marks, key) ? null : { why: 'mark', essay };
+}
+
+// --- Lessons. Each opens on its own day, because it builds on the day before.
+export const lessonOpen = (l: { day: string }, today: string) => today >= l.day;
+
+// --- Find It. Missed ones first, then new ones, then ones she has found before.
+export function findRound(items: FindItem[], state: (id: string) => FindData | undefined, today: string, size = 5): FindItem[] {
+  const rank = (f: FindItem) => { const s = state(f.id); return !s ? 1 : s.last === 'missed' ? 0 : 2; };
+  return items.filter(f => f.from <= today).map((f, i) => ({ f, i, r: rank(f) })).sort((a, b) => a.r - b.r || a.i - b.i).slice(0, size).map(x => x.f);
 }
 
 // --- Cards

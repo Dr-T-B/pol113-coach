@@ -2,7 +2,7 @@
 import type { Rec } from './types.ts';
 
 export interface Remote { kind: Rec['kind']; id: string; data: any; updated_at: number }
-const WRITING = new Set(['attempt', 'mark']);
+const WRITING = new Set(['attempt', 'mark', 'lesson', 'practice']);
 const same = (a: unknown, b: unknown) => JSON.stringify(a) === JSON.stringify(b);
 
 /** Returns the records to store on this device. An empty list means that nothing changes. */

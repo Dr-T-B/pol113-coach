@@ -17,10 +17,18 @@ export function Today({ date }: { date?: string }) {
     <Page title={longDay(shown)}>
       <Cover left={left} />
       <Days pack={pack} shown={shown} today={today} />
+      <WhoSees />
       {today >= RULE_FROM && today <= EXAM_DATE && <p className="rule" role="note"><b>Only clean, unmarked copies of the two books go into the exam room.</b> No notes, no cards, no tabs and no phone at your desk.</p>}
       {day ? <DayPlan key={day.date} day={day} today={today} /> : <ExamDay pack={pack} today={today} />}
     </Page>
   );
+}
+
+/** Said once, on her first visit: what the parent account can see. */
+function WhoSees() {
+  const s = useStore();
+  if (s.account?.role !== 'student' || isDone('note:parent')) return null;
+  return <div className="note"><p><b>Who can see your work?</b> Your parent’s account shows which steps you’ve finished and how many attempts you’ve made. It never shows what you write, your marks or your targets.</p><button type="button" className="btn" onClick={() => setDone('note:parent', true)}>OK</button></div>;
 }
 
 function Cover({ left }: { left: number }) {
@@ -104,6 +112,9 @@ function StepRow({ step, id, isNext, day, today }: { step: Step; id: string; isN
 }
 function actionFor(s: Step, id: string): { to: string; text: string; out?: boolean } | null {
   switch (s.type) {
+    case 'lesson': return { to: href('lessons', s.lesson!), text: 'Open the lesson' };
+    case 'check': return { to: href('recall'), text: 'Open today’s cards' };
+    case 'findit': return { to: href('find', 'set', id), text: 'Start' };
     case 'plan': return { to: href('lab', s.questions![0]!), text: 'Open the question' };
     case 'planset': case 'quickplans': return { to: href('lab', 'set', id), text: 'Open the questions' };
     case 'recall': return { to: href('recall', 'set', id), text: 'Start' };
@@ -115,9 +126,9 @@ function actionFor(s: Step, id: string): { to: string; text: string; out?: boole
 }
 function whereFor(s: Step) {
   switch (s.type) {
-    case 'lesson': return 'In today’s tasks file';
-    case 'check': case 'readanswers': return 'In today’s answers file';
-    case 'findit': return 'In today’s tasks file, with both books';
+    case 'check': return 'In each lesson, once you’ve had a go. Also in today’s answers file';
+    case 'readanswers': return 'In today’s answers file';
+    case 'findit': return 'With both books in front of you';
     case 'improve': case 'rewrite': return 'On paper';
     case 'timed': case 'rehearsal': return s.sealed ? 'By hand. Someone else has the sealed paper' : 'By hand';
     default: return null;

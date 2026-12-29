@@ -8,13 +8,15 @@ export function startOffline() {
   if (!('serviceWorker' in navigator) || import.meta.env.DEV) return;
   navigator.serviceWorker.addEventListener('controllerchange', () => { if (asked) location.reload(); });
   void navigator.serviceWorker.register('/sw.js').then(reg => {
-    if (reg.waiting && navigator.serviceWorker.controller) found(reg.waiting);
-    reg.addEventListener('updatefound', () => {
+    // It is an update only if an older version is already in charge. On a first visit nothing is, so nothing is announced.
+    const watch = () => {
       const w = reg.installing;
-      w?.addEventListener('statechange', () => { if (w.state === 'installed' && navigator.serviceWorker.controller) found(w); });
-    });
+      if (w && reg.active) w.addEventListener('statechange', () => { if (w.state === 'installed') found(w); });
+    };
+    if (reg.active && reg.waiting) found(reg.waiting);
+    watch(); reg.addEventListener('updatefound', watch);
     document.addEventListener('visibilitychange', () => { if (!document.hidden) void reg.update().catch(() => {}); });
   }).catch(() => {});
 }
 export const useUpdate = () => useSyncExternalStore(f => { listeners.add(f); return () => listeners.delete(f); }, () => Boolean(waiting));
-export function applyUpdate() { asked = true; waiting?.postMessage('take-over'); }
+export function applyUpdate() { asked = true; if (waiting?.state === 'installed') waiting.postMessage('take-over'); else location.reload(); }

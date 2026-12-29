@@ -36,12 +36,23 @@ test('every question keeps its label, and nothing is lost on the way into the ap
   expect(pack.questions.every((q: { label: string }) => q.label)).toBe(true); expect(pack.marking.label).toContain('Not the official POL113 scheme');
   expect(pack.books.tharoor.maps).toHaveLength(2); expect(pack.books.begum.maps).toHaveLength(3);
 });
+test('version 1.1 data: every lesson and practice item is there, with an answer for every question', () => {
+  const { more, lessons } = JSON.parse(readFileSync(path.join(root, 'server/pack.json'), 'utf8'));
+  expect([Object.keys(more.lessons).length, more.find.length, more.debates.length, more.tasks.length, more.people.length, more.dates.length, more.terms.length, more.wording.length]).toEqual([18, 40, 10, 12, 46, 54, 39, 35]);
+  for (const l of lessons) { const t = more.lessons[l.id]; expect(t.recall.answers).toHaveLength(t.recall.prompts.length); expect(t.exit.answers).toHaveLength(t.exit.questions.length); expect(t.task.check.length).toBeGreaterThan(0); expect(Boolean(t.reading) !== Boolean(t.example)).toBe(true); }
+  // Lesson 1 asks her to work out the bands, so the data must not name them beside the paragraphs.
+  expect(more.lessons.LS01.task.sample.paragraphs).toHaveLength(3); expect(JSON.stringify(more.lessons.LS01.task.sample)).not.toMatch(/2:1|2:2|standard/);
+  expect(['LS05', 'LS09', 'LS12', 'LS14'].every(i => more.lessons[i].content_note)).toBe(true);
+});
 test('every sentence in the app’s data is approved text, word for word', () => {
   const strings = (v: unknown): string[] => typeof v === 'string' ? [v] : v && typeof v === 'object' ? Object.values(v).flatMap(strings) : [];
-  const files = ['programme', 'marking', 'breakdowns', 'questions/open', 'cards/begum', 'cards/tharoor', 'manifest', ...Array.from({ length: 18 }, (_, i) => `lessons/LS${String(i + 1).padStart(2, '0')}`)];
+  const files = ['find-it', 'debates', 'workshop', 'people', 'timeline', 'glossary', 'conflicts', 'standards', 'programme', 'marking', 'breakdowns', 'questions/open', 'cards/begum', 'cards/tharoor', 'manifest', ...Array.from({ length: 18 }, (_, i) => `lessons/LS${String(i + 1).padStart(2, '0')}`)];
   const approved = files.flatMap(f => strings(JSON.parse(readFileSync(path.join(root, 'content', f + '.json'), 'utf8')))).join('\n').toLowerCase();
   const pack = JSON.parse(readFileSync(path.join(root, 'server/pack.json'), 'utf8'));
   // Headings may be cut short with …, and the titles of the four essays are put together from their question papers.
-  const odd = strings(pack).filter(s => s !== pack.hash && !approved.includes(s.toLowerCase().replace(/ …$/, '')) && !/^(Rehearsal, Question [12]|\d{4}-\d\d-\d\d:\d+(:\d)?)$/.test(s) && !s.includes('P…'));
+  // One entry leaves out its middle sentence, which is about how the pack was made. The rest of it must still be approved.
+  const leftOut = pack.more.wording.map((w: { problem: string }) => w.problem).filter((p: string) => p.startsWith('Not an error in the book') && p.split(/(?<=\.) /).every(x => approved.includes(x.toLowerCase())));
+  expect(leftOut).toHaveLength(1);
+  const odd = strings(pack).filter(s => s !== pack.hash && !approved.includes(s.toLowerCase().replace(/ …$/, '')) && !leftOut.includes(s) && !/^(Rehearsal, Question [12]|\d{4}-\d\d-\d\d:\d+(:\d)?)$/.test(s) && !s.includes('P…'));
   expect(odd).toEqual([]);
 });

@@ -1,8 +1,8 @@
 import { readFileSync } from 'node:fs';
 import { expect, test } from 'vitest';
-import { addDays, canSeeQuestion, canUseOnePm, countdown, dateOf, daysBetween, deck, homeDate, isMarked, LOOKS, mapsWait, markCard, notesWait, onePm, stageAt, stages, timeOf } from '../../src/lib/rules.ts';
+import { findRound, lessonOpen, addDays, canSeeQuestion, canUseOnePm, countdown, dateOf, daysBetween, deck, homeDate, isMarked, LOOKS, mapsWait, markCard, notesWait, onePm, stageAt, stages, timeOf } from '../../src/lib/rules.ts';
 import { merge } from '../../src/lib/merge.ts';
-import type { CardData, MarkData, Pack, Rec } from '../../src/lib/types.ts';
+import type { CardData, FindData, MarkData, Pack, Rec } from '../../src/lib/types.ts';
 
 const pack = JSON.parse(readFileSync(new URL('../../server/pack.json', import.meta.url), 'utf8')) as Pack;
 const q = (id: string) => pack.questions.find(x => x.id === id)!;
@@ -89,3 +89,16 @@ test('unsent writing is kept as a copy when the server has something newer', () 
   expect(theirs).toMatchObject({ id: 'a', data: { t: 'theirs' }, dirty: false }); expect(mine).toMatchObject({ data: { t: 'mine', kept: true }, dirty: true }); expect(mine!.id).not.toBe('a');
 });
 test('a tick is not copied', () => expect(merge(rec({ done: true }, 4, true, 'step'), { kind: 'step', id: 'a', data: { done: false }, updated_at: 5 })).toHaveLength(1));
+
+test('lessons open on their own day', () => {
+  const open = (d: string) => pack.lessons.filter(l => lessonOpen(l, d)).length;
+  expect([open('2026-12-29'), open('2026-12-30'), open('2026-12-31'), open('2027-01-01'), open('2027-01-04')]).toEqual([0, 2, 7, 12, 18]);
+});
+test('Find It asks for missed passages first, then new ones, and only from chapters she has reached', () => {
+  const b = pack.more!.find.filter(f => f.book === 'begum'), none = () => undefined;
+  expect(findRound(b, none, '2026-12-30')).toHaveLength(0);
+  const first = findRound(b, none, '2026-12-31'); expect(first).toHaveLength(5); expect(first.every(f => f.from <= '2026-12-31')).toBe(true);
+  const state: Record<string, FindData> = { [first[0]!.id]: { last: 'found', secs: 30, on: '' }, [first[4]!.id]: { last: 'missed', secs: null, on: '' } };
+  const next = findRound(b, id => state[id], '2026-12-31'); expect(next[0]!.id).toBe(first[4]!.id); expect(next.map(f => f.id)).not.toContain(first[0]!.id);
+});
+test('unsent lesson answers are kept as a copy too', () => expect(merge(rec({ recall: ['mine'] }, 4, true, 'lesson'), { kind: 'lesson', id: 'a', data: { recall: ['theirs'] }, updated_at: 5 })).toHaveLength(2));
