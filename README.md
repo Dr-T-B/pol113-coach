@@ -12,7 +12,9 @@ A private revision app for one exam: POL113 Politics in Action, Thursday 7 Janua
 
 ## Set-up
 
-1. Create the Supabase project and run the migration in `supabase/migrations/`.
+The live services are the Supabase project `pol113-coach` (London) and the Vercel project `pol113-coach`. The app is made for a MacBook, in Safari or Chrome.
+
+1. Create the Supabase project and run the migration in `supabase/migrations/`. (Done on 29 December 2026.)
 2. In Supabase, under Authentication, turn off new sign-ups. Then add the two users by hand and choose their passwords there.
 3. Give each user access. Run this in the SQL editor, with the real email addresses:
 
@@ -24,7 +26,7 @@ A private revision app for one exam: POL113 Politics in Action, Thursday 7 Janua
    ```
 
 4. In Vercel, set `VITE_SUPABASE_URL` and `VITE_SUPABASE_PUBLISHABLE_KEY`, then deploy.
-5. In `vercel.json`, replace `https://*.supabase.co` with the project's own address.
+5. If the Supabase project ever changes, put its new address in `vercel.json` too.
 
 ## Work on it
 

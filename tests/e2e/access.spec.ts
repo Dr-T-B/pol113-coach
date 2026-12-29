@@ -25,13 +25,13 @@ for (const scheme of ['light', 'dark'] as const) test(`accessibility, ${scheme}:
   await page.getByRole('button', { name: 'Stop the clock' }).click(); await check('exam clock, stop');
 });
 
-test('the smallest phone and large text still fit', async ({ page }) => {
-  await page.setViewportSize({ width: 320, height: 568 }); await begin(page, '2027-01-02T15:00:00Z');
+test('a narrow window beside another app, and large text, still fit', async ({ page }) => {
+  await page.setViewportSize({ width: 480, height: 700 }); await begin(page, '2027-01-02T15:00:00Z');
   for (const big of ['100%', '150%']) { await page.evaluate(b => { document.documentElement.style.fontSize = b; }, big); for (const h of ['', 'recall', 'lab', 'lab/Q1-04', 'clock', 'mark', 'mark/2027-01-02:3', 'about']) { await go(page, h); await page.waitForTimeout(80); await noSideScroll(page); } }
 });
 
 test('the whole app works from the keyboard', async ({ page, browserName }) => {
-  test.skip(browserName === 'webkit', 'Safari needs a setting for Tab to reach links');
+  test.skip(browserName === 'webkit', 'Safari reaches links with Option and Tab unless a setting is changed');
   await begin(page, '2026-12-31T10:00:00Z');
   await page.keyboard.press('Tab'); // from the heading
   await page.locator('.tabs a', { hasText: 'Recall' }).focus(); await page.keyboard.press('Enter'); await expect(page.getByRole('heading', { level: 1, name: 'Recall' })).toBeFocused();

@@ -1,6 +1,5 @@
 import { defineConfig, devices } from '@playwright/test';
-// iPhone tests run in WebKit, the engine that every iPhone browser uses.
-const iphone = { ...devices['iPhone 15'], locale: 'en-GB', timezoneId: 'Europe/London' };
+// She uses a MacBook. The Safari tests run in WebKit, Safari's own engine.
 export default defineConfig({
   testDir: 'tests/e2e', timeout: 60_000, workers: 1, fullyParallel: false, reporter: [['list']],
   use: { baseURL: 'http://localhost:4310', trace: 'off', locale: 'en-GB', timezoneId: 'Europe/London' },
@@ -9,7 +8,7 @@ export default defineConfig({
     env: { VITE_SUPABASE_URL: 'http://localhost:4310/sb', VITE_SUPABASE_PUBLISHABLE_KEY: 'local-test-key' },
   },
   projects: [
-    { name: 'iphone', use: iphone },
-    { name: 'laptop', use: { ...devices['Desktop Chrome'], viewport: { width: 1280, height: 800 }, launchOptions: { executablePath: '/usr/bin/google-chrome' } } },
+    { name: 'macbook-safari', use: { ...devices['Desktop Safari'], viewport: { width: 1440, height: 790 } } },
+    { name: 'macbook-chrome', use: { ...devices['Desktop Chrome'], viewport: { width: 1280, height: 680 }, launchOptions: { executablePath: '/usr/bin/google-chrome' } } },
   ],
 });
