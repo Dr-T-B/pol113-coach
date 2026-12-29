@@ -57,9 +57,16 @@ function Ready({ step }: { step?: string }) {
       <p className="muted">You may open {mode === 'full' ? 'each book' : 'the book'} three times, for up to 90 seconds each time, in the last ten minutes of {mode === 'full' ? 'each essay' : 'the essay'}.</p>
       <h2>On your desk</h2>
       <p>{mode === 'full' ? 'Clean copies of both books' : 'A clean copy of the book'}, lined paper and two pens. Nothing else. Stand this screen where you can see it but can’t reach it.</p>
+      <SoundTest />
       <p><button type="button" className="btn main wide" onClick={() => start(atOne ? onePm(today) : Date.now())}>{atOne && now < onePm(today) ? 'Set the clock for 1:00pm' : 'Start the clock'}</button></p>
     </Page>
   );
+}
+
+/** Lets her check the volume without starting a clock, which would count as a sitting. */
+function SoundTest() {
+  const [played, setPlayed] = useState(false);
+  return <p className="sound"><button type="button" className="btn" onClick={() => { allowSound(); chime(2); setPlayed(true); }}>Test the sound</button> <span role="status">{played && 'It played two notes. If you didn’t hear them, turn up the volume.'}</span></p>;
 }
 
 function Rail({ list, now }: { list: Stage[]; now: number }) {

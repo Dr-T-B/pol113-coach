@@ -200,3 +200,13 @@ test('an expired sign-in never locks her out, and nothing is lost', async ({ pag
   await fetch('http://localhost:4310/__down?on=0'); await page.evaluate(() => dispatchEvent(new Event('online')));
   await expect.poll(async () => (await rows()).length, { timeout: 10_000 }).toBe(1); await expect(page.locator('.sync')).toHaveText('Saved');
 });
+
+test('Exam clock: testing the sound plays two notes and never counts as a sitting', async ({ page }) => {
+  await page.addInitScript(() => { const w = window as unknown as { notes: number }; w.notes = 0; const start = OscillatorNode.prototype.start; OscillatorNode.prototype.start = function (t?: number) { w.notes++; return start.call(this, t); }; });
+  await begin(page); await go(page, 'clock');
+  await page.getByRole('button', { name: 'Test the sound' }).click();
+  await expect(page.getByRole('status').filter({ hasText: 'two notes' })).toBeVisible();
+  expect(await page.evaluate(() => (window as unknown as { notes: number }).notes)).toBe(2);
+  await expect(page.getByRole('button', { name: 'Start the clock' })).toBeVisible();
+  expect((await rows()).filter(r => r.kind === 'sitting' || r.kind === 'clock')).toEqual([]);
+});

@@ -151,3 +151,5 @@ dialog { width: min(36rem, calc(100vw - 2rem)); max-height: calc(100dvh - 3rem);
 @media (prefers-reduced-motion: reduce) { *, ::before, ::after { animation: none !important; transition: none !important; } }
 @media (forced-colors: active) { .choice input:checked + span, .days a[aria-current] { outline: 3px solid Highlight; outline-offset: -4px; } }
 @media print { body { display: none; } }
+
+.sound { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem 1rem; }
