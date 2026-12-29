@@ -206,6 +206,8 @@ test('Exam clock: testing the sound plays two notes and never counts as a sittin
   await begin(page); await go(page, 'clock');
   await page.getByRole('button', { name: 'Test the sound' }).click();
   await expect(page.getByRole('status').filter({ hasText: 'two notes' })).toBeVisible();
+  // The notes play as soon as the browser has started the sound, which takes a moment. Then exactly two, and no more.
+  await expect.poll(() => page.evaluate(() => (window as unknown as { notes: number }).notes)).toBe(2); await page.waitForTimeout(1000);
   expect(await page.evaluate(() => (window as unknown as { notes: number }).notes)).toBe(2);
   await expect(page.getByRole('button', { name: 'Start the clock' })).toBeVisible();
   expect((await rows()).filter(r => r.kind === 'sitting' || r.kind === 'clock')).toEqual([]);

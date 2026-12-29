@@ -27,11 +27,11 @@ export function MarkList() {
       <ul className="list">
         {s.pack.essays.map(e => {
           const m = marksFor(e.key)[0], open = today >= e.mark_from;
-          const state = !open ? `Opens on ${longDay(e.mark_from)}` : m?.data.done ? m.data.paper ? 'Marked on paper' : 'Marked' : m ? 'Started' : 'Not marked yet';
+          const state = !open ? `Opens on ${longDay(e.mark_from)}` : m?.data.done ? m.data.paper ? 'Marked on paper' : m.data.editing ? 'Marked. Changes not finished' : 'Marked' : m ? 'Started' : 'Not marked yet';
           const body = <><span>{e.title}<br /><small>{BOOK[e.book].title}</small></span><span className="muted">{state}</span></>;
           return <li key={e.key}>{open ? <a className={`rowbtn ${e.book}`} href={href('mark', e.key)}>{body}</a> : <div className={`rowbtn shut ${e.book}`}>{body}</div>}</li>;
         })}
-        {extras.map(m => <li key={m.id}><a className="rowbtn" href={href('mark', m.data.essay)}><span>Another essay<br /><small>{longDay(m.data.made.slice(0, 10))}</small></span><span className="muted">{m.data.done ? 'Marked' : 'Started'}</span></a></li>)}
+        {extras.map(m => <li key={m.id}><a className="rowbtn" href={href('mark', m.data.essay)}><span>Another essay<br /><small>{longDay(m.data.made.slice(0, 10))}</small></span><span className="muted">{m.data.done ? m.data.editing ? 'Marked. Changes not finished' : 'Marked' : 'Started'}</span></a></li>)}
       </ul>
       <p><button type="button" className="btn" onClick={() => go('mark', `extra-${newId()}`)}>Mark another essay</button></p>
     </Page>
@@ -44,7 +44,7 @@ export function MarkEssay({ essay }: { essay: string }) {
   if (!e && !essay.startsWith('extra-')) return <Page title="No essay here"><p><a className="btn" href={href('mark')}>Back to your essays</a></p></Page>;
   if (e && today < e.mark_from) return <Page title={e.title}><p className="note">You can mark this from {longDay(e.mark_from)}.</p><p><a className="btn" href={href('mark')}>Back to your essays</a></p></Page>;
   const list = marksFor(essay), rec = list.find(m => !m.data.paper) ?? null;
-  return rec?.data.done ? <Summary rec={rec} title={e?.title ?? 'Another essay'} question={e?.question ?? null} book={e?.book} /> : <Form rec={rec} essay={essay} title={e?.title ?? 'Another essay'} />;
+  return rec?.data.done && !rec.data.editing ? <Summary rec={rec} title={e?.title ?? 'Another essay'} question={e?.question ?? null} book={e?.book} /> : <Form rec={rec} essay={essay} title={e?.title ?? 'Another essay'} />;
 }
 
 function Form({ rec, essay, title }: { rec: Rec<MarkData> | null; essay: string; title: string }) {
@@ -59,7 +59,7 @@ function Form({ rec, essay, title }: { rec: Rec<MarkData> | null; essay: string;
   const finish = () => {
     const missing = cs.filter(c => !m.grades[c.id]).map(c => c.name), blank = targets.filter(t => !t.trim()).length;
     if (missing.length || blank) { setProblem([missing.length ? `Still to mark: ${missing.join(', ')}.` : '', blank ? `Targets still to write: ${blank}.` : ''].filter(Boolean).join(' ')); return; }
-    put({ done: true });
+    put({ done: true, editing: false });
     tick(s => s.type === 'selfmark' && s.essays!.includes(essay) && s.essays!.every(k => k === essay || marksFor(k).some(x => x.data.done)));
     void store.flush();
   };
@@ -104,7 +104,7 @@ function Summary({ rec, title, question, book }: { rec: Rec<MarkData>; title: st
         {question && <a className="btn main" href={href('lab', question)}>Read the notes on this question</a>}
         {!question && book && <p className="muted">The notes on this question are in the paper pack{isRehearsal ? '' : ', in today’s essay notes'}.</p>}
         {book && !isRehearsal && <a className="btn" href={href('lab', 'ways', book)}>Ways to argue about this book</a>}
-        <button type="button" className="btn" onClick={() => s.set<MarkData>('mark', rec.id, { ...m, done: false })}>Change my marks</button>
+        <button type="button" className="btn" onClick={() => s.set<MarkData>('mark', rec.id, { ...m, editing: true })}>Change my marks</button>
       </div>
     </Page>
   );

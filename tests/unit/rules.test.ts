@@ -1,6 +1,6 @@
 import { readFileSync } from 'node:fs';
 import { expect, test } from 'vitest';
-import { findRound, lessonOpen, addDays, canSeeQuestion, canUseOnePm, countdown, dateOf, daysBetween, deck, homeDate, isMarked, LOOKS, mapsWait, markCard, notesWait, onePm, stageAt, stages, timeOf } from '../../src/lib/rules.ts';
+import { findRound, lessonOpen, addDays, canSeeQuestion, canUseOnePm, cardRound, countdown, dateOf, daysBetween, deck, EXAM_DATE, homeDate, isMarked, isWritten, leftOver, LOOKS, mapsWait, markCard, notesWait, onePm, stageAt, stages, timeOf } from '../../src/lib/rules.ts';
 import { merge } from '../../src/lib/merge.ts';
 import type { CardData, FindData, MarkData, Pack, Rec } from '../../src/lib/types.ts';
 
@@ -55,6 +55,48 @@ test('getting a card right later the same day does not cancel tomorrow’s retur
   const missed = markCard(undefined, false, '2026-12-31');
   expect(markCard(missed, true, '2026-12-31')).toMatchObject({ last: 'missed', due: '2027-01-01' });
 });
+test('going over a card again on the same day never moves its return', () => {
+  const once = markCard(undefined, true, '2026-12-31'), again = markCard(markCard(once, true, '2026-12-31'), true, '2026-12-31');
+  expect(again).toEqual({ ...once, right: 3 }); expect(again).toMatchObject({ run: 1, due: '2027-01-02' });
+  expect(markCard(once, false, '2026-12-31')).toMatchObject({ last: 'missed', due: '2027-01-01', run: 0 });
+  expect(markCard(once, true, '2027-01-01')).toMatchObject({ run: 2, due: '2027-01-04' });
+});
+test('a round keeps half its places for new cards, and shares them between the books', () => {
+  const ids = (p: string, n: number) => Array.from({ length: n }, (_, i) => p + i);
+  const count = (r: string[]) => ['m', 'r', 'f'].map(k => r.filter(x => x.startsWith(k)).length);
+  expect(count(cardRound({ missed: ids('m', 20), review: ids('r', 20), fresh: ids('f', 40) }, 16))).toEqual([8, 0, 8]);
+  expect(count(cardRound({ missed: ids('m', 3), review: ids('r', 2), fresh: ids('f', 40) }, 16))).toEqual([3, 2, 11]);
+  expect(count(cardRound({ missed: ids('m', 9), review: ids('r', 9), fresh: ids('f', 1) }, 16))).toEqual([9, 6, 1]);
+  expect(cardRound({ missed: [], review: [], fresh: [] }, 16)).toEqual([]);
+  const first = cardRound(deck(pack.cards, () => undefined, '2026-12-31'), 16).map(id => pack.cards.find(c => c.id === id)!.book);
+  expect(first.filter(b => b === 'tharoor')).toHaveLength(8);
+});
+test('over the whole week, neither book is left behind', () => {
+  // The day's own set, then this many rounds from the Recall screen. She gets seven in ten right.
+  const week = (rounds: number) => {
+    const state = new Map<string, CardData>(); let n = 7; const right = () => (n = n * 16807 % 2147483647) / 2147483647 < 0.7;
+    const go = (ids: string[], d: string) => ids.forEach(id => state.set(id, markCard(state.get(id), right(), d)));
+    for (let d = '2026-12-31'; d < EXAM_DATE; d = addDays(d, 1)) {
+      for (const s of pack.days.find(x => x.date === d)!.steps) if (s.type === 'recall') go(s.cards!, d);
+      for (let r = 0; r < rounds; r++) go(cardRound(deck(pack.cards, id => state.get(id), d), 16), d);
+    }
+    return (['begum', 'tharoor'] as const).map(b => pack.cards.filter(c => c.book === b && !state.has(c.id)).length);
+  };
+  const [begum, tharoor] = week(1); expect(Math.abs(begum! - tharoor!)).toBeLessThanOrEqual(3);
+  expect(week(2)).toEqual([0, 0]);
+});
+test('steps left on earlier days are listed until the exam, without the breaks', () => {
+  const none = () => false, all = () => true;
+  expect(leftOver(pack, '2026-12-29', none)).toEqual([]); expect(leftOver(pack, '2026-12-30', none)).toEqual([]);
+  expect(leftOver(pack, '2026-12-31', none)).toEqual([{ date: '2026-12-30', steps: 8, minutes: 176 }]);
+  expect(leftOver(pack, '2026-12-31', id => id !== '2026-12-30:2')).toEqual([{ date: '2026-12-30', steps: 1, minutes: 35 }]);
+  expect(leftOver(pack, '2027-01-03', none).at(-1)).toEqual({ date: '2027-01-02', steps: 5, minutes: 210 });
+  expect(leftOver(pack, '2027-01-06', all)).toEqual([]); expect(leftOver(pack, EXAM_DATE, none)).toEqual([]);
+});
+test('a timed essay counts as written when it is ticked, or once its time has passed', () => {
+  const e = pack.essays.find(x => x.key === '2027-01-02:3')!, at = (t: string) => Date.parse(`2027-01-02T${t}:00Z`);
+  expect([isWritten(e, at('09:00'), false), isWritten(e, at('14:29'), false), isWritten(e, at('14:30'), false), isWritten(e, at('09:00'), true)]).toEqual([false, false, true, true]);
+});
 test('new cards arrive on the day their chapter is taught, for both books', () => {
   const none = () => undefined;
   expect(deck(pack.cards, none, '2026-12-30').fresh).toHaveLength(0);
@@ -62,6 +104,7 @@ test('new cards arrive on the day their chapter is taught, for both books', () =
   expect(new Set(first.map(c => c.book + c.chapter))).toEqual(new Set(['begum0', 'begum1', 'begum2', 'tharoor1', 'tharoor2']));
   expect(deck(pack.cards, none, '2027-01-03').fresh).toHaveLength(128);
   const state: Record<string, CardData> = { R1: markCard(undefined, false, '2026-12-31'), R2: markCard(undefined, true, '2026-12-31') };
+  const books = first.slice(0, 6).map(c => c.book); expect(books).toEqual(['begum', 'tharoor', 'begum', 'tharoor', 'begum', 'tharoor']);
   expect(deck(pack.cards, id => state[id], '2027-01-01').missed).toEqual(['R1']);
   expect(deck(pack.cards, id => state[id], '2027-01-02').review).toEqual(['R2']);
 });

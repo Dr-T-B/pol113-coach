@@ -1,8 +1,8 @@
 import { useEffect, useRef, useState } from 'react';
 import { canSeeQuestion, canUseOnePm, countdown, LOOK_MS, LOOKS, onePm, stageAt, stages, timeOf, type Stage } from '../lib/rules.ts';
 import { tick } from '../lib/progress.ts';
-import { href } from '../lib/route.ts';
-import { allowSound, chime, stayAwake } from '../lib/signal.ts';
+import { go, href } from '../lib/route.ts';
+import { allowSound, chime, stayAwake, useSignal } from '../lib/signal.ts';
 import { newId, store, useStore } from '../lib/store.ts';
 import type { ClockData, Essay } from '../lib/types.ts';
 import { useNow, useToday } from '../lib/useNow.ts';
@@ -16,6 +16,43 @@ const WHAT = {
   write: 'By hand. Mark anything you want to look up and keep going.',
   check: 'Look up what you marked. Then read the first sentence of each paragraph.',
 } as const;
+
+/** Ends the clock once, however many places notice that it is over. */
+function endClock(clock: ClockData, when: number, full: boolean) {
+  if (runningClock()?.start !== clock.start) return;
+  const done = { ...clock, ended: when };
+  store.set('clock', 'now', done);
+  if (when > clock.start) {
+    store.set('sitting', newId(), done);
+    if (full && clock.essay) tick(s => s.essay === clock.essay || Boolean(s.type === 'rehearsal' && s.essays?.includes(clock.essay!)));
+  }
+  void store.flush();
+}
+
+/** Watches the running clock from every screen, so that each change of stage is heard even when she has left the clock. */
+export function ClockWatch({ clock, here }: { clock: ClockData; here: boolean }) {
+  const now = useNow(250), list = stages(clock.mode, clock.start), at = stageAt(list, now), stage = list[at], waiting = now < clock.start;
+  const look = stage?.name === 'check' ? clock.looks[stage.essay]?.at(-1) : undefined, open = look !== undefined && now - look < LOOK_MS;
+  const seen = useRef({ at, waiting, open });
+  useEffect(stayAwake, []);
+  useEffect(() => {
+    // After a reload the browser blocks sound until she clicks or presses a key. Any click or key will do.
+    allowSound(); addEventListener('click', allowSound); addEventListener('keydown', allowSound);
+    return () => { removeEventListener('click', allowSound); removeEventListener('keydown', allowSound); };
+  }, []);
+  useEffect(() => {
+    const was = seen.current; seen.current = { at, waiting, open };
+    if (was.at !== at) chime(at === 3 || at === -1 ? 4 : 2);
+    else if (was.waiting && !waiting) chime(2);
+    else if (was.open && !open) chime(1);
+    if (at !== -1) return;
+    const end = list.at(-1)!.to;
+    endClock(clock, end, true);
+    // Pens down, wherever she is. An old clock found later is closed quietly.
+    if (!here && now - end < 60_000) go('clock');
+  }, [at, waiting, open]);
+  return null;
+}
 
 export function Clock({ step }: { step?: string }) {
   const s = useStore(), clock = s.get<ClockData>('clock', 'now');
@@ -84,25 +121,9 @@ function Rail({ list, now }: { list: Stage[]; now: number }) {
 
 function Running({ clock }: { clock: ClockData }) {
   const { pack } = useStore(), now = useNow(250), list = stages(clock.mode, clock.start), at = stageAt(list, now), stage = list[at];
-  const [awake, setAwake] = useState(true), [asking, setAsking] = useState(false), before = useRef(at);
+  const { awake } = useSignal(), [asking, setAsking] = useState(false);
   const waiting = now < clock.start;
-  useEffect(() => stayAwake(setAwake), []);
   useEffect(() => { document.title = 'Exam clock running. POL113 Coach'; }, []);
-  const finish = (when: number, full: boolean) => {
-    const done = { ...clock, ended: when };
-    store.set('clock', 'now', done);
-    if (when > clock.start) {
-      store.set('sitting', newId(), done);
-      if (full && clock.essay) tick(s => s.essay === clock.essay || Boolean(s.type === 'rehearsal' && s.essays?.includes(clock.essay!)));
-    }
-    void store.flush();
-  };
-  const wasWaiting = useRef(waiting);
-  useEffect(() => { if (wasWaiting.current && !waiting) { chime(2); wasWaiting.current = false; } }, [waiting]);
-  useEffect(() => {
-    if (at !== before.current) { chime(at === 3 || at === -1 ? 4 : 2); before.current = at; }
-    if (at === -1) finish(list.at(-1)!.to, true);
-  }, [at]);
   if (!stage) return null;
   const q = clock.question && pack!.questions.find(x => x.id === clock.question);
   const fresh = !waiting && at > 0 && now - stage.from < 45_000;
@@ -122,18 +143,27 @@ function Running({ clock }: { clock: ClockData }) {
       </div>
       <div className="side">
         <Rail list={list} now={waiting ? 0 : now} />
+        <SoundOff />
         {!awake && <p className="muted">This device may lock its screen. The clock will still be right when you wake it, but it can’t make a sound while it’s locked.</p>}
         <p><button type="button" className="btn quiet" onClick={() => setAsking(true)}>{waiting ? 'Cancel' : 'Stop the clock'}</button></p>
       </div>
-      {asking && <Confirm title={waiting ? 'Cancel this start?' : 'Stop the clock?'} yes={waiting ? 'Cancel it' : 'Stop it'} no="Keep going" onYes={() => finish(Date.now(), false)} onClose={() => setAsking(false)}>
+      {asking && <Confirm title={waiting ? 'Cancel this start?' : 'Stop the clock?'} yes={waiting ? 'Cancel it' : 'Stop it'} no="Keep going" onYes={() => endClock(clock, Date.now(), false)} onClose={() => setAsking(false)}>
         {waiting ? 'You can set it again at any time.' : 'You can’t restart from here. In the exam there is no pause, so keep going if you can.'}</Confirm>}
     </main>
   );
 }
 
+/** Shown when the clock can't be heard, which is what happens after the page is reloaded. */
+function SoundOff() {
+  const { sound } = useSignal(), [sure, setSure] = useState(false);
+  // The sound takes a moment to start, so wait before saying that it hasn't.
+  useEffect(() => { if (sound) { setSure(false); return; } const t = setTimeout(() => setSure(true), 1000); return () => clearTimeout(t); }, [sound]);
+  if (sound || !sure) return null;
+  return <div className="soundoff" role="status"><p><b>The sound is off.</b> The clock is right, but you won’t hear it.</p><p><button type="button" className="btn main" onClick={() => { allowSound(); chime(1); }}>Turn the sound on</button></p></div>;
+}
+
 function Looks({ clock, essay, now }: { clock: ClockData; essay: 0 | 1; now: number }) {
-  const used = clock.looks[essay] ?? [], last = used.at(-1), open = last !== undefined && now - last < LOOK_MS, wasOpen = useRef(open);
-  useEffect(() => { if (wasOpen.current && !open) chime(1); wasOpen.current = open; }, [open]);
+  const used = clock.looks[essay] ?? [], last = used.at(-1), open = last !== undefined && now - last < LOOK_MS;
   const go = () => { const looks = [0, 1].map(e => [...(clock.looks[e] ?? []), ...(e === essay ? [Date.now()] : [])]); store.set<ClockData>('clock', 'now', { ...clock, looks }); };
   return (
     <div className="looks">

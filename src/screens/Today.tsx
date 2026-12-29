@@ -1,11 +1,11 @@
 import { useRef, useEffect } from 'react';
-import { checkId, daysBetween, EXAM_DATE, FIRST_DATE, homeDate, longDay, nextStep, RULE_FROM, shortDay, stepId } from '../lib/rules.ts';
+import { checkId, daysBetween, EXAM_DATE, FIRST_DATE, homeDate, leftOver, longDay, nextStep, RULE_FROM, shortDay, stepId } from '../lib/rules.ts';
 import { isDone, setDone } from '../lib/progress.ts';
 import { href } from '../lib/route.ts';
 import { useStore } from '../lib/store.ts';
 import type { Day, MarkData, Pack, Step } from '../lib/types.ts';
 import { useToday } from '../lib/useNow.ts';
-import { hours, Page, Rich } from '../ui/bits.tsx';
+import { hours, Page, plural, Rich } from '../ui/bits.tsx';
 
 export function Today({ date }: { date?: string }) {
   const { pack } = useStore(), today = useToday();
@@ -67,6 +67,7 @@ function DayPlan({ day, today }: { day: Day; today: string }) {
       <p className="muted"><b>You need:</b> {day.need}</p>
       {day.content_note && <p className="note"><Rich text={day.content_note} /></p>}
       <Targets />
+      {day.date === today && <Earlier today={today} />}
       <h2>{next < 0 ? 'Everything is done' : `${done.length} of ${day.steps.length} done`} <small>{next < 0 ? hours(total) : `${hours(leftMin)} left`}</small></h2>
       <ol className="steps">
         {day.steps.map((step, i) => <StepRow key={i} step={step} id={stepId(day.date, i)} isNext={i === next && day.date <= today} day={day} today={today} />)}
@@ -82,6 +83,16 @@ function DayPlan({ day, today }: { day: Day; today: string }) {
 
 export function AfterRehearsal({ rows }: { rows: { if: string; do: string }[] }) {
   return <section><h2>If this happened, do this</h2><dl className="pairs">{rows.map(r => <div key={r.if}><dt>{r.if}</dt><dd>{r.do}</dd></div>)}</dl></section>;
+}
+
+/** Steps she has not finished on earlier days, with a way back to each day. */
+function Earlier({ today }: { today: string }) {
+  const s = useStore(), days = s.account?.role === 'student' ? leftOver(s.pack!, today, isDone) : [];
+  if (!days.length) return null;
+  return (
+    <section className="note" aria-labelledby="earlier"><p id="earlier"><b>Not finished from earlier days</b></p>
+      <div className="row">{days.map(d => <a key={d.date} className="btn" href={href('day', d.date)}>{shortDay(d.date)}: {plural(d.steps, 'step')}, {hours(d.minutes)}</a>)}</div></section>
+  );
 }
 
 /** The three targets from the last essay she marked. */

@@ -22,6 +22,14 @@ export const checkId = (date: string, i: number) => `${date}:c${i}`;
 
 /** The day to show first: today during the programme, the first day before it. */
 export const homeDate = (pack: Pack, today: string) => today < FIRST_DATE ? FIRST_DATE : today >= EXAM_DATE ? EXAM_DATE : pack.days.some(d => d.date === today) ? today : FIRST_DATE;
+/** Work left from earlier days, so that a missed day never just disappears. Breaks don't count, and nothing is raised on exam day. */
+export function leftOver(pack: Pack, today: string, done: (id: string) => boolean): { date: string; steps: number; minutes: number }[] {
+  if (today >= EXAM_DATE) return [];
+  return pack.days.filter(d => d.date < today).map(d => {
+    const left = d.steps.filter((s, i) => s.type !== 'break' && !done(stepId(d.date, i)));
+    return { date: d.date, steps: left.length, minutes: left.reduce((n, s) => n + s.minutes, 0) };
+  }).filter(d => d.steps);
+}
 export const nextStep = (day: Day, done: (id: string) => boolean) => day.steps.findIndex((_, i) => !done(stepId(day.date, i)));
 
 // --- Questions
@@ -33,6 +41,8 @@ export function notesWait(pack: Pack, q: Question, today: string, marks: MarkDat
   if (q.notes_from && today < q.notes_from) return { why: 'day', date: q.notes_from };
   return q.notes_after ? essayWait(pack, q.notes_after, today, marks) : null;
 }
+/** A timed essay counts as written once its step is ticked, or once 90 minutes have passed since 1pm on its day. */
+export const isWritten = (e: Essay, now: number, ticked: boolean) => ticked || now >= onePm(e.sat) + 90 * MIN;
 export const mapsWait = (pack: Pack, book: 'begum' | 'tharoor', today: string, marks: MarkData[]) => essayWait(pack, pack.books[book].maps_after, today, marks);
 function essayWait(pack: Pack, key: string, today: string, marks: MarkData[]): Wait {
   const essay = pack.essays.find(e => e.key === key)!;
@@ -53,24 +63,36 @@ export function findRound(items: FindItem[], state: (id: string) => FindData | u
 export const isTaught = (c: Card, today: string) => c.from <= today;
 /** Missed: back tomorrow. Right: back after 2 days, then 3, then not again before the exam unless she chooses to. */
 export function markCard(old: CardData | undefined, right: boolean, today: string): CardData {
-  // A card missed today still comes back tomorrow, even if she gets it right later today.
-  if (right && old?.last === 'missed' && old.on === today) return { ...old, right: old.right + 1 };
+  // Getting it right again on the same day never moves its return. A card missed today still comes back tomorrow,
+  // and three goes in one afternoon are not the same as three days.
+  if (right && old?.on === today) return { ...old, right: old.right + 1 };
   const run = right ? (old?.run ?? 0) + 1 : 0;
   const gap = right ? [2, 3][run - 1] ?? null : 1;
   const due = gap === null ? null : addDays(today, gap);
   return { last: right ? 'right' : 'missed', on: today, due: due && due < EXAM_DATE ? due : null, run, right: (old?.right ?? 0) + (right ? 1 : 0), missed: (old?.missed ?? 0) + (right ? 0 : 1) };
 }
 export interface Deck { missed: string[]; review: string[]; fresh: string[] }
+/** Takes one book's cards and the other's in turn, so that neither book waits for the other to finish. */
+function inTurn(cards: Card[]): Card[] {
+  const a = cards.filter(c => c.book === 'begum'), b = cards.filter(c => c.book === 'tharoor');
+  return Array.from({ length: Math.max(a.length, b.length) }, (_, i) => [a[i], b[i]]).flat().filter((c): c is Card => Boolean(c));
+}
 /** Today's cards: ones she missed first, then ones due again, then new ones. */
 export function deck(cards: Card[], state: (id: string) => CardData | undefined, today: string): Deck {
   const d: Deck = { missed: [], review: [], fresh: [] };
-  for (const c of cards) {
+  for (const c of inTurn(cards)) {
     if (!isTaught(c, today)) continue;
     const s = state(c.id);
     if (!s) d.fresh.push(c.id);
     else if (s.due && s.due <= today) (s.last === 'missed' ? d.missed : d.review).push(c.id);
   }
   return d;
+}
+
+/** One round. Half of it is kept for new cards, so that cards coming back can never keep the new ones out. Either half may use room that the other leaves. */
+export function cardRound(d: Deck, size: number): string[] {
+  const back = [...d.missed, ...d.review], fresh = d.fresh.slice(0, Math.max(Math.floor(size / 2), size - back.length));
+  return [...back.slice(0, size - fresh.length), ...fresh];
 }
 
 // --- Exam clock

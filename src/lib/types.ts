@@ -58,7 +58,8 @@ export interface CardData { last: 'right' | 'missed'; on: string; due: string | 
 /** A plan for one question. `paper` means that she wrote it by hand. `shown` means that she has seen the notes. */
 export interface AttemptData { question: string; made: string; started?: number; answer: string; points: string; objection: string; paper?: boolean; shown?: boolean; kept?: boolean }
 export type Grade = 'two_two' | 'two_one' | 'first';
-export interface MarkData { essay: string; made: string; grades: Record<string, Grade>; targets: string[]; done?: boolean; paper?: boolean; kept?: boolean }
+/** `editing` means that she is changing marks she had finished. They still count until she finishes again. */
+export interface MarkData { essay: string; made: string; grades: Record<string, Grade>; targets: string[]; done?: boolean; editing?: boolean; paper?: boolean; kept?: boolean }
 export interface ClockData { mode: 'one' | 'full'; start: number; essay: string | null; question: string | null; looks: number[][]; ended?: number; closed?: boolean }
 
 /** Her answers in one lesson. Each part shows its answers only once she has tried it. */

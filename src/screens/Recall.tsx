@@ -1,5 +1,5 @@
 import { useLayoutEffect, useMemo, useRef, useState } from 'react';
-import { deck, isTaught, longDay, markCard } from '../lib/rules.ts';
+import { cardRound, deck, isTaught, longDay, markCard } from '../lib/rules.ts';
 import { isDone, setDone } from '../lib/progress.ts';
 import { href } from '../lib/route.ts';
 import { store, useStore } from '../lib/store.ts';
@@ -25,7 +25,7 @@ export function Recall({ set }: { set?: string }) {
   if (round) return <Sitting key={round.title + round.ids.length + round.practice} round={round} today={today} onEnd={setRound} />;
 
   const cards = pack.cards.filter(c => book === 'both' || c.book === book);
-  const d = deck(cards, stateOf, today), due = [...d.missed, ...d.review, ...d.fresh];
+  const d = deck(cards, stateOf, today), due = cardRound(d, SITTING);
   const chapters = [...new Map(cards.filter(c => isTaught(c, today)).map(c => [`${c.book}:${c.chapter}`, c])).values()];
   const todays = pack.days.find(x => x.date === today), ti = todays?.steps.findIndex(s => s.type === 'recall') ?? -1;
   const first = cards.map(c => c.from).sort()[0]!;
@@ -37,7 +37,7 @@ export function Recall({ set }: { set?: string }) {
         <dl className="counts">
           <div><dt>Missed last time</dt><dd>{d.missed.length}</dd></div><div><dt>Due again</dt><dd>{d.review.length}</dd></div><div><dt>New</dt><dd>{d.fresh.length}</dd></div>
         </dl>
-        {due.length ? <p><button type="button" className="btn main wide" onClick={() => setRound({ title: 'Today’s cards', ids: due.slice(0, SITTING) })}>Start {plural(Math.min(due.length, SITTING), 'card')}</button></p>
+        {due.length ? <p><button type="button" className="btn main wide" onClick={() => setRound({ title: 'Today’s cards', ids: due })}>Start {plural(due.length, 'card')}</button></p>
           : <p className="note">Nothing is due. You can still practise a chapter below.</p>}
         <h2>Practise a chapter</h2>
         <ul className="list">{chapters.map(c => {

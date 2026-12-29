@@ -3,7 +3,7 @@ import { href, useRoute } from './lib/route.ts';
 import { useStore, type SyncState } from './lib/store.ts';
 import { useUpdate } from './lib/update.ts';
 import { About, SignIn } from './screens/Account.tsx';
-import { Clock, runningClock } from './screens/Clock.tsx';
+import { Clock, ClockWatch, runningClock } from './screens/Clock.tsx';
 import { FindIt } from './screens/FindIt.tsx';
 import { Lab, LabQuestion, Ways } from './screens/Lab.tsx';
 import { Lesson, Lessons } from './screens/Lessons.tsx';
@@ -31,6 +31,11 @@ const NAV: Link[] = [
 const SYNC: Record<SyncState, string> = { saved: 'Saved', busy: 'Saving', waiting: 'Saved on this device', 'signed-out': 'Sign in to save online', trouble: 'Saved on this device' };
 
 export function App() {
+  const s = useStore(), [screen] = useRoute(), running = s.ready && s.account && s.pack ? runningClock() : null;
+  return <>{running && <ClockWatch key={running.start} clock={running} here={screen === 'clock'} />}<Screens /></>;
+}
+
+function Screens() {
   const s = useStore(), [screen = '', a, b] = useRoute(), update = useUpdate();
   if (!s.ready) return null;
   if (!s.account || !s.pack) return <SignIn />;

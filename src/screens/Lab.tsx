@@ -1,11 +1,11 @@
 import { useState } from 'react';
-import { canSeeQuestion, countdown, longDay, mapsWait, notesWait, type Wait } from '../lib/rules.ts';
-import { tick } from '../lib/progress.ts';
+import { canSeeQuestion, countdown, isWritten, longDay, mapsWait, notesWait, type Wait } from '../lib/rules.ts';
+import { isDone, tick } from '../lib/progress.ts';
 import { href } from '../lib/route.ts';
 import { newId, store, useStore } from '../lib/store.ts';
 import type { AttemptData, Book, MarkData, Question, Rec } from '../lib/types.ts';
 import { useNow, useToday } from '../lib/useNow.ts';
-import { BOOK, BookSwitch, Choice, Field, Page, plural, Rich, useBook } from '../ui/bits.tsx';
+import { BOOK, BookSwitch, Choice, Confirm, Field, Page, plural, Rich, useBook } from '../ui/bits.tsx';
 
 const marksNow = () => store.all<MarkData>('mark').map(m => m.data);
 const attemptsAt = (q: string) => store.all<AttemptData>('attempt').filter(a => a.data.question === q).sort((a, b) => b.data.made.localeCompare(a.data.made));
@@ -42,14 +42,22 @@ function QuestionList({ list }: { list: Question[] }) {
   })}</ul>;
 }
 function WaitNote({ wait, what }: { wait: NonNullable<Wait>; what: string }) {
-  const s = useStore();
+  const s = useStore(), now = useNow(20_000), [asking, setAsking] = useState(false);
   if (wait.why === 'day') return <p className="note">{what} open on {longDay(wait.date)}.</p>;
   const e = wait.essay;
+  if (!isWritten(e, now, isDone(e.key))) return (
+    <div className="note">
+      <p>{what} open when you’ve written {e.title.toLowerCase()} and marked it yourself. If you’ve already written it, tick it on Today.</p>
+      <div className="row"><a className="btn" href={href('clock', e.key)}>Go to the exam clock</a><a className="btn" href={href('day', e.sat)}>Go to Today</a></div>
+    </div>
+  );
   return (
     <div className="note">
       <p>{what} open when you’ve marked {e.title.toLowerCase()} yourself. Marking first shows you more.</p>
       <div className="row"><a className="btn" href={href('mark', e.key)}>Mark it here</a>
-        <button type="button" className="btn" onClick={() => s.set<MarkData>('mark', newId(), { essay: e.key, made: new Date().toISOString(), grades: {}, targets: [], done: true, paper: true })}>I’ve marked it on paper</button></div>
+        <button type="button" className="btn" onClick={() => setAsking(true)}>I’ve marked it on paper</button></div>
+      {asking && <Confirm title="Have you written and marked it?" yes="Yes, open the notes" no="Not yet" onClose={() => setAsking(false)}
+        onYes={() => s.set<MarkData>('mark', newId(), { essay: e.key, made: new Date().toISOString(), grades: {}, targets: [], done: true, paper: true })}>Once you’ve read the notes, you can’t mark {e.title.toLowerCase()} with fresh eyes.</Confirm>}
     </div>
   );
 }
