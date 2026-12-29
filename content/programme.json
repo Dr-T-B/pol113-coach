@@ -1,0 +1,655 @@
+{
+  "lesson_order": [
+    {
+      "id": "LS01",
+      "code": "S1",
+      "title": "What the paper asks and how it is marked",
+      "day": "2026-12-30"
+    },
+    {
+      "id": "LS02",
+      "code": "S2",
+      "title": "Reading a book as an argument",
+      "day": "2026-12-30"
+    },
+    {
+      "id": "LS03",
+      "code": "B0",
+      "title": "Begum, Introduction",
+      "day": "2026-12-31"
+    },
+    {
+      "id": "LS04",
+      "code": "B1",
+      "title": "Begum, Chapter 1",
+      "day": "2026-12-31"
+    },
+    {
+      "id": "LS05",
+      "code": "B2",
+      "title": "Begum, Chapter 2",
+      "day": "2026-12-31"
+    },
+    {
+      "id": "LS06",
+      "code": "T1",
+      "title": "Tharoor, Chapter 1",
+      "day": "2026-12-31"
+    },
+    {
+      "id": "LS07",
+      "code": "T2",
+      "title": "Tharoor, Chapter 2",
+      "day": "2026-12-31"
+    },
+    {
+      "id": "LS08",
+      "code": "S3",
+      "title": "From question to plan to paragraph",
+      "day": "2027-01-01"
+    },
+    {
+      "id": "LS09",
+      "code": "B3",
+      "title": "Begum, Chapter 3",
+      "day": "2027-01-01"
+    },
+    {
+      "id": "LS10",
+      "code": "B4",
+      "title": "Begum, Chapter 4",
+      "day": "2027-01-01"
+    },
+    {
+      "id": "LS11",
+      "code": "T3",
+      "title": "Tharoor, Chapter 3",
+      "day": "2027-01-01"
+    },
+    {
+      "id": "LS12",
+      "code": "T4",
+      "title": "Tharoor, Chapter 4",
+      "day": "2027-01-01"
+    },
+    {
+      "id": "LS13",
+      "code": "B5",
+      "title": "Begum, Chapter 5",
+      "day": "2027-01-02"
+    },
+    {
+      "id": "LS14",
+      "code": "T5",
+      "title": "Tharoor, Chapter 5",
+      "day": "2027-01-02"
+    },
+    {
+      "id": "LS15",
+      "code": "T6",
+      "title": "Tharoor, Chapter 6",
+      "day": "2027-01-03"
+    },
+    {
+      "id": "LS16",
+      "code": "T7",
+      "title": "Tharoor, Chapter 7",
+      "day": "2027-01-03"
+    },
+    {
+      "id": "LS17",
+      "code": "T8",
+      "title": "Tharoor, Chapter 8",
+      "day": "2027-01-03"
+    },
+    {
+      "id": "LS18",
+      "code": "S4",
+      "title": "Two essays in three hours",
+      "day": "2027-01-04"
+    }
+  ],
+  "days": [
+    {
+      "date": "2026-12-30",
+      "name": "Wednesday 30 December",
+      "goal": "See where you are starting from, learn how the exam works, and learn how to read a book as an argument.",
+      "need": "Both printed books, paper, a pen and a timer.",
+      "steps": [
+        {
+          "type": "plan",
+          "title": "Practice plan 1",
+          "minutes": 10,
+          "paper": "Question 2, the example from the practice paper",
+          "question": "In From Sylhet to Spitalfields, how does Shabna Begum examine how the Bengali squatters staked a claim to Spitalfields, what influenced them in that process, and what the short-term and long-term consequences of their actions were?"
+        },
+        {
+          "type": "plan",
+          "title": "Practice plan 2",
+          "minutes": 10,
+          "paper": "Question 1, practice question written for this pack",
+          "question": "In Inglorious Empire, how does Tharoor examine the way Britain profited from India, what drove that process, and what were its short-term and long-term consequences?"
+        },
+        {
+          "type": "lesson",
+          "lesson": "LS01",
+          "minutes": 35
+        },
+        {
+          "type": "lesson",
+          "lesson": "LS02",
+          "minutes": 35
+        },
+        {
+          "type": "background",
+          "title": "Tharoor’s Preface",
+          "minutes": 30,
+          "detail": "In your printed copy. Why did he write the book, and what does he say it does not try to do?",
+          "url": null
+        },
+        {
+          "type": "background",
+          "title": "Tharoor’s talk at St Antony’s College, Oxford (2017)",
+          "minutes": 31,
+          "detail": "Which parts of his case does he lead with? How does he treat the other side?",
+          "url": "https://podcasts.ox.ac.uk/era-darkness-british-empire-india"
+        },
+        {
+          "type": "background",
+          "title": "South Asian Britain: the Bengali Squatters’ Movement",
+          "minutes": 15,
+          "detail": "What order do events come in? Which people are named, and who is missing?",
+          "url": "https://southasianbritain.org/organizations/bengali-squatters-movement/"
+        },
+        {
+          "type": "check",
+          "title": "Check your answers",
+          "minutes": 10
+        }
+      ],
+      "self_check": [
+        "Both practice plans are finished, dated and put somewhere safe.",
+        "I can name the three criteria that carry most of the marks.",
+        "I can name the four layers of a chapter.",
+        "I have written three short notes in my own words, one for each background source."
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "name": "Thursday 31 December",
+      "goal": "Learn how Begum’s squatters began to claim a home, and how Tharoor argues that Britain profited from India.",
+      "need": "Both printed books, paper, a pen and a timer. Take a proper break after Lesson 5.",
+      "steps": [
+        {
+          "type": "lesson",
+          "lesson": "LS03",
+          "minutes": 35
+        },
+        {
+          "type": "lesson",
+          "lesson": "LS04",
+          "minutes": 35
+        },
+        {
+          "type": "lesson",
+          "lesson": "LS05",
+          "minutes": 35
+        },
+        {
+          "type": "lesson",
+          "lesson": "LS06",
+          "minutes": 35
+        },
+        {
+          "type": "lesson",
+          "lesson": "LS07",
+          "minutes": 35
+        },
+        {
+          "type": "recall",
+          "title": "Sixteen quick questions",
+          "minutes": 10,
+          "cards": [
+            "R1",
+            "R4",
+            "R5",
+            "C4",
+            "C5",
+            "S1",
+            "S4",
+            "I5",
+            "M1",
+            "E1",
+            "E2",
+            "E5",
+            "E7",
+            "G3",
+            "G9",
+            "K7"
+          ]
+        },
+        {
+          "type": "improve",
+          "title": "Improve one paragraph for each book",
+          "minutes": 40,
+          "detail": [
+            "Choose one paragraph you wrote today on Begum and one on Tharoor.",
+            "Check each against the self-mark sheet at the end of this pack. Pick the two weakest points.",
+            "Rewrite each paragraph by hand, fixing those two points only. Allow 20 minutes for each.",
+            "Keep both versions."
+          ]
+        },
+        {
+          "type": "check",
+          "title": "Check your answers and read today’s cards",
+          "minutes": 20
+        }
+      ],
+      "self_check": [
+        "I can explain Begum’s method in two sentences.",
+        "I can explain one British policy as a mechanism: who made it, how it worked and who gained.",
+        "I got at least 10 of the 16 quick questions right. I have starred the ones I missed.",
+        "I have two rewritten paragraphs."
+      ],
+      "content_note": "**Content note.** Begum’s Chapter 2 prints racist slurs and describes attacks on families in their homes. The passages that you are asked to read are part of that history. Skip any word that you do not want to read, and take a break when you need one."
+    },
+    {
+      "date": "2027-01-01",
+      "name": "Friday 1 January",
+      "goal": "Learn to plan in ten minutes. See how squatters won their homes, and how Tharoor tests Britain’s claims about law and unity.",
+      "need": "Both printed books, paper, a pen and a timer. Take a proper break after Lesson 10.",
+      "steps": [
+        {
+          "type": "lesson",
+          "lesson": "LS08",
+          "minutes": 35
+        },
+        {
+          "type": "lesson",
+          "lesson": "LS09",
+          "minutes": 35
+        },
+        {
+          "type": "lesson",
+          "lesson": "LS10",
+          "minutes": 35
+        },
+        {
+          "type": "lesson",
+          "lesson": "LS11",
+          "minutes": 35
+        },
+        {
+          "type": "lesson",
+          "lesson": "LS12",
+          "minutes": 35
+        },
+        {
+          "type": "recall",
+          "title": "Sixteen quick questions",
+          "minutes": 10,
+          "cards": [
+            "I6",
+            "S8",
+            "S16",
+            "I8",
+            "S10",
+            "O4",
+            "O7",
+            "L4",
+            "G6",
+            "G7",
+            "K2",
+            "V1",
+            "V2",
+            "V4",
+            "V6",
+            "K4"
+          ]
+        },
+        {
+          "type": "improve",
+          "title": "Improve one paragraph for each book",
+          "minutes": 30,
+          "detail": [
+            "Choose one paragraph you wrote today on Begum and one on Tharoor.",
+            "Write C, E, X and T in the margin where each of the four moves begins. If one is missing, that is what to fix.",
+            "Rewrite each paragraph by hand. Allow 15 minutes for each.",
+            "Keep both versions."
+          ]
+        },
+        {
+          "type": "check",
+          "title": "Check your answers and read today’s cards",
+          "minutes": 20
+        }
+      ],
+      "self_check": [
+        "I can plan a question in ten minutes.",
+        "I can give two different answers to ‘did the squatters win?’",
+        "I can explain divide and rule as a chain of causes.",
+        "I got at least 10 of the 16 quick questions right. I have starred the ones I missed."
+      ],
+      "content_note": "**Content note.** Begum’s Chapter 3 prints racist slurs, one of them in a section heading, and describes street violence. Tharoor’s Chapter 4 deals with the violence of partition. The passages that you are asked to read avoid the worst of it. Take a break when you need one."
+    },
+    {
+      "date": "2027-01-02",
+      "name": "Saturday 2 January",
+      "goal": "Finish both morning lessons, then write your first full essay at 1pm.",
+      "need": "Both printed books, plenty of lined paper, two pens and a timer. Find Wednesday’s first practice plan, but do not look at it until you have marked your essay. For the essay, clear everything from the desk except From Sylhet to Spitalfields.",
+      "steps": [
+        {
+          "type": "lesson",
+          "lesson": "LS13",
+          "minutes": 35
+        },
+        {
+          "type": "lesson",
+          "lesson": "LS14",
+          "minutes": 35
+        },
+        {
+          "type": "check",
+          "title": "Check your answers and read today’s cards. Then lunch",
+          "minutes": 20
+        },
+        {
+          "type": "timed",
+          "title": "Timed essay 1 (start at 1pm)",
+          "minutes": 90,
+          "question_id": "Q2-00",
+          "sealed": false
+        },
+        {
+          "type": "break",
+          "title": "Break, away from your desk",
+          "minutes": 15
+        },
+        {
+          "type": "selfmark",
+          "title": "Mark your own essay",
+          "minutes": 30
+        }
+      ],
+      "self_check": [
+        "I wrote for the full 90 minutes and stopped.",
+        "I answered all five parts of the question.",
+        "I have given my essay a band for each criterion.",
+        "I have written down three targets."
+      ],
+      "content_note": "**Content note.** Tharoor’s Chapter 5 is about famine, forced migration and a massacre. You only need the passages in the lesson. Take a break when you need one."
+    },
+    {
+      "date": "2027-01-03",
+      "name": "Sunday 3 January",
+      "goal": "Finish Tharoor in the morning, then write your second full essay at 1pm.",
+      "need": "Both printed books, plenty of lined paper, two pens and a timer. For the essay, clear everything from the desk except Inglorious Empire. You also need the sealed question.",
+      "steps": [
+        {
+          "type": "lesson",
+          "lesson": "LS15",
+          "minutes": 35
+        },
+        {
+          "type": "lesson",
+          "lesson": "LS16",
+          "minutes": 35
+        },
+        {
+          "type": "lesson",
+          "lesson": "LS17",
+          "minutes": 35
+        },
+        {
+          "type": "check",
+          "title": "Check your answers and read today’s cards. Then lunch",
+          "minutes": 20
+        },
+        {
+          "type": "timed",
+          "title": "Timed essay 2 (start at 1pm)",
+          "minutes": 90,
+          "question_id": "SQ1-A",
+          "sealed": true
+        },
+        {
+          "type": "break",
+          "title": "Break, away from your desk",
+          "minutes": 15
+        },
+        {
+          "type": "selfmark",
+          "title": "Mark your own essay",
+          "minutes": 30
+        }
+      ],
+      "self_check": [
+        "I planned for ten minutes before I wrote.",
+        "I used no more than three look-ups.",
+        "I have given my essay a band for each criterion.",
+        "I have three targets, and I have compared them with yesterday’s."
+      ]
+    },
+    {
+      "date": "2027-01-04",
+      "name": "Monday 4 January",
+      "goal": "Repair what the two essays showed, and get your exam timing ready.",
+      "need": "Both printed books, both of your timed essays, Wednesday’s second practice plan, paper, a pen and a timer.",
+      "steps": [
+        {
+          "type": "lesson",
+          "lesson": "LS18",
+          "minutes": 35
+        },
+        {
+          "type": "rewrite",
+          "title": "Rewrite two weak paragraphs",
+          "minutes": 40,
+          "detail": [
+            "Look at your three targets from each essay. Choose the one that appears twice, or the one that costs you most.",
+            "Pick one paragraph from each essay that shows the problem.",
+            "Rewrite both by hand. Fix that one problem only. Allow 20 minutes for each.",
+            "Under each new paragraph, write one sentence saying what you changed and why."
+          ]
+        },
+        {
+          "type": "planset",
+          "title": "Three ten-minute plans",
+          "minutes": 30,
+          "questions": [
+            "Q1-06",
+            "Q1-08",
+            "Q1-10"
+          ]
+        },
+        {
+          "type": "background",
+          "title": "LSE lecture: Economic impacts and legacies of British rule in India",
+          "minutes": 87,
+          "detail": "Bishnupriya Gupta, December 2025. Where does an economist agree with Tharoor, and where does she see it differently? Stop halfway if you are tired. Rest matters more.",
+          "url": "https://lse.ac.uk/lse-player/economic-impacts-and-legacies-of-british-rule-in-india"
+        },
+        {
+          "type": "check",
+          "title": "Check your answers and compare your plans",
+          "minutes": 15
+        }
+      ],
+      "self_check": [
+        "I know which essay I will answer first.",
+        "I know what to do at 2:30.",
+        "I have fixed one repeated problem.",
+        "I have planned three different kinds of question on Tharoor."
+      ],
+      "also_notes": [
+        "Q1-01"
+      ]
+    },
+    {
+      "date": "2027-01-05",
+      "name": "Tuesday 5 January",
+      "goal": "Sit the whole exam once, at the real time, so that Thursday feels familiar.",
+      "need": "Clean copies of both printed books, plenty of lined paper, at least two pens and a clock. You also need the sealed paper. Someone else should keep it until 1pm.",
+      "steps": [
+        {
+          "type": "rehearsal",
+          "title": "Full rehearsal (1pm to 4pm)",
+          "minutes": 180,
+          "question_ids": [
+            "SQ1-B",
+            "SQ2-A"
+          ],
+          "sealed": true
+        }
+      ],
+      "after": [
+        {
+          "if": "The first essay ran past 2:30",
+          "do": "Practise stopping. On Thursday, write 2:30 at the top of your plan. When the clock reaches it, finish the sentence and move on."
+        },
+        {
+          "if": "The second essay had no ending",
+          "do": "Write the main sentence of your conclusion in the plan, before you begin the essay."
+        },
+        {
+          "if": "You did not know how to start",
+          "do": "Write C, M, V and E down the page: claim, method, voice, evidence. Fill in whichever comes first."
+        },
+        {
+          "if": "You kept opening the books",
+          "do": "Leave a short line where something is missing and keep writing. Look up three things at most, all in the last ten minutes."
+        },
+        {
+          "if": "You told the story and did not argue",
+          "do": "Read only the first sentence of each paragraph. Rewrite the two weakest as claims."
+        },
+        {
+          "if": "You mixed up who said what",
+          "do": "Take ten cards and say the speaker aloud before the fact."
+        }
+      ],
+      "self_check": [
+        "I stopped the first essay at 2:30.",
+        "I used no more than three look-ups in each essay.",
+        "Both essays have a conclusion, even a short one.",
+        "I have put both essays away until tomorrow."
+      ]
+    },
+    {
+      "date": "2027-01-06",
+      "name": "Wednesday 6 January",
+      "goal": "Learn from the rehearsal, check your books and stop by 6pm.",
+      "need": "Your two rehearsal essays, both printed books, a pen, paper and a timer.",
+      "steps": [
+        {
+          "type": "selfmark",
+          "title": "Mark your two rehearsal essays",
+          "minutes": 35,
+          "double": true
+        },
+        {
+          "type": "quickplans",
+          "title": "Two five-minute plans",
+          "minutes": 10,
+          "questions": [
+            "Q1-02",
+            "Q2-03"
+          ]
+        },
+        {
+          "type": "recall",
+          "title": "Twelve quick questions",
+          "minutes": 10,
+          "cards": [
+            "R1",
+            "S2",
+            "I5",
+            "S10",
+            "O2",
+            "L4",
+            "M1",
+            "G3",
+            "V6",
+            "F2",
+            "B9",
+            "K4"
+          ]
+        },
+        {
+          "type": "findit",
+          "title": "Find It",
+          "minutes": 15,
+          "items": [
+            "C5",
+            "S4",
+            "O5",
+            "O2",
+            "L7",
+            "E1",
+            "G7",
+            "V2",
+            "B1",
+            "A2"
+          ]
+        },
+        {
+          "type": "cleancopy",
+          "title": "Check your books and pack your bag",
+          "minutes": 15,
+          "detail": [
+            "Turn every page of both books. Take out loose notes, tabs and sticky notes.",
+            "Rub out any pencil marks. If you find ink or highlighter, decide today which copy to take instead, and ask your School if you are unsure.",
+            "Pack both books, at least two pens and your student card.",
+            "Check the room and start time on MySIS. Decide when you will leave home."
+          ]
+        },
+        {
+          "type": "readanswers",
+          "title": "Read the answers file, then stop",
+          "minutes": 20
+        }
+      ],
+      "exam_day": [
+        [
+          "Morning",
+          "Eat something. Do not learn anything new. Read your three targets once if it helps."
+        ],
+        [
+          "Before 1:00",
+          "Arrive early. These sheets, your cards and your phone do not come to the desk."
+        ],
+        [
+          "1:00–1:10",
+          "Read both questions. Plan the first essay. Number the parts of the question."
+        ],
+        [
+          "1:10–2:20",
+          "Write. Leave a line between paragraphs."
+        ],
+        [
+          "2:20–2:30",
+          "Look up what you marked: three things at most, ninety seconds each. Check the essay. At 2:30, stop."
+        ],
+        [
+          "2:30–2:40",
+          "Plan the second essay."
+        ],
+        [
+          "2:40–3:50",
+          "Write."
+        ],
+        [
+          "3:50–4:00",
+          "Look up what you marked, by the same rule. Check the essay. If the first one has a gap, fill it now."
+        ]
+      ],
+      "self_check": [
+        "I have three targets for tomorrow, and no more than three.",
+        "Both books are clean and in my bag.",
+        "I know the room, the time and when I am leaving home.",
+        "I know which essay I will start with.",
+        "I have stopped for the day."
+      ]
+    }
+  ]
+}

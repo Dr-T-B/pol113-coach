@@ -1,0 +1,220 @@
+{
+  "id": "LS16",
+  "code": "T7",
+  "title": "Tharoor, Chapter 7: The (Im)Balance Sheet",
+  "book": "tharoor",
+  "chapter": "7",
+  "day": "2027-01-03",
+  "minutes": 35,
+  "outcomes": [
+    "LO1",
+    "LO7"
+  ],
+  "cards": [
+    "A1",
+    "B8",
+    "B9",
+    "K1",
+    "K5",
+    "M4",
+    "M3",
+    "A2"
+  ],
+  "student": {
+    "lesson_question": "How does Tharoor weigh the good against the bad?",
+    "recall": {
+      "minutes": 5,
+      "intro": "From Lesson 15. Write your answers before you look back.",
+      "prompts": [
+        "What is a ‘by-product’ in Tharoor’s argument?",
+        "Why, according to Tharoor, did India stop building locomotives?",
+        "What does Tharoor give the British ‘full credit’ for?"
+      ]
+    },
+    "priority_reading": {
+      "minutes": 6,
+      "passages": [
+        {
+          "section": "the chapter title (the first paragraph)",
+          "from": "As I prepare to wind up my arguments,",
+          "to": "under the oppressive heel of the ‘stout British boot’.",
+          "look_for": "How much he concedes, and the sentence where he takes some of it back."
+        },
+        {
+          "section": "Imperial Pretensions, Colonial Consequences",
+          "from": "If there were positive by-products for Indians",
+          "to": "the balance weighs heavily against the colonialists.",
+          "look_for": "His test, in his own words."
+        }
+      ],
+      "optional": {
+        "section": "The Moral Barrier",
+        "from": "Should the British policy on opium be excused",
+        "to": "indignant Will Durant.",
+        "look_for": "If you have two more minutes: a reply to ‘those were different times’."
+      }
+    },
+    "notes": {
+      "minutes": 8,
+      "sections": [
+        {
+          "heading": "What the chapter argues",
+          "paragraphs": [
+            "A balance sheet lists what you own and what you owe. Tharoor’s joke is in the brackets: the sheet does not balance. He accepts that some good was done, sometimes by good people. He argues that it does not come close to matching the harm, and that Britain should stop feeling proud of the empire without knowing what it did."
+          ]
+        },
+        {
+          "heading": "How he makes the case",
+          "paragraphs": [
+            "He starts by conceding. Before he attacks, he says that he does not want to discredit everything, and he praises an engineer, Arthur Cotton, by name (K1). It makes the reader trust him.",
+            "Then he changes the scale. Chapters 1 to 6 looked at one policy at a time. Now he compares whole economies over centuries, and quotes his opponents, Ferguson and James, at length.",
+            "He also answers a common objection: people in the past had different values. His reply is to show that people at the time already condemned the policy. On opium, one of them was Macaulay (M4)."
+          ]
+        },
+        {
+          "heading": "Three pieces of evidence to know well",
+          "paragraphs": [
+            "The by-product rule (B9). He is happy to acknowledge benefits, but only as by-products, not because they were meant for Indians. If you learn one idea from the book, learn this one.",
+            "Opium (B8). Growing and selling it were government monopolies. In 1921 Indian members of the legislature passed a ban. The government would not act on it. Profit beat a vote.",
+            "The poll (A1). In 2014, 59 per cent of people asked in a British survey were proud of the empire. This shows one group of readers that he wants to persuade."
+          ]
+        },
+        {
+          "heading": "One thing to question",
+          "paragraphs": [
+            "Does he keep to his own terms? He praises Cotton’s dam, which helped farmers. Later in the chapter he says that there are ‘simply no examples’ of the authorities putting Indians first. You could defend him by separating one good man from the system. You could also say that he overstates his case when he is angry. There is a second gap. Much of the argument rests on what India would have become if left alone, and he has already said that this cannot be proved (M3)."
+          ]
+        },
+        {
+          "heading": "Link to the exam",
+          "paragraphs": [
+            "This chapter gives you conclusions. When an essay asks ‘how convincing’, end by weighing, as he does. Do not add up good points and bad points. Say which kind of evidence matters most and why. He also gives you a limit on the case against empire: India’s slow growth after 1947 came partly from choices made by Indians (K5). Using that shows that you have read past the parts that agree with you. The next chapter turns from what happened to what should be done (A2)."
+          ]
+        }
+      ]
+    },
+    "key_terms": [
+      {
+        "term": "Balance sheet",
+        "meaning": "A list of gains and losses side by side."
+      },
+      {
+        "term": "Coda",
+        "meaning": "A short closing section."
+      },
+      {
+        "term": "Monopoly",
+        "meaning": "Being the only one allowed to sell something."
+      },
+      {
+        "term": "Postcolonial melancholia",
+        "meaning": "Paul Gilroy’s phrase for sadness about a lost empire."
+      },
+      {
+        "term": "Protectionism",
+        "meaning": "Limiting foreign trade to protect a country’s own businesses."
+      },
+      {
+        "term": "Anachronism",
+        "meaning": "Judging or describing the past by ideas that belong to another time."
+      }
+    ],
+    "task": {
+      "minutes": 12,
+      "title": "Write the conclusion first",
+      "instructions": [
+        "The question: does Tharoor give a fair account of British rule? Write one sentence with your answer (2 minutes).",
+        "Choose the concession that is hardest for him, and the piece of evidence that is hardest for his opponents (3 minutes).",
+        "Write a conclusion of about 100 words. Use both, and end with a judgement that has a condition in it (7 minutes)."
+      ]
+    },
+    "exit_check": {
+      "minutes": 4,
+      "questions": [
+        "State the by-product rule in one sentence.",
+        "How does Tharoor answer ‘people had different values then’?",
+        "Why does the 1921 opium vote matter?"
+      ]
+    },
+    "task_check": [
+      "**Hard for him:** Cotton’s dam against ‘simply no examples’ (K1), or his untestable claim about what India would have become (M3).",
+      "**Hard for his opponents:** the opium vote (B8), or the railway guarantee from Lesson 15.",
+      "**A condition sounds like this:** ‘fair as an answer to people who are proud of empire, but not a complete history of it’.",
+      "**To lift it:** say what ‘fair’ means. An open argument can be fair without being neutral.",
+      "A conclusion should not bring in new evidence. Use what an essay would already have shown."
+    ]
+  },
+  "tutor": {
+    "aim": "She can write a conclusion that weighs evidence and sets a condition.",
+    "before_you_start": [
+      "The question in this lesson is not in the question bank.",
+      "The chapter reprints a poem that contains a racist slur. It is not in her passages.",
+      "Leave out his comparison between twenty million acres and the size of France. The numbers do not match."
+    ],
+    "opening": "Ask her to describe a teacher she disliked, starting with one honest compliment. Does the compliment make the criticism weaker or stronger?",
+    "questions_timing": "She can read the teaching notes in about three minutes. Use the other five for two of these questions, and keep the rest for after the task.",
+    "questions": [
+      {
+        "ask": "Why does Tharoor praise Arthur Cotton before he attacks?",
+        "strong": "It shows that he can be fair, and it lets him separate good people from a bad system.",
+        "weak": "‘To be nice.’",
+        "follow_up": "Does ‘simply no examples’ undo that later?"
+      },
+      {
+        "ask": "What is clever about using Macaulay on opium?",
+        "strong": "Macaulay is one of his targets. When a target condemns the policy, nobody can say that it was normal for the time.",
+        "weak": "‘It proves that opium was bad.’",
+        "follow_up": "Can you use the same move in an essay on Begum?"
+      },
+      {
+        "ask": "Is a balance sheet the right way to judge an empire?",
+        "strong": "It forces you to count both sides. But some things, such as deaths and dignity, cannot be set against railways.",
+        "weak": "‘Yes, because it is fair.’",
+        "follow_up": "What would you put on the sheet that he leaves out?"
+      },
+      {
+        "ask": "Why does he bring up India’s own mistakes after 1947?",
+        "strong": "It limits his claim and makes it more believable. It also explains those choices as a reaction to empire.",
+        "weak": "‘To say that India was bad too.’",
+        "follow_up": "Is ‘a reaction to empire’ a fair excuse?"
+      }
+    ],
+    "mistakes": [
+      {
+        "mistake": "She counts good points and bad points.",
+        "correction": "Ask which one matters most, and why. Weighing is not counting."
+      },
+      {
+        "mistake": "She ends with ‘in conclusion, there are many arguments on both sides’.",
+        "correction": "Ban the phrase. She must say which side is stronger and on what condition."
+      }
+    ],
+    "recall_answers": [
+      {
+        "answer": "A benefit that British rule produced without aiming to.",
+        "card": "B9"
+      },
+      {
+        "answer": "He says that an Act of Parliament stopped it in 1912. This is disputed, so write ‘Tharoor says’.",
+        "card": "B3"
+      },
+      {
+        "answer": "Tea.",
+        "card": "B6"
+      }
+    ],
+    "task_guide": [
+      "The conclusion should answer the question in its first sentence.",
+      "Look for one concession (K1, K5 or M3) and one strong piece of evidence (B8 or B1).",
+      "The last sentence needs ‘if’, ‘as’, ‘unless’ or ‘only’.",
+      "New evidence in a conclusion usually means that the essay ran out of time."
+    ],
+    "exit_answers": [
+      "Benefits deserve acknowledgement only as by-products, because they were not meant for Indians.",
+      "He shows people at the time who condemned the same policy.",
+      "Elected Indians voted for a ban, and the government refused to act. It weakens the claim that Britain was preparing India for self-government."
+    ],
+    "stretch": "Tharoor ends the chapter with forgiveness, and says that it tells us more about India than about Britain. Is that generous, or one last criticism?",
+    "fifteen_minutes": "Read the by-products passage together. Ask the first and third questions. She writes only the last sentence of a conclusion."
+  }
+}

@@ -1,0 +1,242 @@
+{
+  "id": "LS08",
+  "code": "S3",
+  "title": "From question to plan to paragraph",
+  "book": "both",
+  "chapter": null,
+  "day": "2027-01-01",
+  "minutes": 35,
+  "outcomes": [
+    "LO5",
+    "LO7"
+  ],
+  "cards": [
+    "C4",
+    "C5",
+    "C8",
+    "S1",
+    "S3",
+    "S12",
+    "I5",
+    "G3",
+    "G4",
+    "G5",
+    "G9"
+  ],
+  "student": {
+    "lesson_question": "How do you turn a question into a plan in ten minutes?",
+    "recall": {
+      "minutes": 5,
+      "intro": "From earlier lessons. Write your answers before you look back.",
+      "prompts": [
+        "What are the four layers of a chapter?",
+        "What two residence rules kept Bengali families off the council waiting list?",
+        "What did Lytton admit in private in 1878?"
+      ]
+    },
+    "worked_example": {
+      "minutes": 6,
+      "title": "One question, ten minutes",
+      "intro": "The question: in From Sylhet to Spitalfields, how does Begum explain why Bengali families turned to squatting? Watch how the plan grows.",
+      "header": [
+        "Minutes",
+        "What to do",
+        "What it looks like"
+      ],
+      "widths": [
+        2.0,
+        5.6,
+        9.4
+      ],
+      "rows": [
+        [
+          "1–2",
+          "Underline the jobs. Write a one-sentence answer.",
+          "Jobs: ‘how does Begum explain’ and ‘why’. Answer: she explains it as the result of a system that shut families out, and as a claim to something they believed they had earned."
+        ],
+        [
+          "3–5",
+          "Write down evidence fast. Keep the best six pieces.",
+          "The 1971 Act (C4), the waiting list (C5), housing officers’ judgement (C8), Mashuk Miah (S3), Begum’s parents (S12), Abdul Kadir (S1, I5)."
+        ],
+        [
+          "6–7",
+          "Group it into three points.",
+          "1. The law brought families but no homes (C4, C5). 2. The council failed people even when the rules worked (C8, S3). 3. Some believed that they had a right (S1, I5)."
+        ],
+        [
+          "8",
+          "Add the best objection.",
+          "Was it only desperation? Begum’s own parents were tricked into it (S12)."
+        ],
+        [
+          "9",
+          "Put the points in order. Say why each needs the next.",
+          "Need explains the timing. It does not explain why families asked for rent books. That needs point 3."
+        ],
+        [
+          "10",
+          "Write your last sentence now.",
+          "Need explains when they squatted. A sense of right explains how."
+        ]
+      ],
+      "after": "The whole plan is about eighty words. It took ten minutes because most of the time went on choosing."
+    },
+    "notes": {
+      "minutes": 8,
+      "sections": [
+        {
+          "heading": "Why ten minutes is worth it",
+          "paragraphs": [
+            "A plan feels like lost writing time. It is the opposite. Most weak essays go wrong before the first sentence, because the writer starts with what they remember and not with what was asked. Ten minutes of planning saves you from writing for an hour in the wrong direction.",
+            "Your plan does not need to be neat. It needs four things: one sentence that answers the question, three or four points that build it, evidence under each point, and the best objection."
+          ]
+        },
+        {
+          "heading": "Four moves in every paragraph",
+          "paragraphs": [
+            "**Claim.** The first sentence answers part of the question. It is never an event or a date.",
+            "**Evidence.** One exact detail, with its speaker. A name, a place, a number or a short phrase is enough.",
+            "**Explain.** Say what the evidence proves. This is where ‘so what’ goes.",
+            "**Test and link.** Say how far it goes, or what someone might reply. Then point to the next paragraph."
+          ]
+        },
+        {
+          "heading": "What it looks like",
+          "paragraphs": [
+            "Here is one paragraph on the question in the table. ‘Begum shows that squatting was a response to a system that failed even when it worked. Mashuk Miah recalls that his family squatted to build up a year’s residence, won a council flat, and was then attacked there so badly that it left the next day (S3). A legal tenancy had not given them a home. Begum uses their return to squatting to argue that safety, as well as shelter, was missing from what the council offered. Not every family had this experience, but it explains why so many asked to be housed near each other, and not only to be housed.’",
+            "Count the moves. The claim comes first. The evidence takes one sentence, and it names the witness before his story begins. The rest is explanation and a limit."
+          ]
+        },
+        {
+          "heading": "Openings and endings",
+          "paragraphs": [
+            "An opening needs three sentences: what the question is really asking, your answer, and the route you will take. Do not begin with the author’s life or the history of India.",
+            "An ending should say something the opening could not. Go back to your answer and add what the essay has shown: how far, for whom, or on what condition. Write both in plain sentences."
+          ]
+        },
+        {
+          "heading": "If your mind goes blank",
+          "paragraphs": [
+            "Write C, M, V and E down the page: claim, method, voice, evidence. Fill in whichever comes first. Then write down the section headings that you remember from the chapter you know best. A heading usually brings back an argument."
+          ]
+        }
+      ]
+    },
+    "key_terms": [
+      {
+        "term": "Topic sentence",
+        "meaning": "The first sentence of a paragraph. It makes the paragraph’s claim."
+      },
+      {
+        "term": "Line of argument",
+        "meaning": "The one answer that runs through the whole essay."
+      },
+      {
+        "term": "Counter-argument",
+        "meaning": "The best case against your answer."
+      },
+      {
+        "term": "Signpost",
+        "meaning": "A few words that tell the reader where the essay is going."
+      }
+    ],
+    "task": {
+      "minutes": 12,
+      "title": "Plan, then prove it",
+      "instructions": [
+        "The question: in Inglorious Empire, how does Tharoor show that British rule made promises it did not keep?",
+        "Plan it in five minutes: one-sentence answer, three points, evidence under each, one objection.",
+        "Write your first paragraph by hand, using the four moves (6 minutes).",
+        "Put C, E, X and T in the margin where each move begins (1 minute). X is for ‘explain’."
+      ]
+    },
+    "exit_check": {
+      "minutes": 4,
+      "questions": [
+        "What four things must a plan contain?",
+        "What are the four moves in a paragraph?",
+        "What should you do first if your mind goes blank?"
+      ]
+    },
+    "task_check": [
+      "**One possible answer:** Tharoor sets public promises beside private words and actual numbers, so that Britain is judged by its own standard.",
+      "**Three points that work:** the promise of equal access to office (G3), what happened to someone who believed it (G4), and the reward for wartime support (G5).",
+      "**The strongest single piece of evidence** is Lytton’s letter, because it is private and against his own side (G9).",
+      "**A fair objection:** some reform did come, and a broken promise may show weakness or caution as well as bad faith.",
+      "If you cannot find an X in your paragraph, you have told a story. Add one sentence that starts ‘This matters because’."
+    ]
+  },
+  "tutor": {
+    "aim": "She can plan any essay in ten minutes and write a paragraph that argues.",
+    "before_you_start": [
+      "This is the most useful lesson for the exam. If time is short on Friday, protect this one.",
+      "The practice questions in this lesson are not in the question bank, so she can discuss them freely."
+    ],
+    "opening": "Give her one minute to persuade you of something small, such as where to eat tonight. Then ask which sentence was her claim, which was her evidence, and whether she dealt with your objection. She already knows how to do this.",
+    "questions_timing": "She can read the teaching notes in about three minutes. Use the other five for two of these questions, and keep the rest for after the task.",
+    "questions": [
+      {
+        "ask": "Why must the first sentence of a paragraph be a claim?",
+        "strong": "It tells the marker what the paragraph is for. If you read only first sentences, you should get the whole argument.",
+        "weak": "‘Because that is the rule.’",
+        "follow_up": "Read me your first sentences from yesterday. Do they make an argument?"
+      },
+      {
+        "ask": "What is the difference between evidence and explanation?",
+        "strong": "Evidence is what happened or was said. Explanation is what it proves about the question.",
+        "weak": "‘Explanation is when you add more detail.’ More detail is still evidence.",
+        "follow_up": "Give me one sentence of each about Abdul Kadir."
+      },
+      {
+        "ask": "Why put the objection in the plan, and not leave it for the end?",
+        "strong": "Because the answer to it may change the argument. If it arrives in the last paragraph, it looks added on.",
+        "weak": "‘To show both sides.’ That is balance, not argument.",
+        "follow_up": "Where in your plan would it hurt you most? Put it there."
+      },
+      {
+        "ask": "How would you know after ten minutes that a plan is good enough?",
+        "strong": "It answers every part of the question, and each point needs the one before it.",
+        "weak": "‘When I run out of ideas.’",
+        "follow_up": "Cross out your weakest point. Does the plan still answer the question?"
+      }
+    ],
+    "mistakes": [
+      {
+        "mistake": "She writes a list of topics and not a plan.",
+        "correction": "Ask her to turn each topic into a sentence that someone could disagree with."
+      },
+      {
+        "mistake": "She spends all ten minutes on evidence.",
+        "correction": "Cover the evidence and ask for her answer in one sentence. If she has none, start there."
+      }
+    ],
+    "recall_answers": [
+      {
+        "answer": "Claim, method, voice and evidence.",
+        "source": "Lesson 2"
+      },
+      {
+        "answer": "Five years in Greater London and 52 continuous weeks in Tower Hamlets.",
+        "card": "C5"
+      },
+      {
+        "answer": "That promises to educated Indians could never be kept, and that Britain had chosen to cheat them.",
+        "card": "G9"
+      }
+    ],
+    "task_guide": [
+      "The answer should be about how Tharoor shows it: promises set beside actions and private words.",
+      "Good evidence: the 1858 promise and the 4 per cent (G3), Banerjea’s dismissal (G4), the First World War (G5) and Lytton’s letter (G9).",
+      "Check the margin letters. X is the one most often missing.",
+      "If she wrote the promise, the breach and nothing else, ask what Tharoor gains by using Britain’s own words."
+    ],
+    "exit_answers": [
+      "One sentence that answers the question, three or four points, evidence under each, and the best objection.",
+      "Claim, evidence, explain, then test and link.",
+      "Write C, M, V and E down the page, fill in whichever comes first, then write down the section headings that you remember from the chapter you know best."
+    ],
+    "stretch": "Ask her to plan the same question again in four minutes, with a different line of argument. Which plan would she rather write?",
+    "fifteen_minutes": "Go through the ten-minute table. She does the five-minute plan aloud and writes only the first sentence of each paragraph."
+  }
+}

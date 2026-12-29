@@ -1,0 +1,226 @@
+{
+  "id": "LS13",
+  "code": "B5",
+  "title": "Begum, Chapter 5: ‘Tower Hamlets is not a place you live forever’",
+  "book": "begum",
+  "chapter": "5",
+  "day": "2027-01-02",
+  "minutes": 35,
+  "outcomes": [
+    "LO2",
+    "LO3",
+    "LO7"
+  ],
+  "cards": [
+    "L5",
+    "L6",
+    "L7",
+    "L9",
+    "L10",
+    "L11",
+    "L12",
+    "L13",
+    "L14",
+    "L15",
+    "L16",
+    "L1",
+    "C10",
+    "I7"
+  ],
+  "student": {
+    "lesson_question": "What is left of what the squatters won?",
+    "recall": {
+      "minutes": 5,
+      "intro": "From Lesson 10. Write your answers before you look back.",
+      "prompts": [
+        "How did Darcus Howe and Jashimuddin’s wife each define success?",
+        "What happened to the housing co-operatives in the long run?",
+        "Why did many older men advise against the patrols and the march?"
+      ]
+    },
+    "priority_reading": {
+      "minutes": 6,
+      "passages": [
+        {
+          "section": "THE VIOLENCE OF UN-HOMING",
+          "from": "Ruth Glass coined the term gentrification",
+          "to": "in the last few decades.",
+          "look_for": "The difference between losing a house and losing a neighbourhood."
+        },
+        {
+          "section": "SAVE BRICK LANE? (the two generations)",
+          "from": "This generational division echoes that of the 1970s,",
+          "to": "livelihood of the ‘curry capital’.",
+          "look_for": "What has changed sides since the 1970s, and what has not."
+        }
+      ],
+      "optional": {
+        "section": "SAVE BRICK LANE? (the last paragraph)",
+        "from": "This book has tried to offer space to people",
+        "to": "our hidden histories in the future.",
+        "look_for": "If you have two more minutes: what Begum says the book is for."
+      }
+    },
+    "notes": {
+      "minutes": 8,
+      "sections": [
+        {
+          "heading": "What the chapter argues",
+          "paragraphs": [
+            "A home can be lost without anyone breaking a window. Begum argues that Bengali families in Tower Hamlets are now being pushed out by prices, planning and redevelopment. She calls this ‘un-homing’, the same word that she uses for the racist attacks of the 1970s (L6). The struggle is therefore not finished, although it has changed: racism now, she says, is harder to see (L16). Its history is a tool for people today."
+          ]
+        },
+        {
+          "heading": "How she makes the case",
+          "paragraphs": [
+            "She changes her method. Chapters 2 to 4 rest mainly on squatters’ memories. This one adds statistics, scholars of cities and younger campaigners. She also widens the cast: business owners who disagree, a sceptical activist, and school pupils.",
+            "She keeps looking backwards while she writes about the present. Campaigners hang a banner on the railway bridge that once marked the edge of safety (C10). They carry a coffin down Brick Lane, as marchers did in 1978 (L7). The past is being used, not only remembered."
+          ]
+        },
+        {
+          "heading": "Three pieces of evidence to know well",
+          "paragraphs": [
+            "Un-homing and Mashuk Miah (L6). He bought his council flat in Stepney, moved to a bigger house in Essex, and was lonely. He could not afford to come back, and settled in Manor Park, further east. Is that a choice or a push? Begum wants you to see both.",
+            "Save Brick Lane (L7). A broad campaign gathered thousands of signatures against new offices and shops on the site of the old Truman Brewery. The councillors approved the plan anyway, and said that it met planning rules. The campaign raised money for a judicial review. In 2022 a new mayor promised to look again, but Begum says that his power to do so was unclear.",
+            "The quiet history (L10). Helal Abbas says that squatting was never going to be the public face of the community, because it put its reputation at risk. This explains why the book was needed."
+          ]
+        },
+        {
+          "heading": "One thing to question",
+          "paragraphs": [
+            "Who speaks for Brick Lane? Some restaurant owners hoped that the new offices would bring customers. Julie Begum says that most people she knows are not interested (L9). Others distrusted the campaign’s partner, the Spitalfields Trust (L13). In the 1970s elders and younger men had differed over tactics (I7). Now some of the old radicals advised a deal (L14). Begum clearly admires the campaigners. Does she give their critics enough room? She quotes them at length, but has the last word."
+          ]
+        },
+        {
+          "heading": "Link to the exam",
+          "paragraphs": [
+            "Three uses. First, ‘long-term consequences’: some gains did not last. Second, then and now: the squatters organised around ethnicity, and Nijjor Manush appeals to class (L15). Third, your module asks you to evaluate action in East London today and to suggest improvements. A good suggestion follows from evidence. If planning rules beat the campaign, the target might be the policy behind them."
+          ]
+        }
+      ]
+    },
+    "key_terms": [
+      {
+        "term": "Gentrification",
+        "meaning": "Wealthier people and businesses move in, and rising prices push others out."
+      },
+      {
+        "term": "Un-homing",
+        "meaning": "Being denied the feeling or fact of home. Begum uses it for racist violence and official refusals in the 1970s, and for rising prices and redevelopment today."
+      },
+      {
+        "term": "Right to buy",
+        "meaning": "A policy that let council tenants buy their homes at a discount."
+      },
+      {
+        "term": "Banglatown",
+        "meaning": "The name given to part of Brick Lane in 1997 to promote its Bengali restaurants and culture."
+      },
+      {
+        "term": "Judicial review",
+        "meaning": "A court check on whether a public body made a decision lawfully."
+      },
+      {
+        "term": "Coalition",
+        "meaning": "Groups that work together for one aim, although they differ on others."
+      }
+    ],
+    "task": {
+      "minutes": 12,
+      "title": "Judge a campaign and improve it",
+      "instructions": [
+        "Write one thing that Save Brick Lane did well and one that weakened it. Use a fact for each (3 minutes).",
+        "Suggest one change that follows from the weakness (2 minutes).",
+        "Write a paragraph of about 120 words: how effective was Save Brick Lane, and what could it have done differently? (7 minutes)"
+      ]
+    },
+    "exit_check": {
+      "minutes": 4,
+      "questions": [
+        "What is ‘un-homing’?",
+        "Why did councillors approve the Truman Brewery plan?",
+        "Why does Helal Abbas say that squatting stayed a quiet history?"
+      ]
+    },
+    "task_check": [
+      "**Strengths:** ninety businesses persuaded to object (L11), thousands of signatures, strong images, and a link to a history people recognised (L7).",
+      "**Weaknesses:** councillors said that planning rules left them no choice, some traders wanted the development, and critics distrusted the campaign’s partners and saw it as an outsider’s view (L13).",
+      "**A good suggestion fits the weakness.** For example: work on local planning policy earlier, or agree a plan for affordable shops with the traders who stayed away.",
+      "**To lift it:** say how you would know whether the campaign succeeded. Stopping one building is not the only measure.",
+      "Write ‘when Begum was writing’. Do not describe what has happened since."
+    ]
+  },
+  "tutor": {
+    "aim": "She can judge a present-day campaign with evidence and suggest an improvement that follows from it.",
+    "before_you_start": [
+      "This lesson covers a learning outcome that is easy to forget: judging political action in East London today.",
+      "The book was finished in early 2023. Events have moved on, and she does not need them for the exam.",
+      "Nijjor Manush, the campaign group, took its name from the Bengali phrase that the Introduction spells nijor manush, ‘one of our own’."
+    ],
+    "opening": "Ask her: which place near you has changed most in your lifetime? Who is it for now? Who used to be there?",
+    "questions_timing": "She can read the teaching notes in about three minutes. Use the other five for two of these questions, and keep the rest for after the task.",
+    "questions": [
+      {
+        "ask": "Is moving to a bigger house in Essex a choice?",
+        "strong": "Partly. People decided, but because of prices and small flats. Mashuk’s regret shows what the choice cost.",
+        "weak": "‘Yes, nobody forced him.’",
+        "follow_up": "What would have to be different for it to be a free choice?"
+      },
+      {
+        "ask": "Why do the campaigners copy images from 1978?",
+        "strong": "They borrow its authority and tell people that this is the same struggle. It also recruits younger people.",
+        "weak": "‘To remember Altab Ali.’ True, but ask what it does for the campaign.",
+        "follow_up": "Could it annoy anyone who was there in the 1970s?"
+      },
+      {
+        "ask": "Does it matter that some Bengali traders supported the development?",
+        "strong": "Yes. It breaks the idea of one community with one interest, and it weakened the campaign’s claim to speak for Brick Lane.",
+        "weak": "‘They only wanted money.’",
+        "follow_up": "How would you have tried to win them over?"
+      },
+      {
+        "ask": "What would you change about the campaign?",
+        "strong": "Any suggestion tied to evidence: policy before planning, traders at the table, clearer aims.",
+        "weak": "‘Get more people to sign.’ They had thousands.",
+        "follow_up": "How would that have changed the councillors’ decision?"
+      }
+    ],
+    "mistakes": [
+      {
+        "mistake": "She says that racism today is the same as in the 1970s.",
+        "correction": "Begum says that it works differently and is harder to see (L16). Ask for one difference."
+      },
+      {
+        "mistake": "She makes a suggestion that is not linked to the evidence.",
+        "correction": "Ask: which weakness does that fix?"
+      }
+    ],
+    "recall_answers": [
+      {
+        "answer": "Howe wanted a lasting organisation. She wanted a secure front door and a bath.",
+        "card": "O7"
+      },
+      {
+        "answer": "Several struggled, and larger associations took some over.",
+        "card": "L1"
+      },
+      {
+        "answer": "Many still planned to return to Sylhet. Some feared making the violence worse, or losing the influence they had built up.",
+        "source": "Chapter 3, cards I7 and S8"
+      }
+    ],
+    "task_guide": [
+      "She needs one strength, one weakness and one suggestion that answers the weakness.",
+      "Strong evidence: L7 and L11 for the campaign, L9, L13 and L14 for the doubters, L6 for the wider problem.",
+      "A First will ask what counts as success. A 2:1 will judge fairly. A 2:2 will describe the campaign.",
+      "Check that she writes ‘when Begum was writing’."
+    ],
+    "exit_answers": [
+      "Being denied the feeling or fact of home. In the 1970s violence did it. Today, Begum says, prices and redevelopment do.",
+      "They said that it met planning rules, so they had no legal ground to refuse it.",
+      "Breaking into empty property could harm the community’s reputation, so people preferred to remember other struggles."
+    ],
+    "stretch": "Begum ends by asking what remembering is for. If this book had been written in 1985, what would have been different about its last chapter?",
+    "fifteen_minutes": "Read the passage on the two generations together. Ask the third and fourth questions. She gives you one strength, one weakness and one suggestion aloud."
+  }
+}

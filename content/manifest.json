@@ -1,0 +1,213 @@
+{
+  "version": "1.0",
+  "approved": "2026-12-29 02:16 Europe/London",
+  "approval_words": "Approved 1.0",
+  "hash": "SHA-256 of the raw bytes of each file",
+  "files": [
+    {
+      "path": "breakdowns.json",
+      "bytes": 10101,
+      "sha256": "32af52a7437ea0c75ad1e6e8491f36091f76d19e762bae7bcf925915f340aa97"
+    },
+    {
+      "path": "calibration/CAL-1.json",
+      "bytes": 5717,
+      "sha256": "ea9b8cec912f878c64c2b74a473077278e3763e508a42d4f479473443fd42b1b"
+    },
+    {
+      "path": "calibration/CAL-2.json",
+      "bytes": 5696,
+      "sha256": "e8aef56a38bcd21c66ea9bd2386f77144d7ef7a2b9815118cdc6e7fe8e8c9ad6"
+    },
+    {
+      "path": "calibration/CAL-3.json",
+      "bytes": 5385,
+      "sha256": "f4da01ad5bfeca10675cd0fc25221d368144add0c4d51eb6a59e91d85df0468f"
+    },
+    {
+      "path": "calibration/CAL-4.json",
+      "bytes": 5741,
+      "sha256": "0ed604f7be167bd3589f90e532d65e40d04debb8233fb9846a808392d43aa02a"
+    },
+    {
+      "path": "calibration/CAL-5.json",
+      "bytes": 5980,
+      "sha256": "74909cc9851d9706bcc43e8b41f58443af3dc81c59e5c500d4f09e3fd8c23701"
+    },
+    {
+      "path": "calibration/CAL-6.json",
+      "bytes": 5391,
+      "sha256": "1c517a99e90493e1f1e22b7f195614b8f2e54133d9859bbcee31e0ae5bea40d9"
+    },
+    {
+      "path": "cards/begum.json",
+      "bytes": 64055,
+      "sha256": "87276947db28cf3c36f3d0652b8cc2ead902d6f2ed08f1c2e673ef03c8b5d7ca"
+    },
+    {
+      "path": "cards/tharoor.json",
+      "bytes": 63833,
+      "sha256": "ac68e83731318673bc75f4e416bda4c7291a1ca2acedc4af4bf5f32d3f40a5f9"
+    },
+    {
+      "path": "conflicts.json",
+      "bytes": 26458,
+      "sha256": "19b4440270e37b638348f614d8892dbd8f74bb05c391135911e5a21358583940"
+    },
+    {
+      "path": "context.json",
+      "bytes": 578,
+      "sha256": "1fd1a5c0a848b65eeae35cdb6cfe50d6b2879be95ac6058f0f296af48f90b1c1"
+    },
+    {
+      "path": "debates.json",
+      "bytes": 14015,
+      "sha256": "3dca68a4d52a54706014cea813af627760da0c9bee7279e892d8a3075593251b"
+    },
+    {
+      "path": "find-it.json",
+      "bytes": 16305,
+      "sha256": "a48d8de8428065b91be1e8aae4236e2b4633841ceda5ef5cdd83dabf97553992"
+    },
+    {
+      "path": "glossary.json",
+      "bytes": 6537,
+      "sha256": "44779765ecc3cf199d2a5724cd3a28def8b7eecd720d3394c1d3ed4da0405b52"
+    },
+    {
+      "path": "lessons/LS01.json",
+      "bytes": 12016,
+      "sha256": "ec528c6cd6743095919d004f13eefc53eac1d08ed320156b6eb4d1d8a0368846"
+    },
+    {
+      "path": "lessons/LS02.json",
+      "bytes": 11882,
+      "sha256": "87e4590d0f250f7cd9b11e3617432804f372cb63816c6ac4eeb5bc605cd6c862"
+    },
+    {
+      "path": "lessons/LS03.json",
+      "bytes": 11197,
+      "sha256": "0d4fcd2397a6a3e0e6f19429c33cc97c02baaccc2f9820c735676004c1d2a5c3"
+    },
+    {
+      "path": "lessons/LS04.json",
+      "bytes": 11650,
+      "sha256": "f7318b797aa20e97de7b7cbf9409a2812dcb8e5afcceeaca5fe37f1e32ec4992"
+    },
+    {
+      "path": "lessons/LS05.json",
+      "bytes": 13616,
+      "sha256": "3dccc505c34a5ad7c9c6c840179cc36622b6b472d952d4ab73d7fae905d8602f"
+    },
+    {
+      "path": "lessons/LS06.json",
+      "bytes": 11896,
+      "sha256": "97609c30ff642e0b79f9482bfa25e468c410f0248f36b4d787fac224dc7003c1"
+    },
+    {
+      "path": "lessons/LS07.json",
+      "bytes": 11892,
+      "sha256": "21de411722910e1fa454d255605d1fbb59d8b5f97c5c69eb662716f5b08612c9"
+    },
+    {
+      "path": "lessons/LS08.json",
+      "bytes": 11828,
+      "sha256": "bad7d0611d999946a552341bba42c54170a85b7dfef46ef93c2bf8c22beb10d9"
+    },
+    {
+      "path": "lessons/LS09.json",
+      "bytes": 11616,
+      "sha256": "1cfc592ccb0d751673e9eaa975426bcfc685c0052815cc1166f79240c7164217"
+    },
+    {
+      "path": "lessons/LS10.json",
+      "bytes": 11363,
+      "sha256": "f97408c4f38f541f6ba55827e92578ed1d54537a30159face8fa0a2a853a93df"
+    },
+    {
+      "path": "lessons/LS11.json",
+      "bytes": 11459,
+      "sha256": "75f4ae06ba595da65e25a62ccb64b59ac29dd5d9e888e2928f9261e11303af2e"
+    },
+    {
+      "path": "lessons/LS12.json",
+      "bytes": 11625,
+      "sha256": "b1aca8301bf0cb4e200cb08e0e237d16f774422e10414f7105041ded5393cd72"
+    },
+    {
+      "path": "lessons/LS13.json",
+      "bytes": 11885,
+      "sha256": "ff17d31ed1fd20eb567df6ef9baf7b9b029fe9dacf8543c249d6becb51225b36"
+    },
+    {
+      "path": "lessons/LS14.json",
+      "bytes": 11714,
+      "sha256": "76a26179220824b8d18cafea8dc732791896e29c44709f7b91fdfb9b6f769643"
+    },
+    {
+      "path": "lessons/LS15.json",
+      "bytes": 10883,
+      "sha256": "67ab4fdce603a50e79345721dd710c0be362300d1695431550a1c13e6accd71a"
+    },
+    {
+      "path": "lessons/LS16.json",
+      "bytes": 10786,
+      "sha256": "7e321815efa8bb7e7a6198628a99636e7f5390048f574703ed334e4f32c5958d"
+    },
+    {
+      "path": "lessons/LS17.json",
+      "bytes": 11041,
+      "sha256": "c9fb1500755ac9744672eb00c26f4f238870624ec387db89c966baa6d30ce17d"
+    },
+    {
+      "path": "lessons/LS18.json",
+      "bytes": 10743,
+      "sha256": "3d783d1499d63425a0e5ab459f0192c2a9e39c033d1e98a122961de58fbf37c3"
+    },
+    {
+      "path": "marking.json",
+      "bytes": 15816,
+      "sha256": "dbe17265d2d42a7638f79abdd31d8336649eb6a7ec1fe22f0a2a9522335f9b1e"
+    },
+    {
+      "path": "outcomes.json",
+      "bytes": 1098,
+      "sha256": "f22ac5b6af8efbf85c3601a74fbf331b2dbacbae99b0d52009990252ec612ca7"
+    },
+    {
+      "path": "people.json",
+      "bytes": 10292,
+      "sha256": "16f2b6059d4c812b5fd451ca62a611d18ef6b3dd1fe2400aa17cd9d85e420e81"
+    },
+    {
+      "path": "programme.json",
+      "bytes": 20422,
+      "sha256": "0db0fc61d77f05f52dbe8fb8138bbf76cbf469771666b85758cf683216ee5963"
+    },
+    {
+      "path": "questions/open.json",
+      "bytes": 67203,
+      "sha256": "8c26444fae53d1ad27d7e004baddc2537ad6c1f7638ffaa4e153052c5ecccebf"
+    },
+    {
+      "path": "questions/sealed.json",
+      "bytes": 13137,
+      "sha256": "517efa2a88eea3be8be5f43781ac7ad031719a2e09149dcc5ba793e4746adc5c"
+    },
+    {
+      "path": "standards.json",
+      "bytes": 16736,
+      "sha256": "8ab5caf54dbb222fb0057cd02157e40960f6bda1b70dbb7b6a0206e932bba777"
+    },
+    {
+      "path": "timeline.json",
+      "bytes": 7818,
+      "sha256": "48d58d09b4edfb47f222d5e3a72cfadc9862c2d3e8f60c1eaee53d5ba635d440"
+    },
+    {
+      "path": "workshop.json",
+      "bytes": 9693,
+      "sha256": "ab4835f51ceba172c437b31a18f93511edf77946aac70768dfcc411b31b76beb"
+    }
+  ]
+}

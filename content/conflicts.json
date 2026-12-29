@@ -1,0 +1,773 @@
+[
+  {
+    "id": "CF-B-1",
+    "book": "begum",
+    "topic": "When the GLC offered its amnesty",
+    "problem": "The Introduction says late 1977. Chapter 4 says June 1978.",
+    "anchors": [
+      {
+        "book": "begum",
+        "chapter": "0",
+        "anchor": "By late 1977 the GLC, which was overwhelmed"
+      },
+      {
+        "book": "begum",
+        "chapter": "4",
+        "anchor": "In June 1978 the Tory-led GLC did announce"
+      }
+    ],
+    "safe_wording": "‘The GLC’s amnesty of 1977–78’",
+    "outside_sources": [],
+    "status": "From the brief. Checked again against the source files."
+  },
+  {
+    "id": "CF-B-2",
+    "book": "begum",
+    "topic": "The Anti-Nazi League carnival at Brockwell Park",
+    "problem": "Chapter 3 dates it 1976. Chapter 4 places it in 1978, around the ‘ghetto plan’ row.",
+    "anchors": [
+      {
+        "book": "begum",
+        "chapter": "3",
+        "anchor": "carnival at Brockwell Park in 1976 were said to"
+      },
+      {
+        "book": "begum",
+        "chapter": "4",
+        "anchor": "organised an anti-racist carnival at Brockwell Park"
+      }
+    ],
+    "safe_wording": "‘In 1978’",
+    "outside_sources": [],
+    "status": "From the brief. Checked again against the source files."
+  },
+  {
+    "id": "CF-B-3",
+    "book": "begum",
+    "topic": "When the East End Community School opened",
+    "problem": "Chapter 3 implies 1976. Chapter 4 says June 1977.",
+    "anchors": [
+      {
+        "book": "begum",
+        "chapter": "3",
+        "anchor": "That same year, the couple also squatted a basement flat"
+      },
+      {
+        "book": "begum",
+        "chapter": "4",
+        "anchor": "Brunswick Buildings in Goulston Street in June 1977"
+      }
+    ],
+    "safe_wording": "‘By 1977’",
+    "outside_sources": [],
+    "status": "From the brief. Checked again against the source files."
+  },
+  {
+    "id": "CF-B-4",
+    "book": "begum",
+    "topic": "The Mangrove Nine case",
+    "problem": "Chapter 2 says that the case ended in 1967. The trial took place in 1971.",
+    "anchors": [
+      {
+        "book": "begum",
+        "chapter": "2",
+        "anchor": "After the conclusion of the case in 1967, Howe"
+      }
+    ],
+    "safe_wording": "Leave the date out",
+    "outside_sources": [],
+    "status": "From the brief. Checked again against the source files."
+  },
+  {
+    "id": "CF-B-5",
+    "book": "begum",
+    "topic": "The first Bengali councillors",
+    "problem": "Chapter 3 puts both in the early 1980s. Chapter 4 gives 1982 and 1985.",
+    "anchors": [
+      {
+        "book": "begum",
+        "chapter": "3",
+        "anchor": "became the first Bengali local councillors in the early 1980s"
+      },
+      {
+        "book": "begum",
+        "chapter": "4",
+        "anchor": "stand as an independent in the 1982 council elections"
+      },
+      {
+        "book": "begum",
+        "chapter": "4",
+        "anchor": "elected as a Labour councillor in 1985"
+      }
+    ],
+    "safe_wording": "‘1982’ for Nurul Hoque and ‘1985’ for Helal Abbas",
+    "outside_sources": [],
+    "status": "From the brief. Checked again against the source files."
+  },
+  {
+    "id": "CF-B-6",
+    "book": "begum",
+    "topic": "When the patrols began",
+    "problem": "Begum says June 1976. An article that she quotes says 1977.",
+    "anchors": [
+      {
+        "book": "begum",
+        "chapter": "3",
+        "anchor": "vigilante patrols which emerged in June 1976"
+      },
+      {
+        "book": "begum",
+        "chapter": "3",
+        "anchor": "Then in 1977 when white racists intensified"
+      }
+    ],
+    "safe_wording": "‘From mid-1976’",
+    "outside_sources": [],
+    "status": "From the brief. Checked again against the source files."
+  },
+  {
+    "id": "CF-T-1",
+    "book": "tharoor",
+    "topic": "India’s share of the world economy",
+    "problem": "Chapter 1 gives 23 per cent for the early 1700s and 27 per cent for 1700. Chapter 7 gives 25 per cent for 1700.",
+    "anchors": [
+      {
+        "book": "tharoor",
+        "chapter": "1",
+        "anchor": "share of the world economy was 23 per cent, as"
+      },
+      {
+        "book": "tharoor",
+        "chapter": "1",
+        "anchor": "It had been 27 per cent in 1700, when"
+      },
+      {
+        "book": "tharoor",
+        "chapter": "7",
+        "anchor": "By 1700, the equivalent figures were 25 per cent"
+      }
+    ],
+    "safe_wording": "‘About a quarter around 1700, on Maddison’s figures’",
+    "outside_sources": [],
+    "status": "From the brief. Checked again against the source files."
+  },
+  {
+    "id": "CF-T-2",
+    "book": "tharoor",
+    "topic": "Lytton’s grand ceremony in Delhi",
+    "problem": "Chapter 2 dates it 1887 in one place and refers to 1877 in another. It was held on 1 January 1877.",
+    "anchors": [
+      {
+        "book": "tharoor",
+        "chapter": "2",
+        "anchor": "presided over by Viceroy Lord Lytton in 1887"
+      },
+      {
+        "book": "tharoor",
+        "chapter": "2",
+        "anchor": "With the coronation of 1877, the British monarchy"
+      }
+    ],
+    "safe_wording": "‘1877’",
+    "outside_sources": [
+      {
+        "title": "Making Britain, The Open University",
+        "url": "https://www5.open.ac.uk/research-projects/making-britain/node/639"
+      }
+    ],
+    "status": "From the brief. Checked again against the source files."
+  },
+  {
+    "id": "CF-T-3",
+    "book": "tharoor",
+    "topic": "The story about weavers’ thumbs",
+    "problem": "Chapter 1 calls it one account and an unverifiable belief. Chapter 5 states it as fact.",
+    "anchors": [
+      {
+        "book": "tharoor",
+        "chapter": "1",
+        "anchor": "as well as widespread, if unverifiable, belief"
+      },
+      {
+        "book": "tharoor",
+        "chapter": "5",
+        "anchor": "chopping off the thumbs of skilled weavers so they could"
+      }
+    ],
+    "safe_wording": "Leave it out",
+    "outside_sources": [],
+    "status": "From the brief. Checked again against the source files."
+  },
+  {
+    "id": "CF-T-4",
+    "book": "tharoor",
+    "topic": "Indian deaths in the First World War",
+    "problem": "Chapter 2 gives 74,187 in one place, and 29,762 killed in another.",
+    "anchors": [
+      {
+        "book": "tharoor",
+        "chapter": "2",
+        "anchor": "As many as 74,187 Indian soldiers died during World War"
+      },
+      {
+        "book": "tharoor",
+        "chapter": "2",
+        "anchor": "Of these Indians, 29,762 were killed, 59,296 were wounded"
+      }
+    ],
+    "safe_wording": "‘Tens of thousands’",
+    "outside_sources": [],
+    "status": "From the brief. Checked again against the source files."
+  },
+  {
+    "id": "CF-T-5",
+    "book": "tharoor",
+    "topic": "Jallianwala Bagh: the wounded and the exits",
+    "problem": "Chapter 5 gives an exact number of wounded, then ‘several thousand’. It mentions a single exit, then a main gate and five passages. The 379 dead is the British figure. The Congress inquiry put the number far higher, closer to 1,500 according to the encyclopedia 1914–1918 Online.",
+    "anchors": [
+      {
+        "book": "tharoor",
+        "chapter": "5",
+        "anchor": "the number the British were prepared to admit to"
+      },
+      {
+        "book": "tharoor",
+        "chapter": "5",
+        "anchor": "several thousand more lay injured, many grotesquely maimed"
+      },
+      {
+        "book": "tharoor",
+        "chapter": "5",
+        "anchor": "sought to flee the horror towards the single exit"
+      },
+      {
+        "book": "tharoor",
+        "chapter": "5",
+        "anchor": "the main gate and the five narrow passageways"
+      }
+    ],
+    "safe_wording": "‘At least 379 dead, the official figure’. Leave the exits out",
+    "outside_sources": [
+      {
+        "title": "1914–1918 Online, International Encyclopedia of the First World War, on the Amritsar massacre",
+        "url": "https://encyclopedia.1914-1918-online.net/article/amritsar-massacre-of/?format=pdf"
+      }
+    ],
+    "status": "From the brief. Checked again against the source files."
+  },
+  {
+    "id": "CF-T-6",
+    "book": "tharoor",
+    "topic": "Deaths in the Bengal famine of 1943",
+    "problem": "Chapter 5 gives close to 3 million, then nearly 4 million by the end.",
+    "anchors": [
+      {
+        "book": "tharoor",
+        "chapter": "5",
+        "anchor": "Lord Amery spoke had taken close to 3 million lives"
+      },
+      {
+        "book": "tharoor",
+        "chapter": "5",
+        "anchor": "nearly 4 million Bengalis starved to death in the 1943"
+      }
+    ],
+    "safe_wording": "‘Around three million or more; estimates vary’",
+    "outside_sources": [],
+    "status": "From the brief. Checked again against the source files."
+  },
+  {
+    "id": "CF-T-7",
+    "book": "tharoor",
+    "topic": "People displaced by partition",
+    "problem": "Chapter 4 gives 17 million, then 13 million.",
+    "anchors": [
+      {
+        "book": "tharoor",
+        "chapter": "4",
+        "anchor": "some 17 million were displaced, and countless properties destroyed"
+      },
+      {
+        "book": "tharoor",
+        "chapter": "4",
+        "anchor": "leaving behind a million dead, thirteen million displaced"
+      }
+    ],
+    "safe_wording": "‘Well over ten million’",
+    "outside_sources": [],
+    "status": "From the brief. Checked again against the source files."
+  },
+  {
+    "id": "CF-T-8",
+    "book": "tharoor",
+    "topic": "Deaths in the riots of August 1946",
+    "problem": "Chapter 4 gives 16,000, ‘particularly in Calcutta’. The official estimate for Calcutta was about 4,000, and a scholarly study calls that conservative.",
+    "anchors": [
+      {
+        "book": "tharoor",
+        "chapter": "4",
+        "anchor": "16,000 innocents were killed in the resulting clashes, particularly"
+      }
+    ],
+    "safe_wording": "Leave the number out",
+    "outside_sources": [
+      {
+        "title": "Banglapedia, Calcutta Riot, 1946",
+        "url": "https://en.banglapedia.org/index.php/Calcutta_Riot,_1946"
+      },
+      {
+        "title": "Routledge book chapter on the Calcutta riot",
+        "url": "https://www.taylorfrancis.com/books/9781134320226/chapters/10.4324/9780203401088-6"
+      }
+    ],
+    "status": "From the brief. Checked again against the source files."
+  },
+  {
+    "id": "CF-T-9",
+    "book": "tharoor",
+    "topic": "The mutiny in the Royal Indian Navy",
+    "problem": "Chapter 8 says 1945. It began on 18 February 1946.",
+    "anchors": [
+      {
+        "book": "tharoor",
+        "chapter": "8",
+        "anchor": "sailors of the Royal Indian Navy mutinied in 1945"
+      }
+    ],
+    "safe_wording": "‘February 1946’",
+    "outside_sources": [
+      {
+        "title": "The Wire, on the naval mutiny",
+        "url": "https://thewire.in/security/freedom-on-the-waves-the-indian-naval-mutiny-70-years-later"
+      }
+    ],
+    "status": "From the brief. Checked again against the source files."
+  },
+  {
+    "id": "CF-T-10",
+    "book": "tharoor",
+    "topic": "When the Indian Penal Code became law",
+    "problem": "Chapter 3 says 1861 in one place and 1860 in another. It was drafted by 1837, became law on 6 October 1860 and took effect on 1 January 1862.",
+    "anchors": [
+      {
+        "book": "tharoor",
+        "chapter": "3",
+        "anchor": "Finally enacted in 1861, it is still largely in"
+      },
+      {
+        "book": "tharoor",
+        "chapter": "3",
+        "anchor": "Section 377 of the Indian Penal Code, enacted in 1860"
+      }
+    ],
+    "safe_wording": "‘Drafted in the 1830s and made law in 1860’",
+    "outside_sources": [
+      {
+        "title": "Jersey and Guernsey Law Review, 2017",
+        "url": "https://www.jerseylaw.je/publications/jglr/Pages/JLR1702_Phillips.aspx"
+      }
+    ],
+    "status": "From the brief. Checked again against the source files."
+  },
+  {
+    "id": "CF-T-11",
+    "book": "tharoor",
+    "topic": "Laws described as still in force",
+    "problem": "The book was written in 2016. India’s Supreme Court ended the ban on same-sex relations between adults and struck down the adultery law in September 2018. A new code replaced the Penal Code on 1 July 2024.",
+    "anchors": [
+      {
+        "book": "tharoor",
+        "chapter": "3",
+        "anchor": "drafted by British imperial rulers in the mid-nineteenth century, criminalizes"
+      }
+    ],
+    "safe_wording": "‘When Tharoor was writing’",
+    "outside_sources": [
+      {
+        "title": "The Tribune, on the Supreme Court and the new code",
+        "url": "https://www.tribuneindia.com/news/nation/new-bharatiya-nyaya-sanhita-bill-proposes-to-do-away-with-ipc-provisions-on-unnatural-sex-adultery-534797/amp"
+      },
+      {
+        "title": "Jurist, on the adultery law",
+        "url": "https://www.jurist.org/news/2018/09/india-supreme-court-strikes-down-colonial-era-adultery-law/"
+      },
+      {
+        "title": "Mondaq, on the change of July 2024",
+        "url": "https://www.mondaq.com/india/crime/1557462/amendments-to-criminal-laws"
+      }
+    ],
+    "status": "From the brief. Checked again against the source files."
+  },
+  {
+    "id": "CF-T-12",
+    "book": "tharoor",
+    "topic": "Claims about ‘today’",
+    "problem": "Growth rates, rankings and ‘the Queen’s crown’ all date from 2016.",
+    "anchors": [
+      {
+        "book": "tharoor",
+        "chapter": "8",
+        "anchor": "the vexed issue of the Kohinoor in the Queen’s crown"
+      }
+    ],
+    "safe_wording": "‘When Tharoor was writing’",
+    "outside_sources": [],
+    "status": "From the brief. Checked again against the source files."
+  },
+  {
+    "id": "CF-T-13",
+    "book": "tharoor",
+    "topic": "Where to find Jallianwala Bagh",
+    "problem": "Chapter 2 sends the reader to Chapters 3 and 4. The full account is in Chapter 5.",
+    "anchors": [
+      {
+        "book": "tharoor",
+        "chapter": "2",
+        "anchor": "which is discussed more fully in chapters 3 and"
+      }
+    ],
+    "safe_wording": "Look in Chapter 5",
+    "outside_sources": [],
+    "status": "From the brief. Checked again against the source files."
+  },
+  {
+    "id": "CF-NEW-1",
+    "book": "begum",
+    "topic": "The film A Safe Place to Be, by Simon Heaven",
+    "problem": "Chapter 2 calls it a 1978 documentary in the text, but two captions in Chapter 2 and one in Chapter 3 date it 1980.",
+    "anchors": [
+      {
+        "book": "begum",
+        "chapter": "2",
+        "anchor": "It appears in the 1978 documentary A Safe Place To Be"
+      },
+      {
+        "book": "begum",
+        "chapter": "2",
+        "anchor": "by Simon Heaven, Compass Films 1980 (BFI archives)"
+      },
+      {
+        "book": "begum",
+        "chapter": "3",
+        "anchor": "by Simon Heaven, Compass Films, 1980 (BFI Archives)"
+      }
+    ],
+    "safe_wording": "‘Simon Heaven’s film’, with no date",
+    "status": "New. Not in the brief."
+  },
+  {
+    "id": "CF-NEW-2",
+    "book": "tharoor",
+    "topic": "Ships built in Bengal, 1801 to 1839",
+    "problem": "Not an error in the book, but an easy one to make. The brief’s seed E5 could be read as a loss to Indian owners. Tharoor says that these ships were all British-owned.",
+    "anchors": [
+      {
+        "book": "tharoor",
+        "chapter": "1",
+        "anchor": "a further 327 ships were built in Bengal, all British-owned"
+      }
+    ],
+    "safe_wording": "‘Indian-built ships’, never ‘Indian-owned ships’",
+    "status": "New. Not in the brief."
+  },
+  {
+    "id": "CF-NEW-3",
+    "book": "tharoor",
+    "topic": "Land added by irrigation",
+    "problem": "Chapter 7 says that irrigation added some twenty million acres, ‘an area the size of France’. Twenty million acres is about 81,000 square kilometres. France is about 550,000. One of the two is wrong, and it may be the conversion.",
+    "anchors": [
+      {
+        "book": "tharoor",
+        "chapter": "7",
+        "anchor": "some twenty million acres, an area the size of France"
+      }
+    ],
+    "safe_wording": "‘Some twenty million acres, by Tharoor’s figure’. Leave France out, and check the printed copy.",
+    "status": "New. Not in the brief."
+  },
+  {
+    "id": "CF-NEW-4",
+    "book": "tharoor",
+    "topic": "When the Company gained its tax rights",
+    "problem": "Chapter 1 dates the Mughal emperor’s grant to August 1765. Chapter 2 describes the Company as revenue administrator ‘as of 1764’ and quotes a letter of January 1764.",
+    "anchors": [
+      {
+        "book": "tharoor",
+        "chapter": "1",
+        "anchor": "In August 1765, the young and weakened Mughal emperor, Shah"
+      },
+      {
+        "book": "tharoor",
+        "chapter": "2",
+        "anchor": "the Company’s official status, as of 1764, was as revenue"
+      }
+    ],
+    "safe_wording": "‘August 1765’",
+    "status": "New. Not in the brief."
+  },
+  {
+    "id": "CF-NEW-5",
+    "book": "begum",
+    "topic": "When BHAG was formed",
+    "problem": "The Introduction says ‘by spring 1976’. Chapter 2 gives the exact date of the meeting, 6 February 1976.",
+    "anchors": [
+      {
+        "book": "begum",
+        "chapter": "0",
+        "anchor": "by spring 1976 the Bengali Housing Action Group, or BHAG"
+      },
+      {
+        "book": "begum",
+        "chapter": "2",
+        "anchor": "On Friday, 6 February 1976, what had essentially been a"
+      }
+    ],
+    "safe_wording": "‘February 1976’",
+    "status": "New. Not in the brief."
+  },
+  {
+    "id": "CF-NEW-6",
+    "book": "begum",
+    "topic": "The order of events in the amnesty and the ‘ghetto plan’ row",
+    "problem": "Chapter 4 dates the amnesty to June 1978, says the row developed ‘a few weeks later’, then dates the public meeting about it to 13 June 1978. These cannot all be right.",
+    "anchors": [
+      {
+        "book": "begum",
+        "chapter": "4",
+        "anchor": "In June 1978 the Tory-led GLC did announce a London-wide"
+      },
+      {
+        "book": "begum",
+        "chapter": "4",
+        "anchor": "A huge row developed a few weeks later when the"
+      },
+      {
+        "book": "begum",
+        "chapter": "4",
+        "anchor": "held at the Montefiore Centre on 13 June 1978"
+      }
+    ],
+    "safe_wording": "‘The GLC’s amnesty of 1977–78’ and ‘the public meeting of 13 June 1978’. Do not say how long passed between them.",
+    "status": "New. Not in the brief."
+  },
+  {
+    "id": "CF-NEW-7",
+    "book": "tharoor",
+    "topic": "Deaths in the Orissa famine of 1866",
+    "problem": "Chapter 5 gives one million in one sentence and a million and a half in others.",
+    "anchors": [
+      {
+        "book": "tharoor",
+        "chapter": "5",
+        "anchor": "his inaction was blamed for one million famine-related deaths"
+      },
+      {
+        "book": "tharoor",
+        "chapter": "5",
+        "anchor": "while a million and a half people starved to death"
+      }
+    ],
+    "safe_wording": "‘A million or more’",
+    "status": "New. Not in the brief."
+  },
+  {
+    "id": "CF-NEW-8",
+    "book": "tharoor",
+    "topic": "Total famine deaths under British rule",
+    "problem": "Chapter 5 gives between 30 and 35 million, then well over 35 million, then 35 million from famine and epidemics together.",
+    "anchors": [
+      {
+        "book": "tharoor",
+        "chapter": "5",
+        "anchor": "between 30 and 35 million Indians needlessly died of starvation"
+      },
+      {
+        "book": "tharoor",
+        "chapter": "5",
+        "anchor": "probably took the total well over 35 million"
+      },
+      {
+        "book": "tharoor",
+        "chapter": "5",
+        "anchor": "the 35 million who died of famine and epidemics during"
+      }
+    ],
+    "safe_wording": "‘Tharoor puts it at 30 to 35 million’",
+    "status": "New. Not in the brief."
+  },
+  {
+    "id": "CF-NEW-9",
+    "book": "tharoor",
+    "topic": "Provinces run by Congress after 1937",
+    "problem": "Chapter 4 says eight provinces, and later nine.",
+    "anchors": [
+      {
+        "book": "tharoor",
+        "chapter": "4",
+        "anchor": "Indian National Congress being elected to rule eight provinces"
+      },
+      {
+        "book": "tharoor",
+        "chapter": "4",
+        "anchor": "the Congress ministries in the nine provinces had conducted themselves"
+      }
+    ],
+    "safe_wording": "‘Most of the provinces’",
+    "status": "New. Not in the brief."
+  },
+  {
+    "id": "CF-NEW-10",
+    "book": "begum",
+    "topic": "Whether squatters were evicted",
+    "problem": "Chapter 4 quotes Terry Fitzpatrick: ‘not one single eviction’. Chapter 3 describes police illegally forcing a family out of Arthur Deakin House, and Chapter 4 mentions eviction orders and notices.",
+    "anchors": [
+      {
+        "book": "begum",
+        "chapter": "3",
+        "anchor": "who then proceeded to illegally and forcibly evict the family"
+      },
+      {
+        "book": "begum",
+        "chapter": "4",
+        "anchor": "not one single eviction"
+      }
+    ],
+    "safe_wording": "‘Fitzpatrick recalled no evictions’. Never ‘nobody was evicted’.",
+    "outside_sources": [],
+    "status": "New. Found by the independent review, 29 December."
+  },
+  {
+    "id": "CF-NEW-11",
+    "book": "begum",
+    "topic": "When Altab Ali Park got its name",
+    "problem": "Begum dates the renaming to 1998. Luqman Uddin, in his interview, talks about 1985 or 1986, then says that the name was ‘reinstated’ after Labour returned in 1993.",
+    "anchors": [
+      {
+        "book": "begum",
+        "chapter": "5",
+        "anchor": "the renaming of St Mary’s Park, close to where"
+      },
+      {
+        "book": "begum",
+        "chapter": "5",
+        "anchor": "in 1993 when the Labour came back to power"
+      }
+    ],
+    "safe_wording": "‘Renamed in 1998, after a long campaign’",
+    "outside_sources": [],
+    "status": "New. Found by the independent review, 29 December."
+  },
+  {
+    "id": "CF-NEW-12",
+    "book": "begum",
+    "topic": "What post Gulam Mustafa held at the mosque",
+    "problem": "Chapter 3 gives him two different titles.",
+    "anchors": [
+      {
+        "book": "begum",
+        "chapter": "3",
+        "anchor": "Gulam Mustafa, Imam of Brick Lane Jamme Masjid at the"
+      }
+    ],
+    "safe_wording": "‘Gulam Mustafa, of the Brick Lane mosque’",
+    "outside_sources": [],
+    "status": "New. Found by the independent review, 29 December."
+  },
+  {
+    "id": "CF-NEW-13",
+    "book": "begum",
+    "topic": "When Begum’s parents left Deal Street",
+    "problem": "The Introduction says that they left just before the summer of 1976. Chapter 3 describes her mother in the house on Deal Street during that hot summer.",
+    "anchors": [
+      {
+        "book": "begum",
+        "chapter": "0",
+        "anchor": "just before the wider squatter movement exploded on their former"
+      },
+      {
+        "book": "begum",
+        "chapter": "3",
+        "anchor": "My mum recalls being cooped up in the house on"
+      }
+    ],
+    "safe_wording": "‘In 1976’. Do not say which month.",
+    "outside_sources": [],
+    "status": "New. Found by the independent review, 29 December."
+  },
+  {
+    "id": "CF-NEW-14",
+    "book": "begum",
+    "topic": "How many businesses backed Save Brick Lane",
+    "problem": "Fatima Rajina says that ninety businesses objected to the plan. An older activist says that none of the Bengali restaurants signed the petition. Both may be true, because an objection and a petition are different things.",
+    "anchors": [
+      {
+        "book": "begum",
+        "chapter": "5",
+        "anchor": "we managed to get ninety businesses to object to the"
+      },
+      {
+        "book": "begum",
+        "chapter": "5",
+        "anchor": "find any of the Bengali restaurants have signed that petition"
+      }
+    ],
+    "safe_wording": "‘Rajina says that ninety businesses objected’",
+    "outside_sources": [],
+    "status": "New. Found by the independent review, 29 December."
+  },
+  {
+    "id": "CF-NEW-15",
+    "book": "tharoor",
+    "topic": "Locomotives built in India after 1912",
+    "problem": "Chapter 6 says that none were made in India after 1912. It also says that building began in 1878. In 1957 the Minister of Railways told the Lok Sabha that the Ajmer workshop had built its first in 1896 and its last in 1950. Writers on railway history also say that Ajmer went on building them.",
+    "anchors": [
+      {
+        "book": "tharoor",
+        "chapter": "6",
+        "anchor": "but made none in India after 1912"
+      },
+      {
+        "book": "tharoor",
+        "chapter": "6",
+        "anchor": "explicitly making it impossible for Indian workshops to design and"
+      }
+    ],
+    "safe_wording": "‘Tharoor says that an Act of 1912 stopped the work’. Do not rest an argument on it.",
+    "outside_sources": [
+      {
+        "title": "Lok Sabha debates, 9 September 1957, statement by the Minister of Railways",
+        "url": "https://eparlib.nic.in/bitstream/123456789/898190/1/02_II_09-09-1957_p53_p54_PII.pdf"
+      },
+      {
+        "title": "Bibek Debroy, Business Standard, on the Ajmer workshop",
+        "url": "https://www.business-standard.com/article/opinion/bibek-debroy-feroze-gandhi-and-the-ajmer-workshop-117012600980_1.html"
+      }
+    ],
+    "status": "New. Found by the independent review, 29 December."
+  },
+  {
+    "id": "CF-NEW-16",
+    "book": "tharoor",
+    "topic": "Who raised the money for General Dyer",
+    "problem": "Chapter 5 says that Britons in India ran the public campaign. Other accounts say that a British newspaper, the Morning Post, opened the fund on 8 July 1920.",
+    "anchors": [
+      {
+        "book": "tharoor",
+        "chapter": "5",
+        "anchor": "They ran a public campaign for funds to honour his"
+      }
+    ],
+    "safe_wording": "‘His supporters raised £26,317’",
+    "outside_sources": [
+      {
+        "title": "The Tribune, on the Dyer fund",
+        "url": "https://www.tribuneindia.com/news/punjab/rudyard-kipling-gave-10-for-dyer-fund/756595.html"
+      },
+      {
+        "title": "1914–1918 Online, International Encyclopedia of the First World War, on the Amritsar massacre",
+        "url": "https://encyclopedia.1914-1918-online.net/article/amritsar-massacre-of/?format=pdf"
+      }
+    ],
+    "status": "New. Found by the independent review, 29 December."
+  }
+]

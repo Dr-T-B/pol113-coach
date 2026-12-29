@@ -1,0 +1,274 @@
+[
+  {
+    "id": "WS-B-1",
+    "book": "begum",
+    "title": "Turn a story into a claim",
+    "criterion": "argument",
+    "minutes": 10,
+    "question": "How does Begum explain why Bengali families turned to squatting?",
+    "start_with": "‘Abdul Kadir broke the door of an empty council flat and carried in mattresses.’ This is a true sentence, but it claims nothing.",
+    "steps": [
+      "Write three different claims that this event could support.",
+      "Choose the one that answers the question best.",
+      "Write a paragraph of three sentences: your claim, the event with its speaker, and what it proves."
+    ],
+    "self_check": [
+      "Could someone disagree with my first sentence? If not, it is still a fact.",
+      "Did I say what the rent book shows?",
+      "Is the event only one sentence long?"
+    ],
+    "cards": [
+      "S1"
+    ]
+  },
+  {
+    "id": "WS-B-2",
+    "book": "begum",
+    "title": "Name the speaker",
+    "criterion": "sources",
+    "minutes": 10,
+    "question": "How does Begum explain why Bengali families turned to squatting?",
+    "start_with": "Three sentences with nobody speaking: ‘Bengalis were owed homes.’ ‘Nobody was evicted.’ ‘The tenancies would weaken the movement.’",
+    "steps": [
+      "Decide whose view each one is.",
+      "Rewrite each sentence so that the speaker is clear.",
+      "Add to one of them why that person might see it that way."
+    ],
+    "self_check": [
+      "Does every sentence now have a name or a role?",
+      "Have I kept Begum’s view apart from the view of the person she quotes? One of the three is hard to square with Chapter 3. Which?"
+    ],
+    "cards": [
+      "I5",
+      "O2",
+      "O4"
+    ]
+  },
+  {
+    "id": "WS-B-3",
+    "book": "begum",
+    "title": "Two details, one point",
+    "criterion": "knowledge",
+    "minutes": 10,
+    "question": "How does Begum use the life stories of individual squatters to make her case in From Sylhet to Spitalfields?",
+    "start_with": "Sufia guarding the door, and Husnara feeding the people who met in her home.",
+    "steps": [
+      "Write one sentence on what each woman did.",
+      "Write one sentence that is true of both and could not be written about only one.",
+      "Build a paragraph with that sentence first."
+    ],
+    "self_check": [
+      "Does my first sentence need both details?",
+      "Have I avoided the word ‘helped’?"
+    ],
+    "cards": [
+      "S2",
+      "S16"
+    ]
+  },
+  {
+    "id": "WS-B-4",
+    "book": "begum",
+    "title": "Join a cause to an action",
+    "criterion": "task",
+    "minutes": 10,
+    "question": "How does Begum explain why Bengali families turned to squatting?",
+    "start_with": "Causes: police failure, waiting-list rules, a belief in rights. Actions: patrols, squatting for 52 weeks, asking for a rent book.",
+    "steps": [
+      "Draw a line from each cause to one action.",
+      "For each pair, write a sentence with ‘because’, ‘so’ or ‘which is why’.",
+      "Rank the three causes. Give your reason in one sentence."
+    ],
+    "self_check": [
+      "If I remove the cause, does the action still make sense? If it does, the link is weak.",
+      "Did I say why my first choice matters more?"
+    ],
+    "cards": [
+      "I6",
+      "S7",
+      "C5",
+      "S3",
+      "I5",
+      "S1"
+    ]
+  },
+  {
+    "id": "WS-B-5",
+    "book": "begum",
+    "title": "Answer an objection",
+    "criterion": "argument",
+    "minutes": 10,
+    "question": "How does Begum use the life stories of individual squatters to make her case in From Sylhet to Spitalfields?",
+    "start_with": "The claim: ‘Life stories prove that squatting was a deliberate political act.’ The objection: people may describe an act as political only when they look back.",
+    "steps": [
+      "Write the objection as fairly as you can, in one sentence.",
+      "Do not reject it. Change the claim so that it survives.",
+      "Write the claim, the objection and the new claim as three linked sentences."
+    ],
+    "self_check": [
+      "Would the person who objects recognise their view?",
+      "Is my new claim smaller and stronger than the old one?"
+    ],
+    "cards": [
+      "R2",
+      "S1",
+      "S11"
+    ]
+  },
+  {
+    "id": "WS-B-6",
+    "book": "begum",
+    "title": "Hand over to the next paragraph",
+    "criterion": "structure",
+    "minutes": 10,
+    "question": "How does Begum explain why Bengali families turned to squatting?",
+    "start_with": "Paragraph 1 is about Mashuk’s family being attacked in Bethnal Green. Paragraph 2 is about the demand for homes within E1.",
+    "steps": [
+      "Write the last sentence of paragraph 1.",
+      "Write the first sentence of paragraph 2 so that it takes up the same idea.",
+      "Read the two aloud. Take out any word such as ‘furthermore’."
+    ],
+    "self_check": [
+      "Could I swap the two paragraphs? If I could, the link is still missing.",
+      "Does the second sentence make a new claim?"
+    ],
+    "cards": [
+      "S3",
+      "S9"
+    ]
+  },
+  {
+    "id": "WS-T-1",
+    "book": "tharoor",
+    "title": "Show how it worked",
+    "criterion": "argument",
+    "minutes": 10,
+    "question": "How does Tharoor use individual cases to make his argument in Inglorious Empire?",
+    "start_with": "‘The British exploited Indian industry.’ The verb is doing all the work, and it explains nothing.",
+    "steps": [
+      "Choose cloth, ships or steel.",
+      "Write who made the rule, what it said, and who gained.",
+      "Write a paragraph of three sentences without the word ‘exploited’."
+    ],
+    "self_check": [
+      "Could a reader draw a diagram of how it worked?",
+      "Is there one exact date or number, with an owner?"
+    ],
+    "cards": [
+      "E2",
+      "E5",
+      "E6"
+    ]
+  },
+  {
+    "id": "WS-T-2",
+    "book": "tharoor",
+    "title": "Give every number an owner",
+    "criterion": "sources",
+    "minutes": 10,
+    "question": "Does Tharoor give a fair account of British rule?",
+    "start_with": "‘35 million people died in famines.’ ‘India had a quarter of the world economy.’ ‘Indians held 4 per cent of the top posts.’",
+    "steps": [
+      "Find out whose figure each one is.",
+      "Rewrite all three with the owner in the sentence.",
+      "Choose the least certain figure and add a short warning."
+    ],
+    "self_check": [
+      "Does each sentence say ‘on X’s figures’ or ‘X puts it at’?",
+      "Did I avoid ‘it is a fact that’?"
+    ],
+    "cards": [
+      "F1",
+      "E7",
+      "G3"
+    ]
+  },
+  {
+    "id": "WS-T-3",
+    "book": "tharoor",
+    "title": "Use a concession as a turning point",
+    "criterion": "argument",
+    "minutes": 10,
+    "question": "Does Tharoor give a fair account of British rule?",
+    "start_with": "Tharoor says that the courts and the penal code are ‘all worthy legacies’. In the Fuller case, a court let a British employer off lightly.",
+    "steps": [
+      "Write one sentence that grants the first point fully.",
+      "Write one that starts with ‘Yet’ and uses the second.",
+      "Write a third that says what the two together show about British law."
+    ],
+    "self_check": [
+      "Did I grant the point without taking it back in the same sentence?",
+      "Is my third sentence something that neither fact could say alone?"
+    ],
+    "cards": [
+      "K2",
+      "G7"
+    ]
+  },
+  {
+    "id": "WS-T-4",
+    "book": "tharoor",
+    "title": "Choose a careful verb",
+    "criterion": "communication",
+    "minutes": 10,
+    "question": "How does Tharoor use individual cases to make his argument in Inglorious Empire?",
+    "start_with": "‘The census caused hatred between Hindus and Muslims.’",
+    "steps": [
+      "List five verbs that are weaker than ‘caused’. Put them in order of strength.",
+      "Choose the one that Tharoor’s evidence supports.",
+      "Rewrite the sentence, then explain your choice in one more sentence."
+    ],
+    "self_check": [
+      "Could Tharoor’s own evidence defend my verb?",
+      "Have I used K3 to limit the claim?"
+    ],
+    "cards": [
+      "V2",
+      "K3"
+    ]
+  },
+  {
+    "id": "WS-T-5",
+    "book": "tharoor",
+    "title": "Then and now",
+    "criterion": "knowledge",
+    "minutes": 10,
+    "question": "How does Tharoor show that colonial laws outlived the empire?",
+    "start_with": "‘In India today, sedition is a crime and it is illegal to be gay.’ This was written from the book, and it is out of date.",
+    "steps": [
+      "Find the date that the book gives you.",
+      "Rewrite the sentence so that it is true whatever has happened since.",
+      "Add a sentence on what the example proves about British rule."
+    ],
+    "self_check": [
+      "Did I write ‘when Tharoor was writing’?",
+      "Does the example still help my argument now that the tense is right?"
+    ],
+    "cards": [
+      "G8"
+    ]
+  },
+  {
+    "id": "WS-T-6",
+    "book": "tharoor",
+    "title": "End with a condition",
+    "criterion": "structure",
+    "minutes": 10,
+    "question": "Does Tharoor give a fair account of British rule?",
+    "start_with": "‘In conclusion, there are good and bad points in Tharoor’s argument.’",
+    "steps": [
+      "Decide what he proves best and what he proves least.",
+      "Write one sentence that gives your judgement and contains ‘if’, ‘as’ or ‘unless’.",
+      "Add one last sentence on what kind of evidence would settle the rest."
+    ],
+    "self_check": [
+      "Could this conclusion be moved to another essay? If so, it is too general.",
+      "Is there a judgement, and does it have a limit?"
+    ],
+    "cards": [
+      "B9",
+      "K1",
+      "M3"
+    ]
+  }
+]

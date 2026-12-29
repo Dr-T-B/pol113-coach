@@ -1,0 +1,311 @@
+[
+  {
+    "id": "STD-B",
+    "book": "begum",
+    "label": "Practice paragraphs on a question that is not in the question bank.",
+    "question": "How does Begum use the life stories of individual squatters to make her case in From Sylhet to Spitalfields?",
+    "cards": [
+      "S1",
+      "S2"
+    ],
+    "extra_evidence": [
+      {
+        "point": "Kadir arrived in London in 1957",
+        "book": "begum",
+        "chapter": "2",
+        "anchor": "Abdul Kadir arrived in London in 1957. He was following"
+      },
+      {
+        "point": "Kadir describes himself as a worker, taxpayer and citizen",
+        "book": "begum",
+        "chapter": "2",
+        "anchor": "long family links’, he was a ‘legal citizen’, a ‘long-term"
+      },
+      {
+        "point": "Archives show Bengali women as peripheral",
+        "book": "begum",
+        "chapter": "2",
+        "anchor": "vulnerable and muted characters that are peripheral to the main"
+      },
+      {
+        "point": "Many participants saw Begum as one of their own",
+        "book": "begum",
+        "chapter": "0",
+        "anchor": "many of them saw as nijor manush, or ‘one of"
+      },
+      {
+        "point": "Begum admits that her own choices and translation shape the interviews",
+        "book": "begum",
+        "chapter": "0",
+        "anchor": "The choice of words included is filtered through my editorial"
+      },
+      {
+        "point": "She also uses council committee reports",
+        "book": "begum",
+        "chapter": "2",
+        "anchor": "Health and Housing Management Committee reports from 1972 detail tenant"
+      },
+      {
+        "point": "She also uses the journal Race Today",
+        "book": "begum",
+        "chapter": "2",
+        "anchor": "Abdul Mumin’s story was highlighted in a Race Today article"
+      }
+    ],
+    "paragraphs": [
+      {
+        "standard": "2:2",
+        "text": "Begum uses a lot of life stories in the book. One of these is Abdul Kadir, who came to London in 1957. His family was overcrowded, so he broke the door of an empty council flat and put mattresses on the floor. Boys threw stones and broke all the windows. Then the police came, and after that an estate officer came and was rude to him. Kadir was very brave and told him to take him to court or give him a rent book. His wife Sufia was also brave and stayed in the flat while he was at work. This shows that life was very hard for Bengali families in the 1970s and that they faced a lot of racism. Begum includes many other people’s stories too, which makes the book interesting and realistic.",
+        "notes": [
+          {
+            "criterion": "knowledge",
+            "note": "The facts are right. That is what keeps it out of the Third class."
+          },
+          {
+            "criterion": "argument",
+            "note": "Six sentences of story, then one general comment. ‘Life was hard’ would fit almost any story in the book."
+          },
+          {
+            "criterion": "task",
+            "note": "The question asks how Begum uses the stories. This answers what happens in one of them."
+          }
+        ]
+      },
+      {
+        "standard": "2:1",
+        "text": "Begum uses life stories to show that squatting was a deliberate claim and not simply a reaction to poverty. Abdul Kadir breaks the door of an empty council flat, brings in mattresses to mark it as occupied, and tells the estate officer to take him to court or give him a rent book. The rent book matters because it shows that he wanted to be a paying tenant, not to live outside the system. Begum connects this to his view of himself as a worker, a taxpayer and a legal citizen. Sufia’s story adds another side, since she had to hold the door against officials while he was at work. Together these accounts make the movement seem human and purposeful. However, they are memories recorded decades later, so they may not be completely reliable.",
+        "notes": [
+          {
+            "criterion": "argument",
+            "note": "Opens with a claim and explains one detail well. The last sentence raises a real problem, then drops it."
+          },
+          {
+            "criterion": "task",
+            "note": "Says what the stories show. It says less about how Begum puts them to work."
+          },
+          {
+            "criterion": "sources",
+            "note": "Kadir, Sufia and Begum are kept apart."
+          }
+        ]
+      },
+      {
+        "standard": "First",
+        "text": "Begum’s life stories do more than illustrate her argument. They are how she makes it. When Abdul Kadir tells an estate officer to take him to court or give him a rent book, a break-in becomes an appeal to the law, and it is the squatter who defines what squatting means. Sufia’s account then changes the scale of the claim. Kadir breaks the door once, but she must hold it every day, and Begum points out that film and press archives leave Bengali women muted at the edge of the story. Her interview therefore corrects the record as well as adding to it. The method has a cost. These are memories shaped by more than forty years of hindsight, translated and edited by a listener whom many saw as one of their own. Yet Begum admits as much, and she sets the interviews beside council reports and Race Today articles. Her case rests on the pattern across the stories, not on any single one.",
+        "notes": [
+          {
+            "criterion": "argument",
+            "note": "One line runs through the paragraph: the stories are the method. The weakness is weighed, answered and used to sharpen the final claim."
+          },
+          {
+            "criterion": "research",
+            "note": "Reaches beyond one scene to the archives, the interviews and Begum’s account of her own method."
+          },
+          {
+            "criterion": "knowledge",
+            "note": "Uses fewer events than the 2:2 paragraph, but each one does a job."
+          }
+        ]
+      }
+    ],
+    "what_changed": [
+      {
+        "step": "2:2 to 2:1",
+        "change": "The first sentence makes a claim, and one detail (the rent book) is explained."
+      },
+      {
+        "step": "2:1 to First",
+        "change": "The paragraph is about how Begum works, not only about what happened. The objection is answered and becomes part of the argument."
+      }
+    ],
+    "skeleton": {
+      "introduction": "Begum’s book rests on interviews with just over forty squatters and activists, but it is not a collection of memories. She uses individual lives to make three arguments: that squatting was a claim and not a theft, that women made it possible, and that the records have hidden both. Each story is there to do a job. Together they persuade because they disagree as well as agree.",
+      "topic_sentences": [
+        {
+          "sentence": "Begum first uses life stories to change the meaning of squatting, because her witnesses describe what they did as a demand for a tenancy.",
+          "cards": [
+            "S1",
+            "I5"
+          ]
+        },
+        {
+          "sentence": "If Kadir’s story shows how a claim was made, those of Sufia and Husnara show what it took to keep it.",
+          "cards": [
+            "S2",
+            "S16"
+          ]
+        },
+        {
+          "sentence": "These women hardly appear in earlier records, so the same stories also become evidence about who gets into history.",
+          "cards": [
+            "R3",
+            "L12"
+          ]
+        },
+        {
+          "sentence": "Life stories could easily make the movement look united, but Begum includes witnesses who disagree.",
+          "cards": [
+            "I7",
+            "L9"
+          ]
+        },
+        {
+          "sentence": "The method has limits, and Begum’s honesty about them is part of her case.",
+          "cards": [
+            "R2",
+            "L8"
+          ]
+        }
+      ],
+      "conclusion": "Begum’s life stories are strongest as evidence of meaning. They show what people believed they were doing when they broke a lock or held a door. They are weaker as proof of how typical those people were. She does not need them to be typical, however. Her argument is that these lives were political and were forgotten, and for that a few well-tested voices are enough.",
+      "notice": [
+        "Read only the topic sentences. They make an argument on their own.",
+        "Sentences 2 and 3 each pick up the one before. They could not be swapped.",
+        "The limit arrives in the last paragraph and is used in the conclusion. It is not added on at the end."
+      ]
+    }
+  },
+  {
+    "id": "STD-T",
+    "book": "tharoor",
+    "label": "Practice paragraphs on a question that is not in the question bank.",
+    "question": "How does Tharoor use individual cases to make his argument in Inglorious Empire?",
+    "cards": [
+      "G7",
+      "G4",
+      "G3"
+    ],
+    "extra_evidence": [
+      {
+        "point": "Fuller denied the kick, but three witnesses described it",
+        "book": "tharoor",
+        "chapter": "3",
+        "anchor": "three witnesses testified that he had kicked him in the"
+      },
+      {
+        "point": "The words of the verdict",
+        "book": "tharoor",
+        "chapter": "3",
+        "anchor": "he was found guilty only of ‘voluntarily causing hurt’, and"
+      },
+      {
+        "point": "Only three cases of Britons executed for killing Indians",
+        "book": "tharoor",
+        "chapter": "3",
+        "anchor": "In three rare cases, Britons were executed for killing Indians"
+      }
+    ],
+    "paragraphs": [
+      {
+        "standard": "2:2",
+        "text": "Tharoor uses many individual cases in the book. One of these is Robert Fuller, whose Indian servant died in 1875. Fuller hit him, although witnesses said that he kicked him in the stomach, and the servant died because his spleen was swollen, which malaria often caused. Fuller was only found guilty of causing hurt. He got fifteen days in prison or a fine of thirty rupees. This was very unfair because a man had died. Another case is Surendra Nath Banerjea, who lost his job in the civil service in 1874 because of a small mistake. He was treated badly because he was Indian. These cases show that the British were racist and that Indians did not have the same rights. Tharoor gives lots of other examples as well, which makes his book powerful and shocking.",
+        "notes": [
+          {
+            "criterion": "knowledge",
+            "note": "Two real cases with correct dates and details. This is secure enough for a 2:2."
+          },
+          {
+            "criterion": "argument",
+            "note": "The reader gets two stories and the word ‘racist’. Neither case is used to prove anything in particular."
+          },
+          {
+            "criterion": "task",
+            "note": "The question asks how Tharoor uses cases. ‘Powerful and shocking’ describes the effect but not the method."
+          }
+        ]
+      },
+      {
+        "standard": "2:1",
+        "text": "Tharoor uses individual cases to show how large principles failed in practice. In 1875 Robert Fuller’s Indian servant died after a blow, and Fuller was convicted only of causing hurt. The sentence, fifteen days in prison or a fine of thirty rupees, matters more to the argument than the violence, because it came from a court. British law had looked at the death of an Indian and set a very low price on it. Surendra Nath Banerjea’s dismissal from the civil service in 1874 works in the same way, since Queen Victoria had promised Indians equal access to public office. Together the two cases make an unfair system easy to picture. However, two people cannot prove what happened across a whole country, so Tharoor could be accused of choosing extreme examples.",
+        "notes": [
+          {
+            "criterion": "argument",
+            "note": "A clear claim, and a good reason why the sentence matters more than the blow. The objection is fair but is left unanswered."
+          },
+          {
+            "criterion": "research",
+            "note": "Links two cases to a promise made in 1858. This is evidence from two chapters, used for one point."
+          },
+          {
+            "criterion": "task",
+            "note": "‘Works in the same way’ shows an interest in method. It could say more about what a case can do that a statistic cannot."
+          }
+        ]
+      },
+      {
+        "standard": "First",
+        "text": "Tharoor chooses individual cases because they turn a boast into a test. Defenders of empire say that Britain gave India the rule of law, so he takes them into a courtroom. When Robert Fuller’s servant died after a blow in 1875, the law did its work: there was a trial, there were witnesses, and there was a verdict. The verdict was ‘voluntarily causing hurt’, and the price was fifteen days or thirty rupees. The case is effective because nothing about the trial is irregular. It shows inequality working through the courts and not in spite of them. One case could still be an exception, and Tharoor guards against that. He adds Jordanna Bailkin’s count, that Britons were executed for killing Indians in only three cases in two centuries, so a single story becomes an example of a pattern. What the method cannot show is how typical Fuller was of British employers. It condemns a system more securely than it describes a people.",
+        "notes": [
+          {
+            "criterion": "argument",
+            "note": "The first sentence says what a case is for. The rest proves it, meets the obvious objection and sets a limit."
+          },
+          {
+            "criterion": "knowledge",
+            "note": "One case, known in detail. The words of the verdict are used because the argument needs them."
+          },
+          {
+            "criterion": "research",
+            "note": "Joins a single story to a count across two centuries. That is what turns an anecdote into evidence."
+          }
+        ]
+      }
+    ],
+    "what_changed": [
+      {
+        "step": "2:2 to 2:1",
+        "change": "The court’s sentence becomes the point of the story, and both cases are tied to a promise."
+      },
+      {
+        "step": "2:1 to First",
+        "change": "The paragraph explains why Tharoor uses cases at all. The objection is answered with a second kind of evidence, and the last sentence says what remains unproved."
+      }
+    ],
+    "skeleton": {
+      "introduction": "Tharoor’s argument covers two centuries and a whole subcontinent, so he often makes it through one life at a time. His cases are not decoration. Each takes a boast about British rule, such as fair courts or equal opportunity, and tests it on a single person. They work best when he connects them to a pattern, and least well when a case is so shocking that it stops the reader asking questions.",
+      "topic_sentences": [
+        {
+          "sentence": "Tharoor uses some cases to set a public promise against a private result.",
+          "cards": [
+            "G3",
+            "G4",
+            "G9"
+          ]
+        },
+        {
+          "sentence": "If those cases show a promise broken, the case of Robert Fuller shows something worse: a law that was obeyed and was still unequal.",
+          "cards": [
+            "G7"
+          ]
+        },
+        {
+          "sentence": "The powerful have cases too, because the decisions of single officials show policy as a choice and not an accident.",
+          "cards": [
+            "F3",
+            "V5"
+          ]
+        },
+        {
+          "sentence": "Not every official fits the pattern, and Tharoor includes some who do not.",
+          "cards": [
+            "K1",
+            "K2"
+          ]
+        },
+        {
+          "sentence": "The danger in this method is that a striking case can stand in for proof.",
+          "cards": [
+            "F6",
+            "F1"
+          ]
+        }
+      ],
+      "conclusion": "Individual cases let Tharoor show how a system treated the people inside it, which a table of figures cannot do. They do not show how common each experience was, and he is most convincing when he adds a count, as he does with the courts. The cases prove that the promises of empire could be broken without punishment. How often they were broken needs a different kind of evidence.",
+      "notice": [
+        "The introduction answers the question and names the test: does the case connect to a pattern?",
+        "Topic sentence 2 begins from topic sentence 1. The order builds.",
+        "The concession comes fourth, before the criticism, so the essay does not end by apologising."
+      ]
+    }
+  }
+]

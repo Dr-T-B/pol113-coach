@@ -1,0 +1,227 @@
+{
+  "id": "LS09",
+  "code": "B3",
+  "title": "Begum, Chapter 3: Safety first",
+  "book": "begum",
+  "chapter": "3",
+  "day": "2027-01-01",
+  "minutes": 35,
+  "outcomes": [
+    "LO1",
+    "LO2",
+    "LO7"
+  ],
+  "cards": [
+    "C10",
+    "I6",
+    "S7",
+    "S8",
+    "S14",
+    "S15",
+    "S16",
+    "S18",
+    "I4",
+    "I7",
+    "I8",
+    "O5",
+    "S13",
+    "I5"
+  ],
+  "student": {
+    "lesson_question": "How did a fight for housing become a fight for the streets?",
+    "recall": {
+      "minutes": 5,
+      "intro": "From Lessons 3 and 5. Write your answers before you look back.",
+      "prompts": [
+        "What was agreed at the meeting of 6 February 1976?",
+        "Who kept the squat safe during the day, and why did that matter?",
+        "What did the word ‘para’ mean to families from Sylhet?"
+      ]
+    },
+    "priority_reading": {
+      "minutes": 6,
+      "passages": [
+        {
+          "section": "‘JUST PUT IT IN GEAR MAN AND GO, GO, GO...’ (the march of June 1976)",
+          "from": "This was, of course, at a time when few Bengalis had landlines",
+          "to": "there would be no retreat from the East End.",
+          "look_for": "Who wanted the march, who opposed it, and what Begum says it led to."
+        },
+        {
+          "section": "the heading that begins ‘IN BANGLADESH THERE WAS ONE WAR’ (Husnara on women’s work)",
+          "from": "When asked about the role of women in the squatting movement,",
+          "to": "domestic work that they performed.",
+          "look_for": "How Husnara argues that unseen work is political."
+        }
+      ],
+      "optional": {
+        "section": "SPILLING ONTO THE STREETS (Husnara’s cooking)",
+        "from": "Her experience is markedly different to Komla,",
+        "to": "access to gas and electricity.",
+        "look_for": "If you have two more minutes: how Begum compares the two women."
+      }
+    },
+    "notes": {
+      "minutes": 8,
+      "sections": [
+        {
+          "heading": "What the chapter argues",
+          "paragraphs": [
+            "A home is not safe if you cannot walk to it. Begum argues that squatting and street patrols were one struggle. Because the police failed to protect Bengali families, squatters took the method that had won them homes, acting for themselves, and used it on Brick Lane."
+          ]
+        },
+        {
+          "heading": "How she makes the case",
+          "paragraphs": [
+            "She begins with something ordinary: washing. Most squats had no bath, so men had to cross into hostile streets to reach a public one (C10). Hajera, a child at the time, remembers a tin bath as a luxury (S18). A housing problem becomes a safety problem without anyone choosing it.",
+            "She then gives women a different story. Komla Bibi stays indoors out of fear (S14). Husnara goes out to cook in other people’s homes, and finds friends as well as danger (S15). By placing them side by side, Begum stops you from writing about ‘Bengali women’ as if they were one person.",
+            "She also looks for causes outside London. Several people link their confidence to Bangladesh’s war of independence in 1971 (I4)."
+          ]
+        },
+        {
+          "heading": "Three pieces of evidence to know well",
+          "paragraphs": [
+            "The newspaper pitch (S7). The National Front sold its paper at the top of Brick Lane. Gedu Miah says that activists slept on the pavement to take the place first. It is squatting without a building.",
+            "The march of 12 June 1976 (S8, O5). More than three thousand people, mostly local men, walked from the Naz Cinema. Begum says that histories have paid it little attention. The better-known protests came in 1978, after the racist murder of Altab Ali, a Bengali man. She moves the starting point back two years.",
+            "Nurul Hoque’s claim (I8). He says that Bengalis came as a legacy of imperialism and are citizens. This is not a request for kindness. It is an argument about rights."
+          ]
+        },
+        {
+          "heading": "One thing to question",
+          "paragraphs": [
+            "Did the community act together? Many older men advised caution, because they still hoped to go home (I7). Begum explains this by age and plans, and rejects the idea that Bengalis were passive (S13). But if elders opposed the march, who does ‘the community’ mean in this chapter? A careful essay says ‘younger activists’ when that is who acted."
+          ]
+        },
+        {
+          "heading": "Link to the exam",
+          "paragraphs": [
+            "This chapter answers ‘what influenced them’ better than any other. You have at least four influences: police failure (I6), the war of 1971 (I4), a belief in rights (I8) and earlier success in squatting. Do not list them. Say which one explains the others. For ‘short-term consequences’, use the march. For ‘long-term’, use the way it prepared people for 1978."
+          ]
+        }
+      ]
+    },
+    "key_terms": [
+      {
+        "term": "Patrol",
+        "meaning": "A group that walks or drives around an area to keep it safe."
+      },
+      {
+        "term": "Vigilante",
+        "meaning": "Someone who protects an area without official power. Begum uses it for the patrols."
+      },
+      {
+        "term": "National Front",
+        "meaning": "A far-right party that sold its newspaper on Brick Lane."
+      },
+      {
+        "term": "ARCAEL",
+        "meaning": "The anti-racist committee that called the march of June 1976."
+      },
+      {
+        "term": "Liberation War",
+        "meaning": "The war of 1971 in which East Pakistan became Bangladesh."
+      },
+      {
+        "term": "Remittance",
+        "meaning": "Money sent home by someone working abroad."
+      }
+    ],
+    "task": {
+      "minutes": 12,
+      "title": "Which influence explains the others?",
+      "instructions": [
+        "Choose three influences on the squatters from Chapters 1 to 3. Write each as a short sentence (2 minutes).",
+        "Draw arrows between them. Which one makes the others possible? (2 minutes)",
+        "Write one paragraph of about 120 words defending that one as the most important. Use one named person and one date (8 minutes)."
+      ]
+    },
+    "exit_check": {
+      "minutes": 4,
+      "questions": [
+        "Why was a visit to the public baths a political problem?",
+        "How does Begum explain the caution of older men?",
+        "Why does she say that the march of 1976 matters?"
+      ]
+    },
+    "task_check": [
+      "Any influence can win if you show how it leads to the others.",
+      "**Police failure (I6)** explains why people organised, but not why they thought they would succeed.",
+      "**The war of 1971 (I4)** explains confidence among the young, but many people never mention it.",
+      "**A belief in rights (I5 in Lesson 5, I8 here)** explains the form of the struggle: tenancies and citizenship, not only safety.",
+      "**To lift it:** say what your chosen influence cannot explain."
+    ]
+  },
+  "tutor": {
+    "aim": "She can explain why squatting and street defence were one struggle, and rank what influenced it.",
+    "before_you_start": [
+      "The chapter quotes racist slurs, and one section heading contains one. The passages chosen for her do not. If she meets one, skip the word and carry on.",
+      "The chapter opens with violence in 1993. Tell her that it is there to show a pattern, and that the 1970s are the subject.",
+      "Read the two priority passages. They are short."
+    ],
+    "opening": "Ask her to name the places where she feels at home outside the house: a street, a shop, a bus stop. What would change if she could not go there alone?",
+    "questions_timing": "She can read the teaching notes in about three minutes. Use the other five for two of these questions, and keep the rest for after the task.",
+    "questions": [
+      {
+        "ask": "Why does Begum write about baths and cooking in a chapter on street violence?",
+        "strong": "Because daily tasks forced people into dangerous streets. It ties housing to safety, and it brings women into the story.",
+        "weak": "‘To show how poor they were.’ True, but it misses the link.",
+        "follow_up": "What would the chapter lose without Komla and Husnara?"
+      },
+      {
+        "ask": "How is sleeping on a pavement like squatting a flat?",
+        "strong": "Both claim a space by being in it, and both dare someone to remove you.",
+        "weak": "‘They were both brave.’",
+        "follow_up": "What is different about a street? Who can own it?"
+      },
+      {
+        "ask": "Should we credit Bangladesh’s war of independence with what happened in Spitalfields?",
+        "strong": "Partly. Jalal, Husnara and Fitzpatrick all make the link. But these are memories, and other causes were closer to home.",
+        "weak": "‘Yes, because Husnara says so.’",
+        "follow_up": "What else would you need to know before you were sure?"
+      },
+      {
+        "ask": "Begum says that the march of 1976 has been overlooked. Why might that be?",
+        "strong": "The protests of 1978 followed the racist murder of Altab Ali, and people remember them through him. A park now carries his name. The earlier march was linked to squatting, which many people preferred not to talk about.",
+        "weak": "‘Because it was smaller.’",
+        "follow_up": "Who decides what gets remembered?"
+      }
+    ],
+    "mistakes": [
+      {
+        "mistake": "She writes ‘the police did nothing’.",
+        "correction": "Ask what Begum adds: arrests of victims, and one illegal eviction. Neglect and taking sides are different charges."
+      },
+      {
+        "mistake": "She treats the patrols as the work of BHAG alone.",
+        "correction": "Begum says that other groups patrolled too. ‘Squatters were among those who’ is safer."
+      }
+    ],
+    "recall_answers": [
+      {
+        "answer": "The Bengali Housing Action Group was formed, with demands for good homes, gas and electricity.",
+        "card": "S5"
+      },
+      {
+        "answer": "Women such as Sufia and Shafia. An empty squat could be taken back, so claiming a home was daily work.",
+        "card": "S2"
+      },
+      {
+        "answer": "The neighbourhood, felt as part of home.",
+        "card": "R5"
+      }
+    ],
+    "task_guide": [
+      "The paragraph should make one influence do more work than the others, and say why.",
+      "Police failure (I6) explains organisation. The war of 1971 (I4) explains confidence. A belief in rights (I8) explains the demand for tenancies.",
+      "A First will say what the chosen influence cannot explain. A 2:1 will defend it well. A 2:2 will describe all three.",
+      "Check that the named person is given the words, and not Begum."
+    ],
+    "exit_answers": [
+      "Most squats had no bath, and the public ones were in hostile areas. A housing failure exposed men to violence.",
+      "Many still planned to return to Sylhet, so they avoided conflict. She says it was about age and plans, not a passive nature.",
+      "It was a mass public protest two years before the marches over Altab Ali, and it prepared people for them."
+    ],
+    "stretch": "Rafique Ullah says that the 1978 protest would not have succeeded without left-wing allies. Race Today distrusted them. Whose view fits the evidence in this chapter better?",
+    "fifteen_minutes": "Read the march passage together. Ask the second and fourth questions. She does the first two steps of the task aloud."
+  }
+}

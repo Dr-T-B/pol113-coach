@@ -1,0 +1,239 @@
+{
+  "id": "LS05",
+  "title": "Begum, Chapter 2: Claiming home",
+  "book": "begum",
+  "chapter": "2",
+  "day": "2026-12-31",
+  "minutes": 35,
+  "outcomes": [
+    "LO1",
+    "LO2",
+    "LO7"
+  ],
+  "cards": [
+    "S1",
+    "S2",
+    "S3",
+    "S4",
+    "S5",
+    "S6",
+    "S11",
+    "S12",
+    "S13",
+    "I1",
+    "I2",
+    "I3",
+    "I5",
+    "O1"
+  ],
+  "student": {
+    "lesson_question": "How did breaking into one empty flat become a claim to a neighbourhood?",
+    "recall": {
+      "minutes": 5,
+      "prompts": [
+        "How many squatters and activists did Begum interview, and in which languages?",
+        "Which two residence rules kept Bengali families off the council waiting list?",
+        "How did the 1971 Immigration Act help to create the need for housing?"
+      ],
+      "intro": "From earlier lessons. Write your answers before you look anything up."
+    },
+    "priority_reading": {
+      "minutes": 6,
+      "passages": [
+        {
+          "section": "‘I SAID, “WE NEED TO GET IN THERE”. SO I ... I WENT AND I BROKE THE DOOR’",
+          "from": "I saw the flat we went into",
+          "to": "give me a rent book!",
+          "look_for": "Who decides that the flat is taken? Notice the mattress, the windows and the last thing Kadir says."
+        },
+        {
+          "section": "MOVING IN AND OUT AGAIN, running on into THE TIGER IS ON THE LOOSE",
+          "from": "By the middle of 1975 there was",
+          "to": "begins to put an end to this evasion.",
+          "look_for": "The moment when separate families start to act together. What do they ask for?"
+        }
+      ],
+      "optional": {
+        "section": "‘I SAID, “WE NEED TO GET IN THERE”. SO I ... I WENT AND I BROKE THE DOOR’",
+        "from": "Sufia talked at length about the hardships",
+        "to": "violence that encircled those spaces.",
+        "look_for": "If you have two more minutes: what does Begum say the archives leave out?"
+      }
+    },
+    "notes": {
+      "minutes": 8,
+      "sections": [
+        {
+          "heading": "What the chapter argues",
+          "paragraphs": [
+            "Begum argues that squatting was a claim, and that it began at the front door. A family got through a locked door, carried in a mattress and stood its ground (S1). Repeated across Spitalfields, those single acts became a shared and public demand (S4, S5).",
+            "This makes two easier readings hard to hold. One is that squatters were only victims. The other is that outside activists led and Bengali families followed. Help mattered, and Begum says so (I1). But she also shows families who believed they were owed a home (I5)."
+          ]
+        },
+        {
+          "heading": "How she makes the case",
+          "paragraphs": [
+            "Watch the doors. The chapter opens with racist boys knocking at Begum’s own front door in 1980s Hackney. It keeps coming back to doors and windows: Kadir’s smashed glass, Sufia facing the estate officer, and the mezuzahs left on the doorways of Pelham Buildings by earlier Jewish tenants. Each one is a threshold, a line between who belongs and who does not. By holding on to that image, Begum makes a private entrance political.",
+            "She also refuses to give one reason for squatting. Kadir needs space for his family. Mashuk Miah’s father needs 52 weeks’ proof of residence (S3). Begum’s own parents are tricked by a man posing as a landlord (S12). Other families give up legal tenancies because of racist attacks. Side by side, these stories show a housing system failing people in several ways at once."
+          ]
+        },
+        {
+          "heading": "Three pieces of evidence to know well",
+          "paragraphs": [
+            "Kadir and the rent book (S1). He dares the estate officer to take him to court or give him a rent book. He is asking to pay. That one detail turns a break-in into a demand to be treated as a tenant.",
+            "Sufia and Shafia at the door (S2). An empty squat could be taken back, so someone had to stay in. That was usually a woman. Begum notes that film and press archives show Bengali women as silent figures at the edge. Her interviews put them at the centre.",
+            "Old Montague Street to Pelham Buildings (S4, S5, S6). In summer 1975, 22 adults and 50 children take over a row of houses together. By February 1976 squatters have an organisation with a name, a constitution and demands. By that Easter they are entering a whole block. Three steps in under a year: this is your evidence for how individual claims became collective."
+          ]
+        },
+        {
+          "heading": "One thing to question",
+          "paragraphs": [
+            "Was this political? Sarah Glynn describes Bengali involvement in Race Today as practical, not ideological. Begum accepts that many squatters had no interest in revolution. She then borrows an idea from the writer bell hooks: caring for your family in a system that denies its worth can itself be resistance (S11). That is persuasive, but it has a cost. If every act of survival is resistance, the word may stop telling us much. Decide how far you would go."
+          ]
+        },
+        {
+          "heading": "Link to the exam",
+          "paragraphs": [
+            "The example question asks how squatters ‘staked a claim’ and ‘what influenced them’. Use this chapter for both. Each time, say at what level the claim is made: the door, the street or the state."
+          ]
+        }
+      ]
+    },
+    "key_terms": [
+      {
+        "term": "Threshold",
+        "meaning": "The point where outside meets inside. Begum uses doors and windows to show where belonging is tested."
+      },
+      {
+        "term": "Un-homing",
+        "meaning": "Being denied the feeling or fact of home, even if you have a roof and a tenancy. In the 1970s violence and official refusals did it. Chapter 5 returns to the word for today."
+      },
+      {
+        "term": "Bari",
+        "meaning": "The family homestead in rural Sylhet, where shared social rules control who comes near."
+      },
+      {
+        "term": "Key money",
+        "meaning": "Cash paid to a go-between, or to squatters who were leaving, to get into a property."
+      },
+      {
+        "term": "GLC",
+        "meaning": "Greater London Council. It was the larger of the two public landlords in Tower Hamlets, with some 31,000 homes."
+      },
+      {
+        "term": "Race Today",
+        "meaning": "A Black Power collective based in Brixton, with its own journal, that supported the squatters."
+      },
+      {
+        "term": "Mezuzah",
+        "meaning": "A small case holding Jewish scripture, fixed to a doorpost."
+      }
+    ],
+    "task": {
+      "minutes": 12,
+      "instructions": [
+        "Three things helped families to claim homes: urgent need, a belief that they were entitled to housing, and practical help from people such as Terry Fitzpatrick.",
+        "Rank them in order of importance (2 minutes).",
+        "Write one paragraph of about 120 words defending your first choice. Say why it matters more than your second. Use at least two details from the chapter, and name who is speaking (8 minutes).",
+        "Check that your first sentence makes a claim and does not tell a story (2 minutes)."
+      ],
+      "title": "Rank the influences"
+    },
+    "exit_check": {
+      "minutes": 4,
+      "questions": [
+        "What did a mattress on the floor of an empty flat signal?",
+        "Why did Mashuk Miah’s family leave a legal tenancy?",
+        "Finish this sentence in your own words: ‘Squatting was political because …’"
+      ]
+    },
+    "task_check": [
+      "Any order can earn a First if you defend it.",
+      "**Entitlement** explains the form that squatting took: the rent book, and the demands made in February 1976 (S1, S5, I5).",
+      "**Need** explains the urgency, but not why families asked for tenancies.",
+      "**Help** explains how families got in, but not why they stayed and argued (I1, I2).",
+      "**To lift it:** compare your first and second choices directly. Do not praise the first and forget the second."
+    ]
+  },
+  "tutor": {
+    "aim": "She can explain how a single break-in became a collective claim, and can use Kadir, Sufia and Pelham Buildings to prove it.",
+    "before_you_start": [
+      "Read the student notes and the two priority passages yourself. That is enough to teach this lesson.",
+      "The chapter quotes racist slurs and hostile letters to newspapers. The module handbook asks students not to repeat such language aloud. Skip the word and carry on.",
+      "Have her printed copy of the book on the table. It stays closed until the priority reading."
+    ],
+    "opening": "Ask her to picture her own front door. Who can knock? Who can walk in? Who decides? Then say: this chapter is about people whose front door settled nothing, because neighbours, officials and police all thought they had a say.",
+    "questions": [
+      {
+        "ask": "Why does Begum start with her own front door in Hackney, and not with the squatters?",
+        "strong": "It sets up doors and windows as places where belonging is tested, and it shows that she has a personal stake in the story. The same image then runs through the chapter.",
+        "weak": "‘To make it more personal.’ True, but it stops too soon.",
+        "follow_up": "Where does a door or a window come up again, and what does it do there?"
+      },
+      {
+        "ask": "What did Abdul Kadir want from the council?",
+        "strong": "A tenancy. He asks for a rent book, so he is offering to pay. Squatting was his way of forcing the council to deal with him.",
+        "weak": "‘A free flat’, or ‘somewhere to live’. The first is wrong. The second misses the point about rent.",
+        "follow_up": "How does he describe himself? (A legal citizen, a long-term worker and a taxpayer.)"
+      },
+      {
+        "ask": "What would this chapter lose if Sufia and Shafia were taken out?",
+        "strong": "The claim would look like one brave act by a man. With them in, it is daily work. It would also lose Begum’s point that the archives leave women out.",
+        "weak": "‘It shows that women were brave too.’ That is praise, not analysis.",
+        "follow_up": "Why was it usually a woman at home? (Many did paid sewing there.)"
+      },
+      {
+        "ask": "When does this stop being a set of families and start being a movement?",
+        "strong": "She picks a moment and defends it: Old Montague Street because they act together, the February meeting because they make demands, or Pelham Buildings because they run a whole block.",
+        "weak": "She gives a date with no reason.",
+        "follow_up": "What would someone who chose a different moment say to you?"
+      }
+    ],
+    "mistakes": [
+      {
+        "mistake": "She retells Kadir’s story from beginning to end.",
+        "correction": "Ask: ‘If you could keep only one detail, which would it be, and what does it prove?’ Then have her start the sentence with what it proves."
+      },
+      {
+        "mistake": "She writes ‘Begum says’ for something that Kadir, Mashuk or Fitzpatrick says.",
+        "correction": "Have her use two sentences: ‘Kadir says …’ then ‘Begum uses this to …’. This keeps the voices apart and adds analysis."
+      }
+    ],
+    "recall_answers": [
+      {
+        "answer": "Just over forty, in Bengali and English.",
+        "book": "begum",
+        "chapter": "0",
+        "anchor": "I was able to interview just over forty Bengali squatters"
+      },
+      {
+        "answer": "Five years’ residence in Greater London, and 52 continuous weeks in Tower Hamlets.",
+        "book": "begum",
+        "chapter": "1",
+        "anchor": "five-year residency in the Greater London Area and fifty-two"
+      },
+      {
+        "answer": "It limited migration mainly to family members, which set off the largest wave of families joining men already here. Begum calls this one of the critical conditions of the squatters’ movement.",
+        "book": "begum",
+        "chapter": "1",
+        "anchor": "catalysed the biggest wave of family re-unification migration for the"
+      }
+    ],
+    "task_guide": [
+      "Any order can earn a First if she defends it.",
+      "Entitlement is the strongest case for explaining the form that squatting took: it accounts for the rent book and for the demands made in February 1976 (S1, S5).",
+      "Need explains the urgency, but not why families asked for tenancies.",
+      "Help explains how families got in, but not why they stayed and argued (I1).",
+      "A strong paragraph compares first and second place. A weaker one praises the first choice and forgets the second."
+    ],
+    "exit_answers": [
+      "That the flat was now occupied and claimed.",
+      "Racist attacks on an estate where they were isolated. They felt safer squatting.",
+      "A good answer uses entitlement, collective organisation or the bell hooks idea. It does not say that squatters shared Race Today’s politics."
+    ],
+    "stretch": "If caring for a family counts as resistance, what would not count? Does the idea strengthen Begum’s case or stretch it too far?",
+    "fifteen_minutes": "Read the Kadir passage together. Ask the second and fourth questions. Finish with the exit check, and set the paragraph for later.",
+    "questions_timing": "She can read the teaching notes in about three minutes. Use the other five for two of these questions, and keep the rest for after the task."
+  },
+  "code": "B2"
+}

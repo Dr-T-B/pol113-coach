@@ -1,0 +1,222 @@
+{
+  "id": "LS17",
+  "code": "T8",
+  "title": "Tharoor, Chapter 8: The Messy Afterlife of Colonialism",
+  "book": "tharoor",
+  "chapter": "8",
+  "day": "2027-01-03",
+  "minutes": 35,
+  "outcomes": [
+    "LO1",
+    "LO4",
+    "LO7"
+  ],
+  "cards": [
+    "A2",
+    "A3",
+    "A4",
+    "A5",
+    "A6",
+    "K6",
+    "A1",
+    "V3",
+    "V6"
+  ],
+  "student": {
+    "lesson_question": "What does Tharoor want readers to do about the past?",
+    "recall": {
+      "minutes": 5,
+      "intro": "From Lesson 16. Write your answers before you look back.",
+      "prompts": [
+        "What did the 2014 poll show?",
+        "Which official does Tharoor praise by name, and for what?",
+        "What does Tharoor say about India’s own choices after 1947?"
+      ]
+    },
+    "priority_reading": {
+      "minutes": 6,
+      "passages": [
+        {
+          "section": "Returning the Jewel in the Crown (the start)",
+          "from": "So what do we do about colonialism,",
+          "to": "what their forefathers did.",
+          "look_for": "Each proposal, and the reason for it."
+        },
+        {
+          "section": "Resisting Colonialism: The Appeal of Gandhism",
+          "from": "Other peoples have fallen under the boots",
+          "to": "allowed him to succeed.",
+          "look_for": "The condition that non-violence depends on."
+        }
+      ],
+      "optional": {
+        "section": "the chapter title (the first paragraph)",
+        "from": "I shall say one last time",
+        "to": "is the duty of the present.",
+        "look_for": "If you have two more minutes: what he is not claiming."
+      }
+    },
+    "notes": {
+      "minutes": 8,
+      "sections": [
+        {
+          "heading": "What the chapter argues",
+          "paragraphs": [
+            "Empire ended, but its effects did not. Tharoor argues that Britain has forgotten its empire while other countries still live with it. He does not ask for a large sum of money. He asks for memory: an apology, honest teaching and the return of some treasures. He also warns today’s leaders not to blame colonial rule for everything."
+          ]
+        },
+        {
+          "heading": "How he makes the case",
+          "paragraphs": [
+            "Tharoor was a member of India’s parliament when he wrote this, and it shows. He makes proposals, and he thinks about what is practical. No fair sum could be worked out, he says. He once suggested a pound a year as a symbol, and now doubts that even this is practical (A2).",
+            "He also widens the map. Cyprus, Palestine, Rwanda, Syria and Iraq appear in a few pages (A5). This shows a pattern, but there is less evidence for each case. It reads more like a warning than a proof.",
+            "Finally he limits himself. The first paragraph says that he does not blame Britain for all of India’s problems today (K6)."
+          ]
+        },
+        {
+          "heading": "Three pieces of evidence to know well",
+          "paragraphs": [
+            "‘No accurate figure is payable’ (A2). He turns from money to memory. It is his most practical idea, and the easiest one to judge.",
+            "The Kohinoor (A3). A child handed it over after his kingdom had been defeated. Is that a gift? The diamond lets you discuss consent under pressure in two sentences.",
+            "Gandhi’s limits (A4). Non-violence works against people who can be shamed. That is a compliment to Britain and a doubt about Gandhi’s method in one idea."
+          ]
+        },
+        {
+          "heading": "One thing to question",
+          "paragraphs": [
+            "Would his remedy change anything? An apology costs little, and that may be why it is possible. You could argue that it would open the way to better teaching. You could also argue that it lets Britain feel better and leaves unfair trade and wealth where they are. He gives his own evidence of the problem: most people in the 2014 poll were proud of the empire (A1). Would an apology change their minds, or annoy them? A good answer says what the apology is meant to achieve, and for whom."
+          ]
+        },
+        {
+          "heading": "Link to the exam",
+          "paragraphs": [
+            "Two kinds of question lead here. One asks how colonial rule connects to problems today. For that, pick one line that you can trace from start to finish, such as divide and rule to partition (V6), or ‘martial races’ (V3) to the size of Pakistan’s army (A6). Both are contested, so write ‘Tharoor argues’. The other asks about your own interests. Your module wants you to choose research questions. This book may have given you one. A good question is narrow, can be answered with evidence, and matters to someone. ‘Was empire bad?’ fails all three. Only you can say what interests you, so start with the page that you kept thinking about."
+          ]
+        }
+      ]
+    },
+    "key_terms": [
+      {
+        "term": "Reparations",
+        "meaning": "Payment or action to repair a past wrong."
+      },
+      {
+        "term": "Amnesia",
+        "meaning": "Loss of memory. Here, a country forgetting its past."
+      },
+      {
+        "term": "Atonement",
+        "meaning": "Doing something to show that you are sorry."
+      },
+      {
+        "term": "Satyagraha",
+        "meaning": "Gandhi’s name for non-violent resistance. It means holding on to truth."
+      },
+      {
+        "term": "Decolonisation",
+        "meaning": "The process by which colonies became independent."
+      },
+      {
+        "term": "Sykes–Picot Agreement",
+        "meaning": "A 1916 deal between Britain and France to divide Ottoman lands."
+      }
+    ],
+    "task": {
+      "minutes": 12,
+      "title": "Find your own question",
+      "instructions": [
+        "Write down the page, person or fact from the book that you have thought about most (1 minute).",
+        "Turn it into three possible research questions. Each must be narrow enough to answer in one essay (5 minutes).",
+        "Choose the best one. Write four sentences: the question, why it matters, how the book helps, and what else you would need to find out (6 minutes)."
+      ]
+    },
+    "exit_check": {
+      "minutes": 4,
+      "questions": [
+        "Why does Tharoor not ask for a large sum of money?",
+        "What does he say makes non-violence work?",
+        "What three things make a good research question?"
+      ]
+    },
+    "task_check": [
+      "There is no right answer to this task. These checks will help you to judge your own.",
+      "**Narrow:** it names a place, a time or a group.",
+      "**Answerable:** you can say what evidence would settle it.",
+      "**It matters:** you can name someone who would care about the answer.",
+      "**The book helps, but is not enough.** Name one kind of source that Tharoor does not use much, such as local records or ordinary people’s memories. Begum’s method may give you an idea.",
+      "Keep this paragraph. It is your best preparation if the exam asks about your focus book in general terms."
+    ]
+  },
+  "tutor": {
+    "aim": "She can judge Tharoor’s proposals, and has one research question of her own.",
+    "before_you_start": [
+      "The task asks for her interests. Do not supply them. If she is stuck, ask what made her angry, puzzled or curious.",
+      "This is the last teaching lesson on Tharoor. Praise the finish.",
+      "The Kohinoor passage in the book is not in her reading. The card is enough."
+    ],
+    "opening": "Ask her: has anyone ever apologised to you in a way that made it worse? What would have made it better? Then ask what a country’s apology would need.",
+    "questions_timing": "She can read the teaching notes in about three minutes. Use the other five for two of these questions, and keep the rest for after the task.",
+    "questions": [
+      {
+        "ask": "Why might an apology be better than money, in Tharoor’s view?",
+        "strong": "No sum could be fair, and an argument about money would never end. An apology and good teaching deal with memory.",
+        "weak": "‘Because Britain cannot afford it.’",
+        "follow_up": "Who might disagree with him in India?"
+      },
+      {
+        "ask": "Is it fair to connect Rwanda and Palestine to this argument in a few lines?",
+        "strong": "It shows a pattern of careless borders and labels. But each case needs its own evidence, and he gives little.",
+        "weak": "‘Yes, because empires are all the same.’",
+        "follow_up": "Which case needs the most extra evidence?"
+      },
+      {
+        "ask": "Does his view of Gandhi weaken the story of Indian resistance?",
+        "strong": "It makes it fuller. Gandhi mattered, and so did mutinies and Britain’s exhaustion after the war.",
+        "weak": "‘He does not like Gandhi.’ He praises him highly.",
+        "follow_up": "How would you use that in an essay on resistance?"
+      },
+      {
+        "ask": "What would make your research question better?",
+        "strong": "A narrower place, time or group, and a clear idea of what would count as evidence.",
+        "weak": "‘More books.’",
+        "follow_up": "What would surprise you most as an answer?"
+      }
+    ],
+    "mistakes": [
+      {
+        "mistake": "She writes that Tharoor demands reparations.",
+        "correction": "He says that no fair sum could be paid, and once suggested a pound a year as a symbol. He wants an apology, teaching and some returns."
+      },
+      {
+        "mistake": "She chooses a research question as big as ‘what were the effects of empire?’",
+        "correction": "Ask: where, when, on whom? Repeat until it fits one essay."
+      }
+    ],
+    "recall_answers": [
+      {
+        "answer": "59 per cent of those asked thought the empire something to be proud of.",
+        "card": "A1"
+      },
+      {
+        "answer": "Sir Arthur Cotton, for a dam that irrigated over 1.5 million acres.",
+        "card": "K1"
+      },
+      {
+        "answer": "Independent India chose to shut out foreign business, and Britain cannot be blamed for that choice.",
+        "card": "K5"
+      }
+    ],
+    "task_guide": [
+      "Let her choose freely. Your job is to ask ‘where, when, who?’ until the question is narrow.",
+      "She should be able to say what the book gives her, and what it does not.",
+      "Ask her to read the four sentences aloud. Can you, with no politics degree, understand why it matters?"
+    ],
+    "exit_answers": [
+      "No accurate figure could be paid, and no figure that could be paid would be believable.",
+      "Opponents who can be shamed, such as a democracy with a free press.",
+      "It is narrow, it can be answered with evidence, and it matters to someone."
+    ],
+    "stretch": "Tharoor says that sometimes the best crystal ball is a rear-view mirror. When has looking back led people to the wrong conclusion about the future?",
+    "fifteen_minutes": "Ask the first question. Then do the task together aloud, and let her write the final question only."
+  }
+}

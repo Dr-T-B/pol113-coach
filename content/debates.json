@@ -1,0 +1,346 @@
+[
+  {
+    "id": "DB-B-1",
+    "book": "begum",
+    "title": "Need or politics?",
+    "question": "Was Bengali squatting political, or was it a practical answer to having nowhere to live?",
+    "positions": [
+      {
+        "name": "Mostly practical",
+        "case": "Families wanted a roof and a rent book, not a new society. Sarah Glynn calls their link with Race Today ‘pragmatic rather than ideological’. Terry Fitzpatrick also acted from a practical belief in the right to housing.",
+        "cards": [
+          "S1",
+          "S11",
+          "I1"
+        ]
+      },
+      {
+        "name": "Political from the start",
+        "case": "Begum says that the need itself was political, because rules and prejudice had produced it. Occupying empty property challenged that. She uses bell hooks to argue that care can be resistance, whatever people call it.",
+        "cards": [
+          "R4",
+          "C5",
+          "S11",
+          "S2"
+        ]
+      }
+    ],
+    "judge": "If Kadir only wanted a rent book, does that make his act less political? Say what ‘political’ means before you answer.",
+    "note": "Give ‘pragmatic rather than ideological’ to Glynn, not to Begum.",
+    "anchors": [],
+    "outside_sources": []
+  },
+  {
+    "id": "DB-B-2",
+    "book": "begum",
+    "title": "Victory or hollow victory?",
+    "question": "Did the squatters win?",
+    "positions": [
+      {
+        "name": "A hollow victory",
+        "case": "Darcus Howe thought that tenancies on run-down estates would take BHAG’s members away. He was right about the result: the organisation faded. Discrimination in housing went on, and some co-operatives failed later.",
+        "cards": [
+          "O4",
+          "O6",
+          "L1"
+        ]
+      },
+      {
+        "name": "A real victory",
+        "case": "Most squatters wanted a safe, legal home near other Bengali families, and they got one. Jashimuddin’s wife valued a front door that she could secure. Begum gives weight to what the families themselves wanted.",
+        "cards": [
+          "O2",
+          "O7",
+          "O4"
+        ]
+      }
+    ],
+    "judge": "Whose definition of success should count: the families’, or the activists’? Give a reason that does not depend on liking one side more.",
+    "note": "Begum does not dismiss Howe. She records his warning and answers it.",
+    "anchors": [],
+    "outside_sources": []
+  },
+  {
+    "id": "DB-B-3",
+    "book": "begum",
+    "title": "Choice or displacement?",
+    "question": "When Bengali families leave Tower Hamlets for places further east, are they choosing to go?",
+    "positions": [
+      {
+        "name": "A choice",
+        "case": "Some of the people Begum interviewed say that they chose to move. Helal Abbas’s brother left for a big house in Redbridge. School pupils told Begum that they wanted more space, and somewhere cleaner and quieter.",
+        "cards": [
+          "L6"
+        ]
+      },
+      {
+        "name": "Pushed out",
+        "case": "Begum says that everyone linked the ‘choice’ to the housing on offer. Prices, small flats and changing shops made staying hard. She uses the idea of un-homing: a place can leave you before you leave it. Mashuk Miah regretted going. One pupil said that the nice homes nearby were not for people like her.",
+        "cards": [
+          "L6",
+          "L7"
+        ]
+      }
+    ],
+    "judge": "What would have to be different in Tower Hamlets for leaving to count as a free choice?",
+    "note": "Begum says that earlier communities usually left when they became richer. She argues that Bengali families leave because the area has.",
+    "anchors": [
+      {
+        "book": "begum",
+        "chapter": "5",
+        "anchor": "Some suggested that they chose to move. However, they universally"
+      },
+      {
+        "book": "begum",
+        "chapter": "5",
+        "anchor": "these other communities generally moved out of the area as"
+      },
+      {
+        "book": "begum",
+        "chapter": "5",
+        "anchor": "Mashuk was deeply regretful of the move. The house they"
+      },
+      {
+        "book": "begum",
+        "chapter": "5",
+        "anchor": "is being pushed out because the East End has become"
+      },
+      {
+        "book": "begum",
+        "chapter": "4",
+        "anchor": "whether to stay in Tower Hamlets or to move out"
+      },
+      {
+        "book": "begum",
+        "chapter": "5",
+        "anchor": "I want to live somewhere where it is peaceful"
+      }
+    ],
+    "outside_sources": []
+  },
+  {
+    "id": "DB-B-4",
+    "book": "begum",
+    "title": "How far can we trust the method?",
+    "question": "Do interviews recorded forty years later make Begum’s case stronger or weaker?",
+    "positions": [
+      {
+        "name": "Handle with care",
+        "case": "Memory changes. Begum chose the words, translated many of them, and grew up inside the story. Her mother is one of her witnesses. Someone who disagreed with the movement might not have agreed to talk.",
+        "cards": [
+          "R2",
+          "L8",
+          "S6"
+        ]
+      },
+      {
+        "name": "The best evidence there is",
+        "case": "The archives say almost nothing. Interviews recover what women did and what fear felt like. Her closeness opened doors, because people saw her as one of their own. She also reads council reports, leaflets and newspapers.",
+        "cards": [
+          "R1",
+          "R3",
+          "S2",
+          "S16"
+        ]
+      }
+    ],
+    "judge": "Choose one fact that we know only from an interview. How much of the argument would fall if it were wrong?",
+    "note": "One or two sentences on this are enough in an exam essay, unless the question is about method.",
+    "anchors": [],
+    "outside_sources": []
+  },
+  {
+    "id": "DB-T-1",
+    "book": "tharoor",
+    "title": "Policy or progress?",
+    "question": "Did British rules ruin Indian industry, or would machines have done it anyway?",
+    "positions": [
+      {
+        "name": "Progress",
+        "case": "Defenders of empire say that machine-made cloth ended hand weaving everywhere, and that India ‘missed the bus’. Tharoor accepts that handlooms would have struggled.",
+        "cards": [
+          "E8"
+        ]
+      },
+      {
+        "name": "Policy",
+        "case": "Tharoor points to rules, not machines: duties of 70 to 80 per cent on Indian cloth, laws against Indian-built ships, and a steel standard that hurt Tata. He adds an Act that, he says, stopped locomotive building in 1912.",
+        "cards": [
+          "E2",
+          "E5",
+          "E6",
+          "B3"
+        ]
+      }
+    ],
+    "judge": "Which of the first three rules is hardest for the ‘progress’ side to explain away?",
+    "note": "The disagreement is about how much, not about whether. Both causes can be true. Do not rest your case on the locomotives: Ajmer went on building them after 1912.",
+    "anchors": [],
+    "outside_sources": []
+  },
+  {
+    "id": "DB-T-2",
+    "book": "tharoor",
+    "title": "Can the drain be measured?",
+    "question": "Does the evidence show that wealth taken by Britain made India poor?",
+    "positions": [
+      {
+        "name": "Yes, and the accounts show it",
+        "case": "Dadabhai Naoroji used the empire’s own published accounts to show wealth leaving each year. Tharoor adds that, on Angus Maddison’s figures, India’s share of the world economy fell from about a quarter to just over 3 per cent.",
+        "cards": [
+          "E4",
+          "E7"
+        ]
+      },
+      {
+        "name": "The claim cannot be tested",
+        "case": "The economic historian Tirthankar Roy argues that many payments bought services, such as loans and officials, and that nobody can measure what those services were worth. He puts the official charges paid in Britain at rarely more than one per cent of India’s income. He notes that top salaries were controversial, because Indians were kept out of the jobs.",
+        "cards": [
+          "E7"
+        ]
+      }
+    ],
+    "judge": "A smaller share of the world economy can mean that India shrank, or that others grew. Which does Tharoor need it to mean?",
+    "note": "Roy’s article answers other supporters of the drain theory and does not mention Tharoor. It is an opinion article, and its figures are his own estimates. In an essay, one sentence is enough: ‘Economic historians such as Tirthankar Roy doubt that the drain can be measured.’",
+    "anchors": [],
+    "outside_sources": [
+      {
+        "who": "Tirthankar Roy",
+        "title": "Did the British loot India?, History Reclaimed, November 2022",
+        "url": "https://historyreclaimed.co.uk/did-the-british-loot-india/"
+      }
+    ]
+  },
+  {
+    "id": "DB-T-3",
+    "book": "tharoor",
+    "title": "Would India have united without Britain?",
+    "question": "Is Tharoor right that India would have become one country anyway?",
+    "positions": [
+      {
+        "name": "Probably",
+        "case": "Tharoor points to empires that tried to rule the whole subcontinent, and to shared stories and pilgrim routes. He imagines the Marathas uniting India and moving to constitutional rule.",
+        "cards": [
+          "G1",
+          "M3"
+        ]
+      },
+      {
+        "name": "The evidence is thin",
+        "case": "Tharoor himself says that such arguments cannot be proved. Ross Nelson’s review finds little evidence for the claim, and reports the historian John Keay’s view that the great empires covered only part of its history and joined it together imperfectly.",
+        "cards": [
+          "M3"
+        ]
+      }
+    ],
+    "judge": "A shared culture and a single state are different things. Which one does his evidence show?",
+    "note": "Keay’s view is reported here from Nelson’s review. Write ‘as reported by Nelson’ if you use it.",
+    "anchors": [],
+    "outside_sources": [
+      {
+        "who": "Ross Nelson",
+        "title": "Review of Inglorious Empire, Reviews in History, 2019",
+        "url": "https://reviews.history.ac.uk/review/2357/print/"
+      }
+    ]
+  },
+  {
+    "id": "DB-T-4",
+    "book": "tharoor",
+    "title": "Who caused partition?",
+    "question": "Was the partition of 1947 the direct result of British policy?",
+    "positions": [
+      {
+        "name": "Britain",
+        "case": "Officials recommended division after 1857, designed the partition of Bengal and created separate electorates. In the war the Viceroy treated the Muslim League as the voice of all Muslims. A man who had never seen India then drew the border in forty days.",
+        "cards": [
+          "V1",
+          "V4",
+          "V5",
+          "V6"
+        ]
+      },
+      {
+        "name": "Several hands",
+        "case": "Tharoor’s own chapter shows other causes. Congress rule after 1937 alarmed many Muslims. Congress then resigned its ministries in 1939, which he calls a monumental blunder. A note at the end points to a historian who finds deep roots for Muslim separatism.",
+        "cards": [
+          "K9",
+          "K4",
+          "K3",
+          "K8"
+        ]
+      }
+    ],
+    "judge": "Tharoor writes ‘direct result’. Which word would you put in place of ‘direct’, and what evidence made you choose it?",
+    "note": "Spotting that his own evidence complicates his claim is first-class work. It is not the same as saying that he is wrong.",
+    "anchors": [],
+    "outside_sources": []
+  },
+  {
+    "id": "DB-T-5",
+    "book": "tharoor",
+    "title": "Does intention matter?",
+    "question": "If a railway or a language serves people well, does it matter whom it was meant for?",
+    "positions": [
+      {
+        "name": "Yes",
+        "case": "Tharoor says that a by-product earns no thanks. Railway investors were protected with Indian taxes, and Macaulay wanted only a small class of interpreters. Indians deserve the credit for what they made of these things.",
+        "cards": [
+          "B9",
+          "B1",
+          "B4",
+          "B5"
+        ]
+      },
+      {
+        "name": "Not as much as he says",
+        "case": "Tharoor calls the courts and the penal code ‘worthy legacies’, and gives Britain full credit for tea, although he half takes it back. If results sometimes count, then purpose cannot settle every case.",
+        "cards": [
+          "K2",
+          "B6",
+          "K1"
+        ]
+      }
+    ],
+    "judge": "Are you judging the rulers, or judging what India was left with? Does the answer change?",
+    "note": "The two sides may be answering different questions: who deserves thanks, and who was better off.",
+    "anchors": [],
+    "outside_sources": []
+  },
+  {
+    "id": "DB-T-6",
+    "book": "tharoor",
+    "title": "History or a one-sided argument?",
+    "question": "Is Inglorious Empire weaker because it takes a side?",
+    "positions": [
+      {
+        "name": "It is a weakness",
+        "case": "Ross Nelson’s review calls the book ‘polemical’. Tharoor depends heavily on Will Durant, including for famine figures, and leaves a serious challenge in a note. Nelson reports the historian John Keay’s criticism that Durant avoided original sources.",
+        "cards": [
+          "M1",
+          "F1",
+          "K8"
+        ]
+      },
+      {
+        "name": "It is part of the point",
+        "case": "Tharoor says openly that he cannot be objective about Jallianwala Bagh. He names his opponents and quotes them. An open argument tells the reader exactly what to check.",
+        "cards": [
+          "M5",
+          "M2",
+          "K6"
+        ]
+      }
+    ],
+    "judge": "What can an open argument do that a neutral survey cannot? What does it risk?",
+    "note": "‘Polemical’ means written to attack an opinion. It does not mean false.",
+    "anchors": [],
+    "outside_sources": [
+      {
+        "who": "Ross Nelson",
+        "title": "Review of Inglorious Empire, Reviews in History, 2019",
+        "url": "https://reviews.history.ac.uk/review/2357/print/"
+      }
+    ]
+  }
+]

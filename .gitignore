@@ -1,0 +1,14 @@
+node_modules
+dist
+dist-test
+.env
+.env.*
+!.env.example
+.vercel
+.DS_Store
+test-results
+playwright-report
+# The books must never enter this repository.
+source/
+*.epub
+*.pdf

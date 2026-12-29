@@ -1,0 +1,1560 @@
+[
+  {
+    "id": "Q1-01",
+    "paper": "Question 1",
+    "book": "tharoor",
+    "shape": "A",
+    "origin": "brief",
+    "label": "Practice question, written for this pack. Not a prediction.",
+    "marks": 50,
+    "minutes": 90,
+    "wording": "In Inglorious Empire, how does Tharoor examine the way Britain profited from India, what drove that process, and what were its short-term and long-term consequences?",
+    "parts": [
+      "How does Tharoor examine it? Say how he builds his case.",
+      "How did Britain profit? Choose two or three methods and explain how each worked.",
+      "What drove it? Rank the motives.",
+      "What were the short-term consequences?",
+      "What were the long-term consequences?"
+    ],
+    "trap": "Writing ‘exploitation’ in every paragraph without saying how any of it worked. One law or contract explained well beats five that are only named.",
+    "planning_prompt": [
+      "Minutes 1–2: number the five jobs. Write one sentence that answers them together.",
+      "Minutes 3–6: choose three methods from at least two chapters. For each, write who made the rule and who gained.",
+      "Minutes 7–8: rank the motives: company profit, British manufacturers, control.",
+      "Minutes 9–10: plan one effect before 1900 and one after 1947."
+    ],
+    "counter_argument": "India’s share of the world economy also fell because other economies grew faster, and machines would have hurt weavers in any case. It is hard to say how much of the loss Britain caused.",
+    "map": [
+      "Method: an American witness first (M1), then laws, contracts and published accounts (E4).",
+      "Ways of profiting: tax (E1, E3), tariffs (E2), shipping laws (E5), the railway guarantee (B1), opium (B8).",
+      "Motives to rank: Company profit (E1), British manufacturers (E2), trade and control (B10).",
+      "Short term: Dhaka shrinks (E2), and rice leaves during famine (F2).",
+      "Long term: a smaller share of the world economy (E7), and fear of foreign trade after 1947 (K5).",
+      "Debate: did India ‘miss the bus’ (E8)?",
+      "Possible line 1: he proves that profit came from power, not only from trade.",
+      "Possible line 2: he proves that Britain gained, not that this made India poor.",
+      "Reward mechanisms: who made the rule, and what it did."
+    ],
+    "map_cards": [
+      "M1",
+      "E4",
+      "E1",
+      "E3",
+      "E2",
+      "E5",
+      "B1",
+      "B8",
+      "B10",
+      "F2",
+      "E7",
+      "K5",
+      "E8"
+    ],
+    "bands": {
+      "first": "Explains how two or three rules moved wealth, ranks the motives, and says what Tharoor’s figures can and cannot prove.",
+      "two_one": "Covers all five jobs with accurate cases and mentions the ‘missed the bus’ debate, but does not let it change the argument.",
+      "two_two": "Lists taxes, tariffs and railways as examples of greed. Consequences are general."
+    },
+    "outcomes": [
+      "LO1",
+      "LO5"
+    ]
+  },
+  {
+    "id": "Q1-02",
+    "paper": "Question 1",
+    "book": "tharoor",
+    "shape": "A",
+    "origin": "brief",
+    "label": "Practice question, written for this pack. Not a prediction.",
+    "marks": 50,
+    "minutes": 90,
+    "wording": "How does Tharoor examine the policy of divide and rule, what influenced it, and what were its consequences?",
+    "parts": [
+      "How does Tharoor examine it? Whose words does he use?",
+      "How did it work in practice?",
+      "What influenced it?",
+      "What were the consequences, before and after 1947?"
+    ],
+    "trap": "Telling the story from 1905 to 1947. The question asks how Tharoor examines a policy, so events matter only when they show how it worked.",
+    "planning_prompt": [
+      "Minutes 1–2: say what ‘divide and rule’ means, in your own words.",
+      "Minutes 3–6: draw a chain of four links, from 1857 to 1947, with a card beside each.",
+      "Minutes 7–8: choose the weakest link and say what else caused it.",
+      "Minutes 9–10: decide which verb you will use: created, hardened, encouraged or used."
+    ],
+    "counter_argument": "The evidence shows officials who liked the idea and policies that made divisions sharper. It does not show one plan followed for ninety years, and Indian leaders made choices of their own.",
+    "map": [
+      "Method: officials’ own words (V1, V4), then scholars on the census (V2).",
+      "Influences: fear after 1857 (V1), the wish to classify (V3), wartime need (V5).",
+      "How it worked: census boxes (V2), regiments built on caste (V3), separate electorates (V4), cricket teams by religion (B7).",
+      "Consequences: partition of Bengal and a boycott that reversed it (G10), 1947 (V6), conflict since (A5).",
+      "Against: older differences (K3), Congress’s blunders (K4) and its rule after 1937 (K9), a note on Muslim separatism (K8).",
+      "Possible line 1: the chain holds, because each policy made the next one likely.",
+      "Possible line 2: Britain hardened divisions, but Indian leaders’ choices decided what came of them.",
+      "Reward careful verbs."
+    ],
+    "map_cards": [
+      "V1",
+      "V4",
+      "V2",
+      "V3",
+      "V5",
+      "B7",
+      "G10",
+      "V6",
+      "A5",
+      "K3",
+      "K4",
+      "K9",
+      "K8"
+    ],
+    "bands": {
+      "first": "Tests each link between policy and result. Uses his concessions to adjust the claim about 1947.",
+      "two_one": "Explains the policy with accurate evidence and adds the other causes of partition near the end.",
+      "two_two": "Retells the road to partition and says that Britain divided India."
+    },
+    "outcomes": [
+      "LO1",
+      "LO7"
+    ]
+  },
+  {
+    "id": "Q1-03",
+    "paper": "Question 1",
+    "book": "tharoor",
+    "shape": "A",
+    "origin": "brief",
+    "label": "Practice question, written for this pack. Not a prediction.",
+    "marks": 50,
+    "minutes": 90,
+    "wording": "How does Tharoor examine Indian resistance to British rule, what shaped it, and what did it achieve?",
+    "parts": [
+      "How does Tharoor examine resistance? Where in the book does he put it?",
+      "What kinds of resistance does he show?",
+      "What shaped them?",
+      "What did they achieve, and what did they fail to do?"
+    ],
+    "trap": "Writing only about Gandhi. Tharoor spreads resistance across the book, and he puts limits on what non-violence could do.",
+    "planning_prompt": [
+      "Minutes 1–2: list four kinds of resistance, from four chapters.",
+      "Minutes 3–6: beside each, write what provoked it and what it won.",
+      "Minutes 7–8: find one form that failed or had a cost.",
+      "Minutes 9–10: decide whether resistance or British weakness explains 1947."
+    ],
+    "counter_argument": "Britain left partly because the war had exhausted it. If so, resistance may have shaped how it left more than whether it left.",
+    "map": [
+      "Kinds: revolt in 1857 (V1), argument from accounts (E4), a legal appeal (G4), boycott (G10), votes against opium (B8), non-violence (A4).",
+      "Shaped by: blocked careers (G4), broken promises (G5), Amritsar (F6), a shared language (B5), rules on the press (G6).",
+      "Achieved: the partition of Bengal reversed (G10).",
+      "Cost: resigning in 1939 and jail in 1942 helped the Muslim League (K4, V5).",
+      "Why Britain left: non-violence, and also revolts by soldiers and sailors (A4).",
+      "Method: resistance is spread through chapters about British policy.",
+      "Possible line 1: resistance grew out of Britain’s own promises.",
+      "Possible line 2: strong at exposing British rule, weaker at agreeing what should replace it."
+    ],
+    "map_cards": [
+      "V1",
+      "E4",
+      "G4",
+      "G10",
+      "B8",
+      "A4",
+      "G5",
+      "F6",
+      "B5",
+      "G6",
+      "K4",
+      "V5"
+    ],
+    "bands": {
+      "first": "Links each kind of resistance to what provoked it, and judges success with a clear test.",
+      "two_one": "Shows a good range of resistance and some limits, but treats each kind separately.",
+      "two_two": "Tells the story of Gandhi and independence. Little is said about Tharoor."
+    },
+    "outcomes": [
+      "LO1",
+      "LO5"
+    ]
+  },
+  {
+    "id": "Q1-04",
+    "paper": "Question 1",
+    "book": "tharoor",
+    "shape": "B",
+    "origin": "brief",
+    "label": "Practice question, written for this pack. Not a prediction.",
+    "marks": 50,
+    "minutes": 90,
+    "wording": "How convincing is Tharoor’s claim that the benefits of British rule were by-products and not aims?",
+    "parts": [
+      "What is the claim? Say what Tharoor means by a by-product.",
+      "How does he support it? Choose two or three precise cases.",
+      "Where does it fit less well? Use his own exceptions.",
+      "How convincing is it overall, and for what purpose?"
+    ],
+    "trap": "Turning this into a list of British wrongs, or into a vote for or against empire. The question is about one claim and how well he supports it.",
+    "planning_prompt": [
+      "Minutes 1–2: write one sentence saying what a by-product is and what it is not.",
+      "Minutes 3–6: choose three cases. One where the purpose is clear, one where Indians changed what they were given, and one that does not fit.",
+      "Minutes 7–8: decide whether purpose settles the matter.",
+      "Minutes 9–10: write your opening sentence and number your paragraphs."
+    ],
+    "counter_argument": "Purpose may be the wrong test. If a court, a canal or a language serves people well, why it was built may matter less than what it does. His test measures blame better than it measures benefit.",
+    "map": [
+      "Claim: purpose decides credit (B9).",
+      "Strong where a contract, law or document shows purpose: railway guarantee (B1), shipping laws (E5), Macaulay’s interpreters (B4).",
+      "Indian agency: English turned to new uses (B4).",
+      "Strain: tea, where he wavers (B6). Cotton’s dam against ‘simply no examples’ (K1). Courts are ‘worthy legacies’ (K2).",
+      "Hidden support: India would have modernised anyway, which he admits cannot be proved (M3).",
+      "Possible line 1: convincing, because the people who built these things wrote down whom they were for.",
+      "Possible line 2: unconvincing, because it cannot explain the cases that he praises.",
+      "Possible line 3: a moral claim more than a historical one.",
+      "Test the claim with the exceptions. Do not save them for the end."
+    ],
+    "map_cards": [
+      "B9",
+      "B1",
+      "E5",
+      "B4",
+      "B6",
+      "K1",
+      "K2",
+      "M3"
+    ],
+    "bands": {
+      "first": "Asks what purpose can and cannot measure. Uses his own exceptions to test him, and reaches a judgement with limits.",
+      "two_one": "Explains the claim with accurate cases and gives a counter-view, but adds it near the end instead of testing the claim with it.",
+      "two_two": "Goes through railways, English and tea in turn, then agrees or disagrees. Never asks what ‘by-product’ means."
+    },
+    "outcomes": [
+      "LO5",
+      "LO7"
+    ]
+  },
+  {
+    "id": "Q1-05",
+    "paper": "Question 1",
+    "book": "tharoor",
+    "shape": "B",
+    "origin": "brief",
+    "label": "Practice question, written for this pack. Not a prediction.",
+    "marks": 50,
+    "minutes": 90,
+    "wording": "How does Tharoor use evidence and witnesses to challenge defenders of the British Empire?",
+    "parts": [
+      "Who are the defenders, and what do they claim?",
+      "What kinds of witness and evidence does he use against them?",
+      "Which work best, and why?",
+      "Where is his evidence weak or one-sided?"
+    ],
+    "trap": "Describing what the evidence says and forgetting why he chose it. The question is about how he argues.",
+    "planning_prompt": [
+      "Minutes 1–2: name two defenders’ claims.",
+      "Minutes 3–6: choose four witnesses of different kinds: an outsider, an official, a scholar and an opponent.",
+      "Minutes 7–8: find one place where he depends too much on one witness.",
+      "Minutes 9–10: write a sentence that says what his method does well and what it risks."
+    ],
+    "counter_argument": "Quoting British critics proves that some people objected. It does not prove that they were right, or that most officials agreed with the worst voices.",
+    "map": [
+      "Defenders: Ferguson (M2), and those who say India ‘missed the bus’ (E8).",
+      "Outsiders: Durant (M1).",
+      "Officials’ own words: Lytton in private (G9), Hardinge on railways (B10).",
+      "People at the time: Macaulay on opium (M4).",
+      "Scholars’ figures: Maddison (E7).",
+      "Weak points: famine totals that lean on Durant (F1), his own admission about Amritsar (M5), a serious challenge left in a note (K8).",
+      "Possible line 1: he turns British words against British claims.",
+      "Possible line 2: an effective case, but the reader must supply the balance.",
+      "Reward essays that explain why a witness is hard to dismiss."
+    ],
+    "map_cards": [
+      "M2",
+      "E8",
+      "M1",
+      "G9",
+      "B10",
+      "M4",
+      "E7",
+      "F1",
+      "M5",
+      "K8"
+    ],
+    "bands": {
+      "first": "Explains what each kind of witness adds, compares them, and judges the method by what it leaves out.",
+      "two_one": "Uses several witnesses accurately and says that he is selective, with one good example.",
+      "two_two": "Lists facts about British rule. Durant and Ferguson are named but not explained."
+    },
+    "outcomes": [
+      "LO5",
+      "LO7"
+    ]
+  },
+  {
+    "id": "Q1-06",
+    "paper": "Question 1",
+    "book": "tharoor",
+    "shape": "B",
+    "origin": "brief",
+    "label": "Practice question, written for this pack. Not a prediction.",
+    "marks": 50,
+    "minutes": 90,
+    "wording": "How much room does Tharoor leave for Indian choices and responsibility?",
+    "parts": [
+      "Where does Tharoor show Indians making choices?",
+      "Where does he hold Indians responsible for what went wrong?",
+      "Where does he blame Britain for choices that Indians made?",
+      "Overall, is there enough room?"
+    ],
+    "trap": "Agreeing that he blames Britain for everything. He says in Chapter 8 that he does not. The skill is to find where the limit is.",
+    "planning_prompt": [
+      "Minutes 1–2: say what ‘room’ means: credit, blame, or both.",
+      "Minutes 3–6: list three choices that he praises and three that he criticises.",
+      "Minutes 7–8: find one place where he turns an Indian choice into a British effect.",
+      "Minutes 9–10: write your judgement, with a condition."
+    ],
+    "counter_argument": "He mentions Indian mistakes, but often explains them as reactions to empire. That could leave Indians with credit for the good and Britain with blame for the bad.",
+    "map": [
+      "Credit to Indians: swadeshi (G10), English turned to new uses (B5), parliament chosen freely (G11).",
+      "Responsibility: Congress’s blunders (K4, K9), the closed economy (K5), old laws kept (G8), caste before the British (K3).",
+      "Limits he sets himself (K6).",
+      "The turn to watch: Indian choices after 1947 become ‘reactions’ to British rule (K5).",
+      "Mentioned but not developed: Indians who gained, such as princes kept in place (Chapter 2) and the Nawab of Dacca, who was lent £100,000 (Chapter 4).",
+      "Possible line 1: real room, mostly in short concessions.",
+      "Possible line 2: generous with credit, careful with blame.",
+      "Reward essays that tell credit and blame apart."
+    ],
+    "map_cards": [
+      "G10",
+      "B5",
+      "G11",
+      "K4",
+      "K9",
+      "K5",
+      "G8",
+      "K3",
+      "K6"
+    ],
+    "bands": {
+      "first": "Separates credit from blame, and notices when a choice is explained away. Judges how much the concessions change the case.",
+      "two_one": "Gives accurate examples of both, with a clear view, but treats all concessions as equal.",
+      "two_two": "Lists Indian mistakes, or says that Tharoor is biased, with little evidence."
+    },
+    "outcomes": [
+      "LO5",
+      "LO7"
+    ]
+  },
+  {
+    "id": "Q1-07",
+    "paper": "Question 1",
+    "book": "tharoor",
+    "shape": "C",
+    "origin": "brief",
+    "label": "Practice question, written for this pack. Not a prediction.",
+    "marks": 50,
+    "minutes": 90,
+    "wording": "What research question does your focus book lead you to ask, why does it matter, and how would the book help you begin to answer it?",
+    "parts": [
+      "State one question in one sentence.",
+      "Why does it matter, and to whom?",
+      "What does the book give you to start with?",
+      "What would you need that the book does not have?"
+    ],
+    "trap": "Asking something as big as ‘what were the effects of empire?’ A good question names a place, a time or a group.",
+    "planning_prompt": [
+      "Minutes 1–2: write your question. Then make it smaller by adding where, when or who.",
+      "Minutes 3–6: choose three cards that start to answer it.",
+      "Minutes 7–8: name one kind of source that you would need next.",
+      "Minutes 9–10: write what answer would surprise you."
+    ],
+    "counter_argument": "A book written to win an argument may push you towards a question that already contains its answer. How would you ask it so that Tharoor could turn out to be wrong?",
+    "map": [
+      "The question must be hers. Do not supply or prefer one.",
+      "Starting points by theme. Trade: E2, B1. Law: G7, G8. Identity: V2, V3. Memory: A1, A2. Migration: F5.",
+      "Following a source: Durant (M1), Dhulipala (K8).",
+      "Limits to mention: an open argument (M5), and few voices of ordinary people.",
+      "Possible line 1: the book supplies the question, and other sources must supply the answer.",
+      "Possible line 2: the most useful part of the book is a claim that you doubt.",
+      "Reward a narrow question and an honest plan."
+    ],
+    "map_cards": [
+      "E2",
+      "B1",
+      "G7",
+      "G8",
+      "V2",
+      "V3",
+      "A1",
+      "A2",
+      "F5",
+      "M1",
+      "K8",
+      "M5"
+    ],
+    "bands": {
+      "first": "Asks a narrow question that evidence could settle, uses the book critically, and names the next source and why.",
+      "two_one": "Has a clear question and uses the book well, but says little about what is missing.",
+      "two_two": "Chooses a huge topic and summarises the chapters that mention it."
+    },
+    "outcomes": [
+      "LO4",
+      "LO7"
+    ]
+  },
+  {
+    "id": "Q1-08",
+    "paper": "Question 1",
+    "book": "tharoor",
+    "shape": "C",
+    "origin": "brief",
+    "label": "Practice question, written for this pack. Not a prediction.",
+    "marks": 50,
+    "minutes": 90,
+    "wording": "How has your focus book changed your understanding of a political issue you want to study during your degree?",
+    "parts": [
+      "Name the issue, narrowly.",
+      "What did you think before?",
+      "Which parts of the book changed that, and how?",
+      "What does the book leave you needing to find out?"
+    ],
+    "trap": "Writing about yourself and forgetting the book, or summarising the book and forgetting the issue. Every paragraph needs both.",
+    "planning_prompt": [
+      "Minutes 1–2: name an issue in one sentence. If it could fill a library, make it smaller.",
+      "Minutes 3–6: choose three cards that changed or complicated your view.",
+      "Minutes 7–8: say what the book cannot tell you.",
+      "Minutes 9–10: write a last sentence that states a research question."
+    ],
+    "counter_argument": "One book with a strong argument may change your mind too easily. What would a historian who disagrees with Tharoor want you to read next?",
+    "map": [
+      "The issue must be hers. Do not supply or prefer one.",
+      "Evidence depends on the issue. For race and law: G7, V3. For memory: A1, A2. For borders: V6, A5. For trade: E2, B1.",
+      "Look for a real change: before, evidence, after.",
+      "Method counts: an open argument (M5), built from Western witnesses (M1).",
+      "A limit: it rarely uses the voices of ordinary people.",
+      "End: a narrow question, and the kind of source that could answer it.",
+      "Reward honesty about doubt."
+    ],
+    "map_cards": [
+      "G7",
+      "V3",
+      "A1",
+      "A2",
+      "V6",
+      "A5",
+      "E2",
+      "B1",
+      "M5",
+      "M1"
+    ],
+    "bands": {
+      "first": "Shows a precise change in thinking, caused by precise evidence, and ends with a question that could be researched.",
+      "two_one": "Links the issue and the book clearly, but the ‘before’ is vague or the limit is brief.",
+      "two_two": "Describes the book and says that it was eye-opening."
+    },
+    "outcomes": [
+      "LO4",
+      "LO5",
+      "LO7"
+    ]
+  },
+  {
+    "id": "Q1-09",
+    "paper": "Question 1",
+    "book": "tharoor",
+    "shape": "C",
+    "origin": "brief",
+    "label": "Practice question, written for this pack. Not a prediction.",
+    "marks": 50,
+    "minutes": 90,
+    "wording": "What are the strengths and limits of your focus book as a starting point for research?",
+    "parts": [
+      "What kind of book is it?",
+      "What does it do well for someone starting research?",
+      "Where would it mislead or leave gaps?",
+      "How would you use it, and what would you read beside it?"
+    ],
+    "trap": "Making two lists. The best answers show that the same feature can be a strength and a limit.",
+    "planning_prompt": [
+      "Minutes 1–2: write what the book is: an argument, by whom, for whom.",
+      "Minutes 3–6: choose three features. Give each a strength and a limit.",
+      "Minutes 7–8: find one figure or date that you would check elsewhere.",
+      "Minutes 9–10: write how you would use the book in the first week of a project."
+    ],
+    "counter_argument": "Being one-sided is not only a limit. An open argument tells you exactly which claims to check, while a neutral tone can hide its choices.",
+    "map": [
+      "Strengths: a clear claim to test (B9), opponents named and quoted (M2, E8), officials’ own words (G9, B10), an open position (M5).",
+      "Limits: heavy use of one witness (M1, F1), claims that cannot be tested (M3), a challenge left in a note (K8).",
+      "Handle with care: figures that change within the book (E7, V6), and present-day claims from 2016 (G8).",
+      "Missing: ordinary people’s own voices.",
+      "Possible line 1: an excellent place to find questions, and a poor place to stop.",
+      "Possible line 2: its open bias makes it more useful, because you can see what to check.",
+      "Reward features treated as both strength and limit."
+    ],
+    "map_cards": [
+      "B9",
+      "M2",
+      "E8",
+      "G9",
+      "B10",
+      "M5",
+      "M1",
+      "F1",
+      "M3",
+      "K8",
+      "E7",
+      "V6",
+      "G8"
+    ],
+    "bands": {
+      "first": "Shows how one feature can help and mislead, with exact examples, and explains how to use the book safely.",
+      "two_one": "Gives accurate strengths and limits with examples, but as two separate halves.",
+      "two_two": "Says that the book is interesting but biased, with few examples."
+    },
+    "outcomes": [
+      "LO4",
+      "LO7"
+    ]
+  },
+  {
+    "id": "Q1-10",
+    "paper": "Question 1",
+    "book": "tharoor",
+    "shape": "D",
+    "origin": "brief",
+    "label": "Practice question, written for this pack. Not a prediction.",
+    "marks": 50,
+    "minutes": 90,
+    "wording": "How does Tharoor connect colonial rule to political problems today?",
+    "parts": [
+      "Which problems does he choose?",
+      "What link does he draw in each case?",
+      "How strong is each link?",
+      "What does he say is not Britain’s fault?"
+    ],
+    "trap": "Listing countries. The question asks how he makes the connection, so the link matters more than the number of examples.",
+    "planning_prompt": [
+      "Minutes 1–2: choose two links that you can trace step by step, and one that is weak.",
+      "Minutes 3–6: write each link as a chain: policy, effect, present problem.",
+      "Minutes 7–8: use his own limits.",
+      "Minutes 9–10: decide which link carries your argument."
+    ],
+    "counter_argument": "A long gap between cause and effect leaves room for other causes. Leaders since 1947 have made choices too.",
+    "map": [
+      "Most developed link: divide and rule to partition to India–Pakistan hostility (V4, V6, A5). Test the word ‘direct’ with K4, K9 and K8. A second chain runs from ‘martial races’ to Pakistan’s army (V3, A6).",
+      "Clear link: colonial laws still used (G8), courts with long delays (K2).",
+      "Memory: pride and forgetting in Britain (A1), so an apology and teaching (A2).",
+      "Economy: the reaction against foreign trade (K5).",
+      "Weaker: Rwanda and Cyprus, in a few lines (A5).",
+      "His own limit: not everything is Britain’s fault (K6).",
+      "He wrote in 2016, so say ‘when Tharoor was writing’.",
+      "Possible line 1: strongest where he can name a law or a border.",
+      "Possible line 2: the real link is memory."
+    ],
+    "map_cards": [
+      "V4",
+      "V6",
+      "A5",
+      "K4",
+      "K9",
+      "K8",
+      "V3",
+      "A6",
+      "G8",
+      "K2",
+      "A1",
+      "A2",
+      "K5",
+      "K6"
+    ],
+    "bands": {
+      "first": "Compares the strength of the links and explains why some hold better than others.",
+      "two_one": "Explains several links accurately and adds a limit, but gives each the same weight.",
+      "two_two": "Lists problems in former colonies and says that empire caused them."
+    },
+    "outcomes": [
+      "LO1",
+      "LO5"
+    ]
+  },
+  {
+    "id": "Q1-11",
+    "paper": "Question 1",
+    "book": "tharoor",
+    "shape": "D",
+    "origin": "brief",
+    "label": "Practice question, written for this pack. Not a prediction.",
+    "marks": 50,
+    "minutes": 90,
+    "wording": "What does Inglorious Empire add to an understanding of migration and belonging in East London?",
+    "parts": [
+      "What does the book say about empire and the movement of people?",
+      "What does it say about Bengal and Sylhet?",
+      "How could that help to explain who belongs in East London?",
+      "What can it not tell you?"
+    ],
+    "trap": "Writing about Begum’s book. This is a Question 1 essay, so the evidence comes from Tharoor. One sentence about Begum can show the link.",
+    "planning_prompt": [
+      "Minutes 1–2: write one sentence on what the book never discusses: East London itself.",
+      "Minutes 3–6: choose three links: trade, movement and memory.",
+      "Minutes 7–8: ask what each link explains and what it leaves out.",
+      "Minutes 9–10: decide where your one sentence about Begum goes."
+    ],
+    "counter_argument": "The book hardly discusses migrants in Britain. A reader could say that the link to East London is ours and not Tharoor’s.",
+    "map": [
+      "Why the places are linked: Indian sailors and the rules against them (E9), Bengal’s cloth trade damaged (E2), workers moved around the empire (F5).",
+      "Sylhet in the story: Banerjea’s posting (G4), the vote of 1947 (V7).",
+      "A claim to equal treatment: the promise of 1858 (G3).",
+      "Why the link is forgotten: pride without knowledge (A1), so teaching matters (A2).",
+      "Limits: East London never appears, and ordinary migrants do not speak.",
+      "One sentence of Begum at most: Nurul Hoque’s ‘legacy of imperialism’ (I8).",
+      "Possible line 1: it explains why the link exists, not how people lived it.",
+      "Possible line 2: its main gift is memory, because it shows that migration had a history."
+    ],
+    "map_cards": [
+      "E9",
+      "E2",
+      "F5",
+      "G4",
+      "V7",
+      "G3",
+      "A1",
+      "A2",
+      "I8"
+    ],
+    "bands": {
+      "first": "Builds a careful link from the book to East London, and is honest that the link is the writer’s own.",
+      "two_one": "Uses accurate evidence on trade, movement and memory, but treats the link as obvious.",
+      "two_two": "Writes mostly about squatting, or about empire with one line on East London at the end."
+    },
+    "outcomes": [
+      "LO1",
+      "LO7"
+    ]
+  },
+  {
+    "id": "Q1-12",
+    "paper": "Question 1",
+    "book": "tharoor",
+    "shape": "D",
+    "origin": "brief",
+    "label": "Practice question, written for this pack. Not a prediction.",
+    "marks": 50,
+    "minutes": 90,
+    "wording": "What does Tharoor think Britain should do about its imperial past, and is his answer enough?",
+    "parts": [
+      "What does he propose?",
+      "What does he reject, and why?",
+      "Enough for whom, and for which harm?",
+      "What would make it enough?"
+    ],
+    "trap": "Saying that Tharoor demands reparations. He argues that no sum of money would be both fair and possible.",
+    "planning_prompt": [
+      "Minutes 1–2: list what he wants and what he rejects.",
+      "Minutes 3–6: choose two harms, one that can be repaired and one that cannot.",
+      "Minutes 7–8: test his answer against each harm.",
+      "Minutes 9–10: write your judgement with ‘if’ or ‘unless’."
+    ],
+    "counter_argument": "An apology costs little and changes nothing by itself. Tharoor would answer that forgetting is the present harm, and that teaching addresses it.",
+    "map": [
+      "What he wants: an apology, honest teaching, the return of some treasures (A2, A3).",
+      "What he rejects: a large payment. He once suggested a pound a year, as a symbol (A2).",
+      "Why now: pride without knowledge (A1).",
+      "Test it against harms: Amritsar (F6), wealth taken (E4), borders and conflict (V6), laws left behind (G8).",
+      "His own limits: blame has a time limit but memory does not (K6), and India made its own mistakes (K5).",
+      "Possible line 1: enough for memory, not for loss.",
+      "Possible line 2: harder than it looks, because teaching has to be done again for each generation.",
+      "Reward a clear test of ‘enough’."
+    ],
+    "map_cards": [
+      "A2",
+      "A3",
+      "A1",
+      "F6",
+      "E4",
+      "V6",
+      "G8",
+      "K6",
+      "K5"
+    ],
+    "bands": {
+      "first": "Defines ‘enough’, tests the answer against different harms, and reaches a judgement with a condition.",
+      "two_one": "Explains the proposals accurately and gives a view, but uses one general test.",
+      "two_two": "Agrees that Britain should apologise, then describes what Britain did."
+    },
+    "outcomes": [
+      "LO5",
+      "LO7"
+    ]
+  },
+  {
+    "id": "Q1-13",
+    "paper": "Question 1",
+    "book": "tharoor",
+    "shape": "C",
+    "origin": "new",
+    "label": "Practice question, written for this pack. Not a prediction.",
+    "marks": 50,
+    "minutes": 90,
+    "wording": "Choose one argument in your focus book that you are not sure about. Why do you doubt it, and how could you test it?",
+    "parts": [
+      "State the argument fairly, as Tharoor would.",
+      "Why do you doubt it?",
+      "What in the book supports it, and what works against it?",
+      "How could you test it?"
+    ],
+    "trap": "Choosing an argument that you simply dislike. A doubt is useful when you can say what evidence would change your mind.",
+    "planning_prompt": [
+      "Minutes 1–2: write the argument in one sentence that Tharoor would accept.",
+      "Minutes 3–6: put two cards on each side.",
+      "Minutes 7–8: name one source that could prove it wrong.",
+      "Minutes 9–10: write what you would believe if the test failed."
+    ],
+    "counter_argument": "A doubt can come from the reader and not from the evidence. Before you test Tharoor, say what you expected to find.",
+    "map": [
+      "The doubt must be hers. Do not supply one.",
+      "Partition as a ‘direct result’: V6 against K4, K9 and K8.",
+      "India’s falling share: E7 against E8.",
+      "A united India without Britain: G1 against M3.",
+      "Benefits only as by-products: B9 against B6 and K1.",
+      "Possible line 1: the claim survives in a narrower form.",
+      "Possible line 2: the claim cannot be tested as it stands, so the question has to change.",
+      "Reward a fair statement of the argument before any attack on it."
+    ],
+    "map_cards": [
+      "V6",
+      "K4",
+      "K9",
+      "K8",
+      "E7",
+      "E8",
+      "G1",
+      "M3",
+      "B9",
+      "B6",
+      "K1"
+    ],
+    "bands": {
+      "first": "States the argument fairly, weighs evidence on both sides, and designs a test that could go either way.",
+      "two_one": "Gives a clear doubt with evidence from both sides, but the test is vague.",
+      "two_two": "Disagrees with Tharoor, or calls him biased, without saying what evidence would settle it."
+    },
+    "outcomes": [
+      "LO4",
+      "LO7"
+    ]
+  },
+  {
+    "id": "Q2-00",
+    "paper": "Question 2",
+    "book": "begum",
+    "shape": null,
+    "origin": "practice paper",
+    "label": "The example question from the practice paper.",
+    "marks": 50,
+    "minutes": 90,
+    "wording": "In From Sylhet to Spitalfields, how does Shabna Begum examine how the Bengali squatters staked a claim to Spitalfields, what influenced them in that process, and what the short-term and long-term consequences of their actions were?",
+    "parts": [
+      "How does Begum examine it? Say how she gathers evidence and builds her case.",
+      "How did squatters stake a claim? Choose two or three levels, such as the door, the street and the council.",
+      "What influenced them? Rank at least three influences.",
+      "What were the short-term consequences?",
+      "What were the long-term consequences?"
+    ],
+    "trap": "Telling the story of the squats and leaving out Begum. The first job in the question is about how she examines it. The second trap is to spend so long on the claim that the consequences get one paragraph.",
+    "planning_prompt": [
+      "Minutes 1–2: number the five jobs. Write one sentence that answers all of them together.",
+      "Minutes 3–6: put two pieces of evidence beside each job, from at least four chapters.",
+      "Minutes 7–8: choose your debate. Whose idea of victory will you use?",
+      "Minutes 9–10: decide where Begum’s method appears. It should not be only in the introduction."
+    ],
+    "counter_argument": "The movement may have mattered less than Begum suggests. Tenancies were granted partly because eviction was costly, co-operatives struggled, and the area is now being lost to rising prices.",
+    "map": [
+      "Method: interviews (R1), thin archives (R3), her own closeness (R2).",
+      "Claim, by level: door (S1, S2), street (S7, S8), council (S9, S10).",
+      "Influences to rank: a sense of right (I5), police failure (I6), laws and waiting lists (C4, C5), Bangladesh’s war (I4), outside help (I1).",
+      "Short term: tenancies (O2). BHAG fades (O4).",
+      "Long term: co-operatives and councillors (L1, L2), a changed idea of home (L4), gains at risk (L6).",
+      "Debate: Howe against Jashimuddin’s wife (O4, O7).",
+      "Possible line 1: the claim grew from the door to the state.",
+      "Possible line 2: a victory for families more than for a movement.",
+      "Reward links between influences and the form of the claim."
+    ],
+    "map_cards": [
+      "R1",
+      "R3",
+      "R2",
+      "S1",
+      "S2",
+      "S7",
+      "S8",
+      "S9",
+      "S10",
+      "I5",
+      "I6",
+      "C4",
+      "C5",
+      "I4",
+      "I1",
+      "O2",
+      "O4",
+      "L1",
+      "L2",
+      "L4",
+      "L6",
+      "O7"
+    ],
+    "bands": {
+      "first": "Answers all five jobs in one argument. Shows how an influence shaped the kind of claim people made, and uses Begum’s method to test her case.",
+      "two_one": "Covers every job with accurate evidence and gives a debate, but treats method and consequences as separate sections.",
+      "two_two": "Tells the story of the squats well. Mentions Begum at the start only, and lists the consequences."
+    },
+    "outcomes": [
+      "LO1",
+      "LO2",
+      "LO5"
+    ]
+  },
+  {
+    "id": "Q2-01",
+    "paper": "Question 2",
+    "book": "begum",
+    "shape": null,
+    "origin": "brief",
+    "label": "Practice question, written for this pack. Not a prediction.",
+    "marks": 50,
+    "minutes": 90,
+    "wording": "How does Begum show that home was something Bengali migrants had to claim, not something they were given?",
+    "parts": [
+      "What does ‘home’ mean in the book?",
+      "Who or what refused it?",
+      "How did people claim it?",
+      "How secure was the claim?"
+    ],
+    "trap": "Treating ‘home’ as another word for ‘house’. Begum also means a neighbourhood and a feeling.",
+    "planning_prompt": [
+      "Minutes 1–2: write what home means at three sizes: flat, street and country.",
+      "Minutes 3–6: choose one refusal and one claim for each size.",
+      "Minutes 7–8: ask what winning a tenancy did not settle.",
+      "Minutes 9–10: decide where Begum’s idea of home appears in each paragraph."
+    ],
+    "counter_argument": "In the end the council did give homes, through tenancies. A critic could say that the claim worked only because the state agreed to it.",
+    "map": [
+      "The idea: home is a place and a feeling (R5), learned in Sylhet (I3).",
+      "Refused: waiting-list rules (C5), poorer offers (C8), a flat under attack (S3).",
+      "Claimed: a door (S1), a guarded squat (S2), a street of houses (S4), a map (S10).",
+      "On what grounds: work, tax and citizenship (I5).",
+      "Granted at last: tenancies (O2).",
+      "Unfinished: roots and branches (L4), and prices that push people out (L6).",
+      "Possible line 1: a tenancy gave people a house, but they had already made the home.",
+      "Possible line 2: home had to be claimed more than once."
+    ],
+    "map_cards": [
+      "R5",
+      "I3",
+      "C5",
+      "C8",
+      "S3",
+      "S1",
+      "S2",
+      "S4",
+      "S10",
+      "I5",
+      "O2",
+      "L4",
+      "L6"
+    ],
+    "bands": {
+      "first": "Uses Begum’s own idea of home to organise the essay, and shows why a tenancy did not end the claim.",
+      "two_one": "Shows refusal and claim with accurate evidence. The idea of home is explained once and then left.",
+      "two_two": "Describes bad housing and squatting. ‘Home’ means a flat throughout."
+    },
+    "outcomes": [
+      "LO1",
+      "LO2",
+      "LO5"
+    ]
+  },
+  {
+    "id": "Q2-02",
+    "paper": "Question 2",
+    "book": "begum",
+    "shape": null,
+    "origin": "brief",
+    "label": "Practice question, written for this pack. Not a prediction.",
+    "marks": 50,
+    "minutes": 90,
+    "wording": "How does Begum examine the role of women in the squatters’ movement, and why has it been overlooked?",
+    "parts": [
+      "How does Begum find out what women did?",
+      "What did they do?",
+      "Did all women have the same experience?",
+      "Why was it overlooked?"
+    ],
+    "trap": "Saying that women ‘helped’. Begum’s point is that holding, feeding and repairing a squat was part of the politics.",
+    "planning_prompt": [
+      "Minutes 1–2: choose three women with different experiences.",
+      "Minutes 3–6: beside each, write what she did and who noticed.",
+      "Minutes 7–8: list reasons for the silence: archives, historians, and men in the movement.",
+      "Minutes 9–10: decide what changes in the story if women are at its centre."
+    ],
+    "counter_argument": "Begum may find politics in work that the women themselves did not describe that way. She would answer that an act can resist whether or not anyone calls it resistance.",
+    "map": [
+      "Method: interviews that fill a gap in the records (R1, R3).",
+      "What women did: guarded the door (S2), cleaned, fed and organised (S16), sat in the road (S17), advised architects (L1).",
+      "Not one experience: Komla stayed in (S14), Husnara went out (S15).",
+      "Support between women: Mala Sen (I9).",
+      "Why overlooked: work at home is seldom called political (S11), men speak for wives (O7), conservation histories leave them out (L12).",
+      "Now: Fatima Rajina leads in public (L11).",
+      "Possible line 1: women held what men had opened.",
+      "Possible line 2: the silence is part of what Begum is studying."
+    ],
+    "map_cards": [
+      "R1",
+      "R3",
+      "S2",
+      "S16",
+      "S17",
+      "L1",
+      "S14",
+      "S15",
+      "I9",
+      "S11",
+      "O7",
+      "L12",
+      "L11"
+    ],
+    "bands": {
+      "first": "Explains the work and the silence together, and shows how Begum’s method changes what counts as politics.",
+      "two_one": "Gives good examples of several women and two reasons for the silence, in separate halves.",
+      "two_two": "Praises brave women and tells their stories."
+    },
+    "outcomes": [
+      "LO2",
+      "LO5",
+      "LO6"
+    ]
+  },
+  {
+    "id": "Q2-03",
+    "paper": "Question 2",
+    "book": "begum",
+    "shape": null,
+    "origin": "brief",
+    "label": "Practice question, written for this pack. Not a prediction.",
+    "marks": 50,
+    "minutes": 90,
+    "wording": "How far does Begum present the squatters’ movement as a success?",
+    "parts": [
+      "Success for whom, and by whose test?",
+      "What was won?",
+      "What was lost or left undone?",
+      "Where does Begum herself stand?"
+    ],
+    "trap": "Deciding first and collecting evidence afterwards. The word ‘far’ asks for a measured answer.",
+    "planning_prompt": [
+      "Minutes 1–2: write two tests of success: the squatters’ and Race Today’s.",
+      "Minutes 3–6: put two results under each test.",
+      "Minutes 7–8: ask what later chapters do to the verdict.",
+      "Minutes 9–10: write a judgement that includes ‘but’ or ‘unless’."
+    ],
+    "counter_argument": "Judging the movement by what happened forty years later is unfair. The people of 1976 could not control house prices in 2020.",
+    "map": [
+      "Two tests: a safe tenancy (S9, O7), or a lasting organisation (O4).",
+      "Won: tenancies near one another (O2), and confidence that fed the protests of 1978 (O5).",
+      "Built afterwards: co-operatives (L1), councillors (L2), a school later weakened by cuts (L3).",
+      "Limits: discrimination went on (O6), co-operatives struggled (L1), people are priced out (L6).",
+      "Begum’s position: she values the squatters’ own aim, and calls it ‘by no means a happy ending’ (O6).",
+      "Possible line 1: a success by its own test, and an unfinished one by any other.",
+      "Possible line 2: it won homes faster than it won equality.",
+      "Reward a clear test, used throughout."
+    ],
+    "map_cards": [
+      "S9",
+      "O7",
+      "O4",
+      "O2",
+      "O5",
+      "L1",
+      "L2",
+      "L3",
+      "O6",
+      "L6"
+    ],
+    "bands": {
+      "first": "Sets tests of success, applies them across time, and separates Begum’s verdict from Howe’s and its own.",
+      "two_one": "Weighs gains and limits with accurate evidence, and reaches a sensible verdict.",
+      "two_two": "Says that it was a success because people got tenancies, then lists what happened."
+    },
+    "outcomes": [
+      "LO2",
+      "LO7"
+    ]
+  },
+  {
+    "id": "Q2-04",
+    "paper": "Question 2",
+    "book": "begum",
+    "shape": null,
+    "origin": "brief",
+    "label": "Practice question, written for this pack. Not a prediction.",
+    "marks": 50,
+    "minutes": 90,
+    "wording": "How does Begum explain the move from individual squatting to collective action?",
+    "parts": [
+      "What did individual squatting look like?",
+      "What changed, and when?",
+      "Why did people act together?",
+      "What did acting together make possible?"
+    ],
+    "trap": "Telling the story in date order. The question asks for an explanation, so each step needs a ‘because’.",
+    "planning_prompt": [
+      "Minutes 1–2: mark the turning points: 1975, February 1976 and Easter 1976.",
+      "Minutes 3–6: beside each, write what made it possible.",
+      "Minutes 7–8: rank danger, outside help and experience.",
+      "Minutes 9–10: find one thing that stayed individual or private."
+    ],
+    "counter_argument": "The change may be less sharp than it looks. Families were already helping one another, and many still squatted for private reasons.",
+    "map": [
+      "Alone: Kadir’s door (S1), Mashuk’s family attacked in Bethnal Green (S3).",
+      "Together: Old Montague Street (S4), BHAG (S5), Pelham Buildings (S6).",
+      "Why: attacks and police failure (I6), practical help (I1), lawyers and publicity (I2), a London movement to learn from (C6).",
+      "What it made possible: patrols (S7), the march (S8), demands to the council (S9, S10).",
+      "Possible line 1: danger brought people together, and organisation kept them there.",
+      "Possible line 2: the politics was already there at the first door.",
+      "Reward causes that are ranked."
+    ],
+    "map_cards": [
+      "S1",
+      "S3",
+      "S4",
+      "S5",
+      "S6",
+      "I6",
+      "I1",
+      "I2",
+      "C6",
+      "S7",
+      "S8",
+      "S9",
+      "S10"
+    ],
+    "bands": {
+      "first": "Explains each step with a ranked cause, and asks how new the collective action really was.",
+      "two_one": "Gives clear stages and several causes, but they are not weighed.",
+      "two_two": "Tells the story from Kadir to Pelham Buildings in order."
+    },
+    "outcomes": [
+      "LO2",
+      "LO5"
+    ]
+  },
+  {
+    "id": "Q2-05",
+    "paper": "Question 2",
+    "book": "begum",
+    "shape": null,
+    "origin": "brief",
+    "label": "Practice question, written for this pack. Not a prediction.",
+    "marks": 50,
+    "minutes": 90,
+    "wording": "What does Begum’s account suggest about the role of the state and the police in shaping Bengali resistance?",
+    "parts": [
+      "Which parts of the state appear?",
+      "What did each do, or fail to do?",
+      "How did that shape what squatters did?",
+      "Was the state only an opponent?"
+    ],
+    "trap": "Writing ‘the government was racist’ and stopping. Show which office, which rule and which response.",
+    "planning_prompt": [
+      "Minutes 1–2: list four parts of the state: Parliament, council, GLC and police.",
+      "Minutes 3–6: beside each, write one action and one response from squatters.",
+      "Minutes 7–8: look for a time when the state gave way.",
+      "Minutes 9–10: decide whether resistance was against the state or addressed to it."
+    ],
+    "counter_argument": "Squatters also wanted something from the state: a rent book. Resistance and negotiation went together.",
+    "map": [
+      "Parliament: laws that brought families together in London (C4).",
+      "Council: waiting-list rules (C5), poorer offers (C8), services cut off (O1).",
+      "Police: did not come to Hollybush Gardens, but illegally evicted a family from Arthur Deakin House (I6).",
+      "Responses: a challenge to go to court (S1), patrols (S7), a march (S8), a sit-down protest (S17), a delegation (S9).",
+      "The state gives way: the amnesty, partly to avoid cost and bad publicity (O2).",
+      "Possible line 1: the state’s failures decided the form that resistance took.",
+      "Possible line 2: squatters fought the state in order to be recognised by it.",
+      "Reward exact offices, rules and dates."
+    ],
+    "map_cards": [
+      "C4",
+      "C5",
+      "C8",
+      "O1",
+      "I6",
+      "S1",
+      "S7",
+      "S8",
+      "S17",
+      "S9",
+      "O2"
+    ],
+    "bands": {
+      "first": "Separates the parts of the state, links each to a response, and explains why squatters wanted recognition from it.",
+      "two_one": "Shows several failures and responses accurately, but treats the state as one body.",
+      "two_two": "Describes racism by the council and police with little link to what people did."
+    },
+    "outcomes": [
+      "LO1",
+      "LO2"
+    ]
+  },
+  {
+    "id": "Q2-06",
+    "paper": "Question 2",
+    "book": "begum",
+    "shape": null,
+    "origin": "brief",
+    "label": "Practice question, written for this pack. Not a prediction.",
+    "marks": 50,
+    "minutes": 90,
+    "wording": "How does Begum use the history of empire to explain events in 1970s Spitalfields?",
+    "parts": [
+      "Which parts of imperial history does she choose?",
+      "How does she connect them to the 1970s?",
+      "Who else in the book makes the link?",
+      "How strong is the link?"
+    ],
+    "trap": "Writing a history of empire and adding the squatters at the end. Every paragraph needs both dates.",
+    "planning_prompt": [
+      "Minutes 1–2: draw two columns, empire and the 1970s. Fill three rows.",
+      "Minutes 3–6: for each row, write what the older event explains.",
+      "Minutes 7–8: find one participant who makes the link in his or her own words.",
+      "Minutes 9–10: ask what empire cannot explain."
+    ],
+    "counter_argument": "A long history does not cause an event by itself. Housing shortages, new laws and street violence were closer causes.",
+    "map": [
+      "Chosen history: sailors on unequal contracts (C1), a café in the 1920s (C2), a fortune taken from Sylhet (C3), Paku Miah in court (C7).",
+      "What it explains: belonging that was ‘neither accidental nor new’ (C9).",
+      "A colonial image reused: the ‘passive Bengali’ (S13).",
+      "Voices: Kadir (I5), and Nurul Hoque’s ‘legacy of imperialism’ (I8).",
+      "Closer causes: immigration law (C4).",
+      "What was forgotten: the squatters themselves (R3), and their families’ long link with Britain (I5).",
+      "Possible line 1: empire gives the squatters a right, not only a background.",
+      "Possible line 2: empire explains why they were there, and local politics explains why they fought."
+    ],
+    "map_cards": [
+      "C1",
+      "C2",
+      "C3",
+      "C7",
+      "C9",
+      "S13",
+      "I5",
+      "I8",
+      "C4",
+      "R3"
+    ],
+    "bands": {
+      "first": "Shows what empire explains and what it does not, and notices that participants use it as an argument.",
+      "two_one": "Links several imperial examples to the 1970s accurately, with a brief note on other causes.",
+      "two_two": "Retells Chapter 1, then describes squatting."
+    },
+    "outcomes": [
+      "LO1",
+      "LO7"
+    ]
+  },
+  {
+    "id": "Q2-07",
+    "paper": "Question 2",
+    "book": "begum",
+    "shape": null,
+    "origin": "brief",
+    "label": "Practice question, written for this pack. Not a prediction.",
+    "marks": 50,
+    "minutes": 90,
+    "wording": "How does Begum examine generational difference, and what were its consequences?",
+    "parts": [
+      "How does Begum find the difference?",
+      "What did older and younger people disagree about?",
+      "What explains it?",
+      "What followed from it?"
+    ],
+    "trap": "Saying that the old were weak and the young were brave. Begum explains the difference through plans, age and experience.",
+    "planning_prompt": [
+      "Minutes 1–2: write what each generation expected its future to be.",
+      "Minutes 3–6: choose one event where they disagreed.",
+      "Minutes 7–8: find one case that does not fit the pattern.",
+      "Minutes 9–10: follow the difference to the 1980s and to today."
+    ],
+    "counter_argument": "Age may be the wrong label. Plans to return, and links to local officials, may explain caution better than age does.",
+    "map": [
+      "Different plans: elders who meant to return, young men who meant to stay (I7).",
+      "Different experience: Bangladesh’s war (I4).",
+      "A clash: the march of 1976, held against some elders’ advice (S8).",
+      "A colonial image that misreads caution as passivity (S13).",
+      "Consequences: confidence that fed 1978 (O5), a school (L3), councillors (L2).",
+      "Home moves with the children (L4, L8).",
+      "Now, the case that does not fit: some radicals of the 1970s advise a deal over Brick Lane (L14).",
+      "Possible line 1: the split was about where the future was.",
+      "Possible line 2: the young acted, but on ground that the old had held."
+    ],
+    "map_cards": [
+      "I7",
+      "I4",
+      "S8",
+      "S13",
+      "O5",
+      "L3",
+      "L2",
+      "L4",
+      "L8",
+      "L14"
+    ],
+    "bands": {
+      "first": "Explains the difference through plans and experience, finds a case that does not fit, and traces effects over time.",
+      "two_one": "Gives accurate examples from both generations and some consequences.",
+      "two_two": "Contrasts passive elders with brave young men."
+    },
+    "outcomes": [
+      "LO2",
+      "LO6"
+    ]
+  },
+  {
+    "id": "Q2-08",
+    "paper": "Question 2",
+    "book": "begum",
+    "shape": null,
+    "origin": "brief",
+    "label": "Practice question, written for this pack. Not a prediction.",
+    "marks": 50,
+    "minutes": 90,
+    "wording": "How does Begum connect the 1970s movement to present-day struggles over Brick Lane?",
+    "parts": [
+      "What does she say is the same?",
+      "What does she say is different?",
+      "Who makes the connection, and why?",
+      "How convincing is it?"
+    ],
+    "trap": "Saying that history repeats itself. Begum compares the two times but does not call them the same.",
+    "planning_prompt": [
+      "Minutes 1–2: write two likenesses and two differences.",
+      "Minutes 3–6: choose one symbol that campaigners borrow from 1978.",
+      "Minutes 7–8: find someone who does not accept the connection.",
+      "Minutes 9–10: decide what the comparison helps us to see."
+    ],
+    "counter_argument": "Racist attacks and rising rents harm people in different ways. Joining them may make both harder to understand.",
+    "map": [
+      "Like the 1970s: a coffin carried down Brick Lane (L7), as Altab Ali’s was carried in 1978 (O5).",
+      "A shared idea: people can lose a home while still living there (L6).",
+      "Different: a property owner’s plan, not street attacks (L7, L16), an appeal to class (L15), women leading in public (L11).",
+      "Doubts: Julie Begum and some restaurant owners (L9), and critics of the campaign’s partner (L13).",
+      "Memory: a park named after Altab Ali (L5), while squatting stays quiet (L10).",
+      "What was won, and is at risk: homes near one another (O2), belonging (C9).",
+      "Possible line 1: the past gives the campaign its language.",
+      "Possible line 2: the comparison shows the loss clearly, and the cause less clearly."
+    ],
+    "map_cards": [
+      "L7",
+      "O5",
+      "L6",
+      "L16",
+      "L15",
+      "L11",
+      "L9",
+      "L13",
+      "L5",
+      "L10",
+      "O2",
+      "C9"
+    ],
+    "bands": {
+      "first": "Weighs likeness and difference, explains why campaigners use the past, and judges what the comparison hides.",
+      "two_one": "Gives accurate links and one difference, with a short judgement.",
+      "two_two": "Describes 1978 and then Save Brick Lane, and says that both were about racism."
+    },
+    "outcomes": [
+      "LO1",
+      "LO3"
+    ]
+  },
+  {
+    "id": "Q2-09",
+    "paper": "Question 2",
+    "book": "begum",
+    "shape": null,
+    "origin": "new",
+    "label": "Practice question, written for this pack. Not a prediction.",
+    "marks": 50,
+    "minutes": 90,
+    "wording": "Judge the Save Brick Lane campaign as Begum describes it. What did it do well, and what should it have done differently?",
+    "parts": [
+      "What was the campaign trying to stop, and how?",
+      "What did it do well?",
+      "Where was it weak?",
+      "What should it have done differently, and why would that work?"
+    ],
+    "trap": "Giving advice that has nothing to do with the evidence. Each suggestion must answer a weakness that Begum shows.",
+    "planning_prompt": [
+      "Minutes 1–2: write what success would have been.",
+      "Minutes 3–6: choose two strengths and two weaknesses.",
+      "Minutes 7–8: turn each weakness into one suggestion. Use the 1970s as a guide if it helps.",
+      "Minutes 9–10: ask who would pay for your suggestion, or oppose it."
+    ],
+    "counter_argument": "Councillors said that the plan met planning rules. No campaign, however good, may have been able to win at that stage.",
+    "map": [
+      "The campaign: signatures, a coffin, objections, then a judicial review. Later, a new mayor promised to look again (L7).",
+      "Did well: ninety businesses persuaded (L11), a shared memory used (O5, L5).",
+      "Weak: planning rules gave little room, some traders wanted the development (L9), and its partner was distrusted (L13).",
+      "The deeper problem: people already pushed out (L6).",
+      "Lessons from the 1970s: exact demands (S9), a map of what members would accept (S10), pressure that made refusal costly (O2), a wide base (S5).",
+      "Possible line 1: strong on memory, late on planning.",
+      "Possible line 2: it united people against a building better than it united them behind a plan.",
+      "Reward suggestions tied to evidence. Say ‘when Begum was writing’."
+    ],
+    "map_cards": [
+      "L7",
+      "L11",
+      "O5",
+      "L5",
+      "L9",
+      "L13",
+      "L6",
+      "S9",
+      "S10",
+      "O2",
+      "S5"
+    ],
+    "bands": {
+      "first": "Judges the campaign by a clear test, and offers a suggestion that answers a real weakness and has a cost.",
+      "two_one": "Gives fair strengths and weaknesses, with sensible suggestions that are only partly tied to evidence.",
+      "two_two": "Describes the campaign and says that more people should have joined."
+    },
+    "outcomes": [
+      "LO3",
+      "LO5"
+    ]
+  },
+  {
+    "id": "Q2-10",
+    "paper": "Question 2",
+    "book": "begum",
+    "shape": null,
+    "origin": "new",
+    "label": "Practice question, written for this pack. Not a prediction.",
+    "marks": 50,
+    "minutes": 90,
+    "wording": "How does Begum present disagreement within the Bengali community, and what does it add to her argument?",
+    "parts": [
+      "Who disagrees, and about what?",
+      "How does Begum present both sides?",
+      "Why does she include it?",
+      "What does it add?"
+    ],
+    "trap": "Treating disagreement as a weakness in the book. Ask why an author who admires the movement would show it arguing.",
+    "planning_prompt": [
+      "Minutes 1–2: list three disagreements from three chapters.",
+      "Minutes 3–6: for each, write what each side wanted.",
+      "Minutes 7–8: ask what Begum could have left out, and why she did not.",
+      "Minutes 9–10: decide what the disagreements have in common."
+    ],
+    "counter_argument": "Begum chose which voices to include, and she was close to many of them. Some disagreements may be missing.",
+    "map": [
+      "Over fighting back: elders and young men (I7), and the march (S8).",
+      "Over women: some men disliked their presence at the protest (S17).",
+      "Over reputation: squatting kept quiet afterwards (L10).",
+      "Over Brick Lane: Julie Begum and restaurant owners (L9), critics of the coalition (L13), Nijjor Manush (L11).",
+      "Method: she edits the voices, and says so (R2).",
+      "What it adds: people with different aims, not one ‘community’.",
+      "Possible line 1: disagreement is her evidence that people were making political choices.",
+      "Possible line 2: it answers the idea that Bengalis were passive or all alike (S13)."
+    ],
+    "map_cards": [
+      "I7",
+      "S8",
+      "S17",
+      "L10",
+      "L9",
+      "L13",
+      "L11",
+      "R2",
+      "S13"
+    ],
+    "bands": {
+      "first": "Explains what disagreement proves, and tests whether Begum’s position limits what she could show.",
+      "two_one": "Presents several disagreements fairly, with a general point about variety.",
+      "two_two": "Lists arguments between people, or says that the community was divided."
+    },
+    "outcomes": [
+      "LO6",
+      "LO7"
+    ]
+  },
+  {
+    "id": "Q2-11",
+    "paper": "Question 2",
+    "book": "begum",
+    "shape": null,
+    "origin": "new",
+    "label": "Practice question, written for this pack. Not a prediction.",
+    "marks": 50,
+    "minutes": 90,
+    "wording": "How does Begum show racism working in housing, and how did it shape what the squatters asked for?",
+    "parts": [
+      "How did racism work through rules and offices?",
+      "How did it work in the street and on the estate?",
+      "What did squatters ask for?",
+      "How does each demand answer a form of racism?"
+    ],
+    "trap": "Describing attacks only. Begum also shows racism in forms, offers and waiting lists, where nobody needs to shout.",
+    "planning_prompt": [
+      "Minutes 1–2: make two columns: how housing was refused, and what was demanded.",
+      "Minutes 3–6: join each refusal to a demand with a line.",
+      "Minutes 7–8: find a demand that was misunderstood at the time.",
+      "Minutes 9–10: decide which form of racism was harder to fight."
+    ],
+    "counter_argument": "Poor housing hurt many working-class families in the 1970s. A strong answer says what was different for Bengali families, and does not claim that only they suffered.",
+    "map": [
+      "In rules: five years and 52 weeks (C5). In judgements: lower offers (C8).",
+      "On the estate: windows broken in Bethnal Green (S3), a family trapped for hours (I6).",
+      "Demands: homes in the same area, and time to view them (S9), a map of safe areas (S10).",
+      "Why together: families cut off on hostile estates were easy targets (S3), and home included the neighbourhood (R5).",
+      "Misread: the ‘ghetto plan’ row (O3).",
+      "Result: tenancies near one another (O2), but discrimination went on (O6).",
+      "Possible line 1: the demand for one area was a demand for safety.",
+      "Possible line 2: squatters got round the rule, but not the attitude behind it."
+    ],
+    "map_cards": [
+      "C5",
+      "C8",
+      "S3",
+      "I6",
+      "S9",
+      "S10",
+      "R5",
+      "O3",
+      "O2",
+      "O6"
+    ],
+    "bands": {
+      "first": "Connects each form of racism to a demand, and explains why asking for safe areas was not asking for separation.",
+      "two_one": "Explains rules and violence accurately and lists the demands, but the link between them is brief.",
+      "two_two": "Describes racist attacks and says that people wanted better homes."
+    },
+    "outcomes": [
+      "LO1",
+      "LO2"
+    ]
+  },
+  {
+    "id": "Q2-12",
+    "paper": "Question 2",
+    "book": "begum",
+    "shape": null,
+    "origin": "new",
+    "label": "Practice question, written for this pack. Not a prediction.",
+    "marks": 50,
+    "minutes": 90,
+    "wording": "In From Sylhet to Spitalfields, how does Shabna Begum examine what home meant to Bengali families, what shaped that meaning, and how it changed over time?",
+    "parts": [
+      "How does Begum examine it? Say how she gathers and uses memories.",
+      "What did home mean?",
+      "What shaped that meaning?",
+      "How did it change over time?"
+    ],
+    "trap": "Using the example question’s answer. This one is about meaning, so squatting is evidence and not the subject.",
+    "planning_prompt": [
+      "Minutes 1–2: number the four jobs. Write one sentence that answers them together.",
+      "Minutes 3–6: choose three people whose idea of home differs.",
+      "Minutes 7–8: rank what shaped it: Sylhet, danger and children.",
+      "Minutes 9–10: plan the change as then, later and now."
+    ],
+    "counter_argument": "Begum asked people about home forty years later. Their answers may tell us more about home now than about home in 1976.",
+    "map": [
+      "Method: interviews, her own mother among them (R1, L8).",
+      "Meaning: a place and a feeling (R5), and a house within a neighbourhood (I3).",
+      "Shaped by: plans to return (I7), danger (S3, S14), Bangladesh’s war (I4), children (L4).",
+      "Then: a door to hold (S2). Later: a front door and a bath (O7). Now: ‘number two home’ in Sylhet (L8).",
+      "Lost while still there: un-homing (L6).",
+      "Possible line 1: home moved to London through the children.",
+      "Possible line 2: home grew from a place to return to into a place to defend.",
+      "Reward attention to who is speaking, and when."
+    ],
+    "map_cards": [
+      "R1",
+      "L8",
+      "R5",
+      "I3",
+      "I7",
+      "S3",
+      "S14",
+      "I4",
+      "L4",
+      "S2",
+      "O7",
+      "L6"
+    ],
+    "bands": {
+      "first": "Traces a change in meaning across several voices, and considers how memory shapes the evidence.",
+      "two_one": "Explains several meanings and one clear change, with accurate evidence.",
+      "two_two": "Describes houses and squats, and says that home was important."
+    },
+    "outcomes": [
+      "LO1",
+      "LO5"
+    ]
+  },
+  {
+    "id": "Q2-13",
+    "paper": "Question 2",
+    "book": "begum",
+    "shape": null,
+    "origin": "new",
+    "label": "Practice question, written for this pack. Not a prediction.",
+    "marks": 50,
+    "minutes": 90,
+    "wording": "Why were Bengali squatters left out of history for so long, and how does Begum put them back?",
+    "parts": [
+      "Where are the gaps?",
+      "Who left them out, and why?",
+      "How does Begum put them back?",
+      "What are the limits of her method?"
+    ],
+    "trap": "Blaming racist historians and moving on. Begum also finds silence inside the community and inside the squatting movement.",
+    "planning_prompt": [
+      "Minutes 1–2: list three gaps: books, photographs and local memory.",
+      "Minutes 3–6: give a different reason for each.",
+      "Minutes 7–8: choose two things that we know only because of her interviews.",
+      "Minutes 9–10: say what her method cannot recover."
+    ],
+    "counter_argument": "Putting people back means choosing whom to include. Just over forty interviews cannot stand for everyone who squatted.",
+    "map": [
+      "Gaps: one short section in a 230-page book, and unnamed children in photographs (R3).",
+      "Reasons: squatting seen as need and not politics (R4), the community’s reputation (L10), 1978 remembered and 1976 forgotten (O5), women’s work unseen (S16).",
+      "Repair: interviews in two languages (R1), named people (S2, S14), women in the story of saved houses (L12).",
+      "Limits: her choices, her translation, her closeness (R2).",
+      "Possible line 1: silence had several authors, some of them inside the community.",
+      "Possible line 2: she adds people to the story, and changes what counts as history.",
+      "Reward different reasons for different gaps."
+    ],
+    "map_cards": [
+      "R3",
+      "R4",
+      "L10",
+      "O5",
+      "S16",
+      "R1",
+      "S2",
+      "S14",
+      "L12",
+      "R2"
+    ],
+    "bands": {
+      "first": "Separates the causes of silence, and judges what Begum’s method can and cannot repair.",
+      "two_one": "Explains two or three gaps and her interviews clearly, with a short note on limits.",
+      "two_two": "Says that the squatters were ignored because of racism, then tells their story."
+    },
+    "outcomes": [
+      "LO2",
+      "LO7"
+    ]
+  }
+]

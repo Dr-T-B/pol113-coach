@@ -1,0 +1,215 @@
+{
+  "id": "LS04",
+  "code": "B1",
+  "title": "Begum, Chapter 1: Shah Jalal, from saint to café",
+  "book": "begum",
+  "chapter": "1",
+  "day": "2026-12-31",
+  "minutes": 35,
+  "outcomes": [
+    "LO1",
+    "LO7"
+  ],
+  "cards": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8",
+    "C9"
+  ],
+  "student": {
+    "lesson_question": "Why does Begum say that Bengali squatters were not newcomers?",
+    "recall": {
+      "minutes": 5,
+      "intro": "From Lesson 3. Write your answers before you look back.",
+      "prompts": [
+        "What is the difference between ‘deprivation’ and ‘political’ squatting, and why does Begum challenge it?",
+        "What did Begum find when she looked for Bengali squatters in existing records?",
+        "At what different levels does Begum think about ‘home’?"
+      ]
+    },
+    "priority_reading": {
+      "minutes": 6,
+      "passages": [
+        {
+          "section": "SHAH JALOL’S SAILORS (late in the section)",
+          "from": "Ironically, it was growing anti-immigration sentiment",
+          "to": "the 1970s Bengali squatters’ movement.",
+          "look_for": "The irony. How did laws meant to reduce migration change who came?"
+        },
+        {
+          "section": "SHAH JALOL’S SAILORS (the last paragraph of the chapter)",
+          "from": "This political moment arrived just as Britain",
+          "to": "were neither accidental nor new.",
+          "look_for": "How she joins the empire to the 1970s in one move."
+        }
+      ],
+      "optional": {
+        "section": "SHAH JALOL’S SAILORS (middle)",
+        "from": "Paku appears first in the archives",
+        "to": "Police which escorted him aboard.",
+        "look_for": "If you have two more minutes: who wrote these records, and how does Begum use them against their authors?"
+      }
+    },
+    "notes": {
+      "minutes": 8,
+      "sections": [
+        {
+          "heading": "What the chapter argues",
+          "paragraphs": [
+            "Chapter 1 answers an accusation: that Bengali families in the 1970s were new arrivals asking for what they had not earned. Begum’s reply is history. Sylhet and the East End had been tied together for some two hundred years by trade, ships and labour. The wealth moved first, and people followed. Their links to Spitalfields were ‘neither accidental nor new’ (C9)."
+          ]
+        },
+        {
+          "heading": "How she makes the case",
+          "paragraphs": [
+            "She follows one name through time. Shah Jalal is a saint buried in Sylhet. Centuries later, a café on Commercial Street carries his name (C2). She calls these links roots and routes, an idea she takes from the scholar Paul Gilroy: people are shaped by the paths they travel as well as the soil they come from.",
+            "She also reads official records against themselves. The letters about Paku Miah were written by people trying to send him back to sea. Begum uses the same letters to show him winning (C7)."
+          ]
+        },
+        {
+          "heading": "Three pieces of evidence to know well",
+          "paragraphs": [
+            "Wealth and wages (C1, C3). Robert Lindsay leaves Sylhet with a fortune and buys a country house. Sylheti seamen earn between one-fifth and one-third of European pay and are told that they may not stay. Put side by side, they show who gained from the connection.",
+            "The 1971 Immigration Act (C4). It was meant to restrict migration. Instead it pushed men who had commuted for years to bring their families over. Families needed homes, not bunks. Begum calls this one of the critical conditions of the squatters’ movement.",
+            "The waiting list (C5, C8). Applicants needed five years in Greater London and 52 unbroken weeks in Tower Hamlets. After that, officers decided who suited which home. Discrimination worked through rules and through judgement."
+          ]
+        },
+        {
+          "heading": "One thing to question",
+          "paragraphs": [
+            "Does a long history give someone a right to a council flat in 1975? Squatters used it themselves. In Chapter 2 Abdul Kadir lists his long family links beside his work, his taxes and his citizenship. In Chapter 3 Nurul Hoque speaks of the legacy of empire. But an official could answer that housing rules measure weeks and not centuries. Begum would answer that forgetting the history is exactly what made the refusal possible. Decide which side you find stronger."
+          ]
+        },
+        {
+          "heading": "Link to the exam",
+          "paragraphs": [
+            "The example paper tells you to set context. Do not open with a history lesson. Start with something people did in the 1970s, then use one piece of context to explain it. Remember that squatting was already a known London tactic by 1969 (C6), so not every influence comes from Sylhet."
+          ]
+        }
+      ]
+    },
+    "key_terms": [
+      {
+        "term": "Lascar",
+        "meaning": "An older term for a sailor from India or nearby, used in shipping law and contracts."
+      },
+      {
+        "term": "Asiatic articles",
+        "meaning": "Separate, worse contracts for Asian seamen."
+      },
+      {
+        "term": "Roots and routes",
+        "meaning": "Being shaped by where you come from and by the journeys you make."
+      },
+      {
+        "term": "Work voucher",
+        "meaning": "Proof of a specific job. Commonwealth migrants needed one from 1962."
+      },
+      {
+        "term": "Dependant",
+        "meaning": "A family member who relies on someone already in the country."
+      }
+    ],
+    "task": {
+      "minutes": 12,
+      "title": "Make context work",
+      "instructions": [
+        "Choose two pieces of evidence from this chapter that help to explain why Bengali families squatted in the 1970s (2 minutes).",
+        "Write one paragraph of about 120 words. The first sentence must be about the 1970s and not about the past (8 minutes).",
+        "Check every sentence about the past. Can you see what it explains? If not, cut it (2 minutes)."
+      ]
+    },
+    "exit_check": {
+      "minutes": 4,
+      "questions": [
+        "Name one way in which wealth from Sylhet reached Britain.",
+        "Why did the 1971 Act create a need for family housing?",
+        "How does Begum describe the links between Sylhet and Spitalfields at the end of the chapter?"
+      ]
+    },
+    "task_check": [
+      "Your first sentence should be about something that happened in the 1970s. The history then explains it.",
+      "**Strong pairs:** the 1971 Act with the waiting list (C4, C5), or low pay and no right to stay (C1) with a family’s sense of being owed something.",
+      "**A less obvious choice:** Redbridge (C6), which shows that not every influence came from Sylhet or from empire.",
+      "**To lift it:** say which of your two pieces of context mattered more, and why."
+    ]
+  },
+  "tutor": {
+    "aim": "She can use one or two pieces of history to explain the 1970s, without drifting into a history lesson.",
+    "before_you_start": [
+      "Read the two priority passages. They are short.",
+      "The chapter covers about six centuries. You do not need the detail on Shah Jalal or on ship crews. The point is the long connection.",
+      "The chapter quotes hostile petitions and official letters. Treat them as evidence, not as something to act out."
+    ],
+    "opening": "Ask her: if a neighbour said that a family had ‘only just arrived’, what would you need to know before you agreed? How far back would you look?",
+    "questions_timing": "She can read the teaching notes in about three minutes. Use the other five for two of these questions, and keep the rest for after the task.",
+    "questions": [
+      {
+        "ask": "Why put Robert Lindsay’s country house in a book about squatters?",
+        "strong": "It shows wealth from Sylhet hidden in plain sight in Britain. That undercuts the idea that Bengalis had contributed nothing.",
+        "weak": "‘To give some background.’ Ask what the background is for.",
+        "follow_up": "Who gets a home from Sylhet’s wealth, and who is refused one?"
+      },
+      {
+        "ask": "What is ironic about the 1971 Immigration Act?",
+        "strong": "It was meant to limit migration, but it pushed men who used to come and go into settling and bringing families.",
+        "weak": "‘It was racist.’ She may well argue that, but it does not explain the irony.",
+        "follow_up": "Why does a family need different housing from a single man who comes and goes?"
+      },
+      {
+        "ask": "How does Begum use the letters about Paku Miah?",
+        "strong": "They were written to catch him. She reads them for what they accidentally reveal: he refused, and he won.",
+        "weak": "She retells his story and stops.",
+        "follow_up": "What does Begum admit she does not know about him? (Whether he came from Sylhet.)"
+      },
+      {
+        "ask": "Which mattered more to families in 1975: the empire, or the council’s rules?",
+        "strong": "The rules were the direct obstacle. The history helps to explain why the rules, and the attitudes behind them, treated Bengalis as outsiders.",
+        "weak": "She picks one and dismisses the other.",
+        "follow_up": "How would you put both into one sentence?"
+      }
+    ],
+    "mistakes": [
+      {
+        "mistake": "She opens her paragraph in the eighteenth century and never reaches the 1970s.",
+        "correction": "Cover everything before the first mention of the 1970s. Ask if the paragraph still makes sense. Usually it is better."
+      },
+      {
+        "mistake": "She says Paku Miah was definitely from Sylhet.",
+        "correction": "Begum is careful here, so she should be too: ‘Begum suggests that he may have been’."
+      }
+    ],
+    "recall_answers": [
+      {
+        "answer": "The first is squatting from need and the second is squatting to oppose the system. Begum says the split hides the racist causes of the need and the political nature of occupying a building.",
+        "card": "R4"
+      },
+      {
+        "answer": "Very little: one short section in a 230-page book, and photographs with no names.",
+        "card": "R3"
+      },
+      {
+        "answer": "A house, a neighbourhood, a city and a nation. It is a place and a feeling.",
+        "card": "R5"
+      }
+    ],
+    "task_guide": [
+      "Strong pairs include the 1971 Act with the waiting list (C4, C5), or low pay and no right to stay with Kadir’s sense of being owed something (C1, and Lesson 5).",
+      "A strong paragraph starts with an action or a problem in the 1970s and works backwards to explain it.",
+      "Redbridge (C6) is a good choice for showing that not every influence came from Sylhet or from empire.",
+      "If a sentence about the past could be cut without losing the point, it should go."
+    ],
+    "exit_answers": [
+      "Robert Lindsay’s fortune, which bought Balcarres House. Low-paid Sylheti labour on British ships is also a good answer.",
+      "It limited entry mainly to family dependants, so men who had come and gone now brought their families to settle.",
+      "As ‘neither accidental nor new’. Her own words are not needed. ‘Long and not by chance’ is fine."
+    ],
+    "stretch": "Begum’s argument rests partly on what Britain has forgotten. How would you prove that something has been forgotten?",
+    "fifteen_minutes": "Read the last paragraph of the chapter together. Ask the second and fourth questions. Do the task, but plan it aloud and do not write it."
+  }
+}

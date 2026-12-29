@@ -1,0 +1,221 @@
+{
+  "id": "LS15",
+  "code": "T6",
+  "title": "Tharoor, Chapter 6: The Remaining Case for Empire",
+  "book": "tharoor",
+  "chapter": "6",
+  "day": "2027-01-03",
+  "minutes": 35,
+  "outcomes": [
+    "LO1",
+    "LO7"
+  ],
+  "cards": [
+    "B1",
+    "B2",
+    "B3",
+    "B4",
+    "B5",
+    "B6",
+    "B7",
+    "B10",
+    "E5",
+    "E6"
+  ],
+  "student": {
+    "lesson_question": "If India uses something every day, does it matter why it was built?",
+    "recall": {
+      "minutes": 5,
+      "intro": "From Lesson 14. Write your answers before you look back.",
+      "prompts": [
+        "What three reasons were given for doing little about famine?",
+        "What was the Temple wage?",
+        "How was General Dyer treated after the massacre?"
+      ]
+    },
+    "priority_reading": {
+      "minutes": 6,
+      "passages": [
+        {
+          "section": "The Great Indian Railway Bizarre",
+          "from": "The railways were first conceived of by the East India Company,",
+          "to": "less populated terrain of Canada and Australia.",
+          "look_for": "Reasons, then risk, then cost. Follow the money."
+        },
+        {
+          "section": "Education and the English Language",
+          "from": "Of course the British did give India the English language,",
+          "to": "not by British design.",
+          "look_for": "Purpose in one half, outcome in the other."
+        }
+      ],
+      "optional": {
+        "section": "Tea Without Sympathy",
+        "from": "The British grew tea in India for themselves,",
+        "to": "Indians hadn’t ever done it before the British.",
+        "look_for": "If you have two more minutes: where his usual argument stops working."
+      }
+    },
+    "notes": {
+      "minutes": 8,
+      "sections": [
+        {
+          "heading": "What the chapter argues",
+          "paragraphs": [
+            "This chapter takes the easiest gifts to praise: railways, schools, English, tea and cricket. Tharoor’s answer is always the same question: whom was it for? If a thing was built for British profit and India later found it useful, then India deserves the credit for using it. The benefit was a by-product."
+          ]
+        },
+        {
+          "heading": "How he makes the case",
+          "paragraphs": [
+            "He looks for the reason at the start. In 1843 Lord Hardinge gave three reasons for railways: commerce, government and military control (B10). Macaulay wrote in 1835 that he wanted a small class of interpreters (B4). These are documents from the time, so Tharoor does not have to guess at motives.",
+            "He then follows the money and the jobs. Finally he does something that surprises readers: he admits what he loves. He is grateful for English, and he gives Britain ‘full credit’ for tea."
+          ]
+        },
+        {
+          "heading": "Three pieces of evidence to know well",
+          "paragraphs": [
+            "The 5 per cent guarantee (B1). British investors in railways could not lose, because Indian taxes made up any shortfall. So there was no reason to build cheaply. On Tharoor’s figures a mile cost about £18,000, against about £2,000 in the United States.",
+            "The locomotive ban (B3). Tharoor says that workshops in India built good, cheap engines from 1878, until an Act of 1912 stopped them. It is one of his replies to anyone who says that Britain brought technology. Handle it with care. India’s railway minister said in 1957 that Ajmer had gone on building engines until 1950. Report the ban as Tharoor’s claim, and do not rest a whole paragraph on it.",
+            "English (B4, B5). It was taught to a few, to serve the rulers. Indians turned it into a language of protest, and Tharoor calls it Britain’s most valuable legacy. The two halves of that sentence are the whole argument."
+          ]
+        },
+        {
+          "heading": "One thing to question",
+          "paragraphs": [
+            "Does purpose settle the matter? Tea is his own exception. He says that it is hard to argue that India would have had it without colonisation (B6). A page or two later he asks whether India might have managed, as Argentina did. He seems to want it both ways. There is a wider problem too. His test tells us who deserves thanks. It does not tell us whether people are better off. Those are different questions, and a strong essay says which one it is answering."
+          ]
+        },
+        {
+          "heading": "Link to the exam",
+          "paragraphs": [
+            "Railways are the example that everyone uses, so use them exactly. Name the guarantee (B1) or the fares (B2). Compare with Chapter 1, where shipping laws (E5) and steel standards (E6) do similar work. If you can say ‘this is another case where Tharoor blames a rule, and not a lack of skill’, you are arguing across the book. That is what the marking scheme means by a sustained line of argument. Cricket (B7) is a good short example, because it carries a benefit and a policy at once."
+          ]
+        }
+      ]
+    },
+    "key_terms": [
+      {
+        "term": "By-product",
+        "meaning": "Something useful that was not the aim."
+      },
+      {
+        "term": "Guaranteed return",
+        "meaning": "A profit promised in advance, whatever happens."
+      },
+      {
+        "term": "Third class",
+        "meaning": "The cheapest railway carriages. Most Indian passengers used them."
+      },
+      {
+        "term": "Minute",
+        "meaning": "Here, an official written statement of policy."
+      },
+      {
+        "term": "Vernacular",
+        "meaning": "The everyday language of a place."
+      },
+      {
+        "term": "Repatriate",
+        "meaning": "To send money back to the home country."
+      }
+    ],
+    "task": {
+      "minutes": 12,
+      "title": "Purpose or outcome?",
+      "instructions": [
+        "Choose railways, English or tea (1 minute).",
+        "Write one sentence judging it by purpose, and one judging it by outcome (3 minutes).",
+        "Write a paragraph of about 120 words: which test is fairer here, and why? Use one document or number from the chapter (8 minutes)."
+      ]
+    },
+    "exit_check": {
+      "minutes": 4,
+      "questions": [
+        "What did Lord Hardinge say that railways were for?",
+        "Why did the 5 per cent guarantee make railways expensive?",
+        "Why is tea a problem for Tharoor’s argument?"
+      ]
+    },
+    "task_check": [
+      "**Railways:** by purpose, built for trade and control (B10), at Indian risk (B1). By outcome, India now depends on them.",
+      "**English:** by purpose, for a small class of interpreters (B4). By outcome, a language of nationalism (B5).",
+      "**Tea:** by purpose, for British drinkers. By outcome, a national habit that he struggles to explain without colonisation (B6).",
+      "**A fair answer** may use purpose to judge the rulers and outcome to judge the result.",
+      "**To lift it:** say what your chosen test cannot see."
+    ]
+  },
+  "tutor": {
+    "aim": "She can separate two questions: who deserves thanks, and whether people were better off.",
+    "before_you_start": [
+      "Read all three passages, including the optional one. The railway one is the most important.",
+      "She has a timed essay on Tharoor at 1pm. Keep this lesson brisk, and end on time.",
+      "Do not tell her anything about the question in the sealed file. If you have seen it, say nothing."
+    ],
+    "opening": "Ask her: your neighbour builds a wall to keep you out, and it turns out to shelter your garden. Do you owe them a thank-you card?",
+    "questions_timing": "She can read the teaching notes in about three minutes. Use the other five for two of these questions, and keep the rest for after the task.",
+    "questions": [
+      {
+        "ask": "Why does it help Tharoor to quote Hardinge and Macaulay?",
+        "strong": "They wrote down their reasons at the time. He does not have to guess.",
+        "weak": "‘Because they were important.’",
+        "follow_up": "What if they gave one reason in public and another in private?"
+      },
+      {
+        "ask": "Why did a guaranteed profit push costs up?",
+        "strong": "Companies earned more if they spent more, and Indian taxpayers carried the risk.",
+        "weak": "‘Because they were greedy.’ Ask how the rule worked.",
+        "follow_up": "Who should have stopped it?"
+      },
+      {
+        "ask": "Tharoor is grateful for English. Is he contradicting himself?",
+        "strong": "No. He enjoys the result and does not thank the policy. But it does show that outcomes matter to him as well.",
+        "weak": "‘Yes, he is a hypocrite.’",
+        "follow_up": "Which sentence in the passage answers that charge?"
+      },
+      {
+        "ask": "Is ‘who was it for?’ the right question?",
+        "strong": "It is right for judging rulers. It is incomplete for judging results.",
+        "weak": "‘Yes, because he says so.’",
+        "follow_up": "What question would a defender ask in its place?"
+      }
+    ],
+    "mistakes": [
+      {
+        "mistake": "She writes a history of the railways.",
+        "correction": "Ask her to choose the guarantee or the fares, and drop the rest."
+      },
+      {
+        "mistake": "She says that Tharoor thinks nothing good came of British rule.",
+        "correction": "Point to tea, English and cricket. His claim is about credit, not about usefulness."
+      }
+    ],
+    "recall_answers": [
+      {
+        "answer": "Free trade, Malthus and saving money.",
+        "card": "F2"
+      },
+      {
+        "answer": "Hard labour for too little food, in the famine of 1876–77.",
+        "card": "F3"
+      },
+      {
+        "answer": "The House of Commons censured him, the House of Lords cleared him, and supporters raised £26,317 for him.",
+        "card": "F6"
+      }
+    ],
+    "task_guide": [
+      "Both tests must appear before she chooses.",
+      "Railways: B1, B2, B3, B10. English: B4, B5. Tea: B6.",
+      "A First says what the chosen test cannot see. A 2:1 chooses and defends. A 2:2 describes the history.",
+      "She needs one exact number or document, and its owner."
+    ],
+    "exit_answers": [
+      "Commerce, government and military control.",
+      "Investors were paid whatever the cost, so there was no reason to save money. Indian taxes covered the gap.",
+      "He says it is hard to argue that India would have had tea without British rule. Then he half takes it back by pointing to Argentina. His usual claim looks less certain here."
+    ],
+    "stretch": "Tharoor says that India could have imported railways and technology by itself, as Japan did. What would he need to show for that to be more than a hope?",
+    "fifteen_minutes": "Read the railway passage together. Ask the second and fourth questions. She writes the two sentences only."
+  }
+}

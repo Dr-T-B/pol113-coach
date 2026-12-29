@@ -1,0 +1,300 @@
+[
+  {
+    "book": "tharoor",
+    "paper": "Question 1",
+    "intro": "Inglorious Empire is an argument and not a history told in order. Your job is to explain and test a case. It is not to retell British rule.",
+    "parts": [
+      {
+        "part": "How does Tharoor examine …",
+        "strong": "Explains his method: take a benefit claimed for empire, ask who gained, and answer its defenders with British and American witnesses.",
+        "mistake": "Listing British wrongs."
+      },
+      {
+        "part": "… the process",
+        "strong": "Shows policy at work through one or two exact cases, such as a law, a tariff or a census.",
+        "mistake": "Using ‘exploitation’ as a label, with no mechanism."
+      },
+      {
+        "part": "… what drove it",
+        "strong": "Weighs profit, control, racial thinking and wartime need, and ranks them.",
+        "mistake": "Treating ‘the British’ as one mind with one motive."
+      },
+      {
+        "part": "… its consequences",
+        "strong": "Separates immediate damage from effects that outlived 1947.",
+        "mistake": "Stopping at independence."
+      },
+      {
+        "part": "How convincing …",
+        "strong": "Grants what he proves, then names what he leaves open. Uses his own concessions.",
+        "mistake": "Agreeing with all of it, or dismissing it as biased."
+      }
+    ],
+    "argument_maps": [
+      {
+        "id": "AM-T-A",
+        "line": "A case for the prosecution",
+        "claim": "Several chapters put supposed gifts of empire on trial. The charge is that rules were written to favour Britain, and the best witnesses are the people who wrote them.",
+        "steps": [
+          {
+            "point": "Intentions in writing: railways, education, division.",
+            "cards": [
+              "B10",
+              "B4",
+              "V4"
+            ]
+          },
+          {
+            "point": "Rules that favoured Britain: cloth, ships, steel.",
+            "cards": [
+              "E2",
+              "E5",
+              "E6"
+            ]
+          },
+          {
+            "point": "Harder to measure: the drain, famine totals, India’s share of the world economy.",
+            "cards": [
+              "E4",
+              "F1",
+              "E7"
+            ]
+          },
+          {
+            "point": "Concessions that a fair prosecutor must make.",
+            "cards": [
+              "K2",
+              "K1"
+            ]
+          }
+        ],
+        "objection": "A prosecutor chooses evidence to win.",
+        "reply": "He names his opponents and quotes them, so the reader can judge both sides (M2, E8)."
+      },
+      {
+        "id": "AM-T-B",
+        "line": "Purpose over outcome",
+        "claim": "Tharoor’s main test is whom a policy was meant to serve. It explains motives well. It cannot show what India would have been without British rule.",
+        "steps": [
+          {
+            "point": "The test, stated: benefits were by-products.",
+            "cards": [
+              "B9"
+            ]
+          },
+          {
+            "point": "Where it works: railways and the press.",
+            "cards": [
+              "B1",
+              "B2",
+              "G6"
+            ]
+          },
+          {
+            "point": "Where it strains: tea and the courts.",
+            "cards": [
+              "B6",
+              "K2"
+            ]
+          },
+          {
+            "point": "What it leaves out: what might have happened.",
+            "cards": [
+              "M3",
+              "E8"
+            ]
+          }
+        ],
+        "objection": "People live with outcomes, not motives.",
+        "reply": "The test answers a narrower question: who deserves the credit? For that, motive matters."
+      },
+      {
+        "id": "AM-T-C",
+        "line": "A book about the present",
+        "claim": "The real target is how Britain remembers empire. Seen this way, the last two chapters are the point of the book.",
+        "steps": [
+          {
+            "point": "The problem: pride without knowledge.",
+            "cards": [
+              "A1"
+            ]
+          },
+          {
+            "point": "Answers to today’s defenders of empire.",
+            "cards": [
+              "M2",
+              "M4"
+            ]
+          },
+          {
+            "point": "Effects that are still with us: laws, borders, conflict.",
+            "cards": [
+              "G8",
+              "V6",
+              "A5"
+            ]
+          },
+          {
+            "point": "What should be done: apology, teaching, return.",
+            "cards": [
+              "A2",
+              "A3"
+            ]
+          }
+        ],
+        "objection": "Six of the eight chapters are about the past.",
+        "reply": "They supply the facts that the last two say have been forgotten.",
+        "hold_back": "Tutor only until the spare paper has been used. It is close to a plan for SQ1-D."
+      }
+    ]
+  },
+  {
+    "book": "begum",
+    "paper": "Question 2",
+    "intro": "From Sylhet to Spitalfields asks who has the right to feel at home. Keep the author in view, not only the events.",
+    "parts": [
+      {
+        "part": "How does Begum examine …",
+        "strong": "Explains her method: interviews with just over forty squatters and activists, a critical reading of thin archives, her parents’ story, and the ties between Sylhet and London.",
+        "mistake": "Ignoring the author and narrating events."
+      },
+      {
+        "part": "… staked a claim",
+        "strong": "Treats ‘claim’ as an idea at several levels: the door, the neighbourhood, the council and history.",
+        "mistake": "Saying only that people occupied empty houses."
+      },
+      {
+        "part": "… what influenced them",
+        "strong": "Weighs the influences and connects each to an action.",
+        "mistake": "Listing causes."
+      },
+      {
+        "part": "… short-term consequences",
+        "strong": "Tenancies in E1, shared confidence, and the end of BHAG.",
+        "mistake": "Stopping at ‘they won’."
+      },
+      {
+        "part": "… long-term consequences",
+        "strong": "Co-operatives, representation, a changed sense of home, and gains that proved fragile.",
+        "mistake": "Jumping to the protests of 1978 as the only legacy."
+      }
+    ],
+    "argument_maps": [
+      {
+        "id": "AM-B-A",
+        "line": "Scale",
+        "claim": "Squatters claimed Spitalfields at the door, in the street and against the state. They won homes, but belonging stayed open to challenge.",
+        "steps": [
+          {
+            "point": "At the door: a flat is entered, held and asked for legally.",
+            "cards": [
+              "S1",
+              "S2",
+              "S3"
+            ]
+          },
+          {
+            "point": "In the street: patrols, the newspaper pitch and the march.",
+            "cards": [
+              "C10",
+              "S7",
+              "S8"
+            ]
+          },
+          {
+            "point": "Against the state: demands, a map and an amnesty.",
+            "cards": [
+              "S9",
+              "S10",
+              "O2"
+            ]
+          },
+          {
+            "point": "Afterwards: homes were secure, belonging was not.",
+            "cards": [
+              "L4",
+              "L6"
+            ]
+          }
+        ],
+        "objection": "Different people acted at each level, so it may not be one claim.",
+        "reply": "Begum’s answer is the idea of the para. Home includes the neighbourhood, so the levels belong together (R5)."
+      },
+      {
+        "id": "AM-B-B",
+        "line": "Whose victory?",
+        "claim": "By the squatters’ own aim, a safe and legal home, the movement succeeded. By Race Today’s aim, a lasting organisation, it did not.",
+        "steps": [
+          {
+            "point": "What squatters wanted: a rent book and a home among neighbours.",
+            "cards": [
+              "S1",
+              "S9",
+              "O7"
+            ]
+          },
+          {
+            "point": "What Race Today wanted: a permanent political movement.",
+            "cards": [
+              "I2",
+              "O4"
+            ]
+          },
+          {
+            "point": "What followed: co-operatives and councillors, with mixed success.",
+            "cards": [
+              "L1",
+              "L2"
+            ]
+          },
+          {
+            "point": "What was lost later: council homes and neighbours.",
+            "cards": [
+              "L6"
+            ]
+          }
+        ],
+        "objection": "Judging people by the aims they had then may excuse what they failed to build.",
+        "reply": "Begum gives weight to what people wanted, and records Howe’s warning as well. The two can be true together."
+      },
+      {
+        "id": "AM-B-C",
+        "line": "The book as a claim",
+        "claim": "Begum shows people claiming space, and claims a place in history for them by recording what the archives left out.",
+        "steps": [
+          {
+            "point": "The gap: few records, unnamed photographs.",
+            "cards": [
+              "R3",
+              "L10"
+            ]
+          },
+          {
+            "point": "The method: interviews in two languages, by someone they trusted.",
+            "cards": [
+              "R1",
+              "R2"
+            ]
+          },
+          {
+            "point": "What the method finds: women’s work.",
+            "cards": [
+              "S2",
+              "S16",
+              "L12"
+            ]
+          },
+          {
+            "point": "What it is for: struggles today.",
+            "cards": [
+              "L7",
+              "L11"
+            ]
+          }
+        ],
+        "objection": "Memories recorded forty years later, by an insider, may flatter the movement.",
+        "reply": "She says so herself (R2), and includes people who were tricked, elders who disagreed and a community activist who was not convinced (S12, I7, L9)."
+      }
+    ]
+  }
+]

@@ -1,0 +1,1516 @@
+[
+  {
+    "id": "E5",
+    "book": "tharoor",
+    "chapter": "1",
+    "section": "The Destruction of Shipping and Shipbuilding",
+    "speaker": "Shashi Tharoor",
+    "speaker_type": "author",
+    "recall_prompt": "Which two laws pushed Indian-built ships out of trade, and when?",
+    "paraphrase": "An 1813 law bars ships under 350 tonnes from the India–Britain route, removing about 40 per cent of Bengal-built ships. An 1814 Act denies Indian-built ships British registration. Tharoor says the industry was essentially extinct by 1850.",
+    "so_what": "Shows law, not just competition, closing an industry. British-based businesses had petitioned Parliament for a ban.",
+    "supports": [
+      "claim",
+      "influence"
+    ],
+    "argument_lines": [
+      "A",
+      "B"
+    ],
+    "short_quote": null,
+    "anchor": "prohibited ships below 350 tonnes from sailing between the Indian",
+    "caution": "Say ‘Indian-built’, not ‘Indian-owned’. Tharoor notes that the 327 ships built in Bengal between 1801 and 1839 were all British-owned.",
+    "tags": [],
+    "page": null
+  },
+  {
+    "id": "M1",
+    "book": "tharoor",
+    "chapter": "1",
+    "section": "Opening pages, before the first heading",
+    "speaker": "Shashi Tharoor, using Will Durant",
+    "speaker_type": "author",
+    "recall_prompt": "Whose voice opens Inglorious Empire, and why does that matter?",
+    "paraphrase": "Will Durant, an American historian who visited India in 1930 and wrote The Case for India. He called British rule the greatest crime in all history. Later witnesses include Edmund Burke and Bishop Heber.",
+    "so_what": "A tactic: Western voices make his case, so it is harder to dismiss as Indian resentment. The risk is leaning on one angry source.",
+    "supports": [
+      "method"
+    ],
+    "argument_lines": [
+      "A"
+    ],
+    "short_quote": "greatest crime in all history",
+    "anchor": "he set aside his research into the past to write",
+    "caution": "The quoted words are Durant’s, not Tharoor’s.",
+    "tags": [],
+    "page": null
+  },
+  {
+    "id": "E1",
+    "book": "tharoor",
+    "chapter": "1",
+    "section": "The Conquest of India by a Corporation",
+    "speaker": "Shashi Tharoor",
+    "speaker_type": "author",
+    "recall_prompt": "How did a trading company become a tax collector?",
+    "paraphrase": "Victory at Plassey in 1757 gave the East India Company control of Bengal. In August 1765 the Mughal emperor was pressed into letting it collect revenue in Bengal, Bihar and Orissa.",
+    "so_what": "The turning point of the chapter. The Company could now buy Indian goods with Indian taxes.",
+    "supports": [
+      "claim",
+      "context"
+    ],
+    "argument_lines": [
+      "A"
+    ],
+    "short_quote": null,
+    "anchor": "had now officially become a revenue-collecting enterprise. India would never",
+    "caution": "Chapter 2 gives 1764 for the same change. Use August 1765.",
+    "tags": [],
+    "page": null
+  },
+  {
+    "id": "E2",
+    "book": "tharoor",
+    "chapter": "1",
+    "section": "The Deindustrialization of India: Taxation, Corruption & The ‘Nabobs’",
+    "speaker": "Shashi Tharoor",
+    "speaker_type": "author",
+    "recall_prompt": "How did tariffs damage Bengal’s textile trade?",
+    "paraphrase": "Indian cloth faced duties of 70 to 80 per cent, while British goods entered India duty-free. Dhaka, once the centre of muslin, shrank from several hundred thousand people in 1760 to about 50,000 by the 1820s.",
+    "so_what": "A mechanism, not a label: a rule, who made it, and what it did to one city.",
+    "supports": [
+      "claim",
+      "short-term"
+    ],
+    "argument_lines": [
+      "A",
+      "B"
+    ],
+    "short_quote": null,
+    "anchor": "duties and tariffs of 70 to 80 per cent on",
+    "caution": "Leave out the story about weavers’ thumbs. Tharoor calls it unverifiable here, then states it as fact in Chapter 5.",
+    "tags": [],
+    "page": null
+  },
+  {
+    "id": "E3",
+    "book": "tharoor",
+    "chapter": "1",
+    "section": "Revenue Collection and the Drain of Resources",
+    "speaker": "Shashi Tharoor",
+    "speaker_type": "author",
+    "recall_prompt": "Why was the Permanent Settlement of 1793 so hard on farmers?",
+    "paraphrase": "Tax was tied to rent and not to the crop, so a farmer whose harvest failed still had to pay, and in cash. Tharoor says Company taxation usually took at least half of income.",
+    "so_what": "Extraction built into ordinary administration. A failed harvest brought no relief from tax.",
+    "supports": [
+      "claim",
+      "influence"
+    ],
+    "argument_lines": [
+      "A",
+      "B"
+    ],
+    "short_quote": null,
+    "anchor": "if the farmer’s crop failed, he would still not be",
+    "caution": "This was part of the zamindari system, which collected revenue through landlords.",
+    "tags": [],
+    "page": null
+  },
+  {
+    "id": "E4",
+    "book": "tharoor",
+    "chapter": "1",
+    "section": "Revenue Collection and the Drain of Resources",
+    "speaker": "Dadabhai Naoroji, used by Tharoor",
+    "speaker_type": "scholar",
+    "recall_prompt": "What was Naoroji’s ‘drain’ theory, and what evidence did he use?",
+    "paraphrase": "He used the empire’s own published accounts to argue that wealth left India for Britain each year as profits, dividends and pensions, with nothing coming back. Tharoor adds that half of India’s revenues went abroad.",
+    "so_what": "British figures turned against British rule. Some economists dispute whether the drain can be measured.",
+    "supports": [
+      "claim",
+      "method",
+      "long-term"
+    ],
+    "argument_lines": [
+      "A",
+      "B"
+    ],
+    "short_quote": "Indians literally paid for their own oppression",
+    "anchor": "found evidence even in the published accounts of the British",
+    "caution": "The short quotation is Tharoor’s, not Naoroji’s.",
+    "tags": [],
+    "page": null
+  },
+  {
+    "id": "E6",
+    "book": "tharoor",
+    "chapter": "1",
+    "section": "Stealing From Indian Steel",
+    "speaker": "Shashi Tharoor",
+    "speaker_type": "author",
+    "recall_prompt": "How did a rule about quality hold back India’s steel industry?",
+    "paraphrase": "The government and the railways, both British-controlled, would buy only steel made to a British standard. That raised costs for mills such as Tata’s, and made their steel too expensive to sell elsewhere.",
+    "so_what": "Discrimination lasting into the twentieth century in a quieter, technical form.",
+    "supports": [
+      "claim",
+      "long-term"
+    ],
+    "argument_lines": [
+      "A",
+      "B"
+    ],
+    "short_quote": null,
+    "anchor": "insisted on British Standard Specification Steel (BSSS), which was of",
+    "caution": "Tharoor says the rule was first meant to keep out cheap European steel. The harm to India came with it.",
+    "tags": [],
+    "page": null
+  },
+  {
+    "id": "E7",
+    "book": "tharoor",
+    "chapter": "1",
+    "section": "The Conquest of India by a Corporation",
+    "speaker": "Shashi Tharoor, using Angus Maddison",
+    "speaker_type": "author",
+    "recall_prompt": "What happened to India’s share of the world economy, and whose figures are these?",
+    "paraphrase": "On Angus Maddison’s figures, it fell from about a quarter around 1700 to just over 3 per cent when the British left. Tharoor’s explanation is that India was governed for the benefit of Britain.",
+    "so_what": "His headline number. Strong on scale, weaker on cause, because other economies were growing fast at the same time.",
+    "supports": [
+      "claim",
+      "long-term"
+    ],
+    "argument_lines": [
+      "A"
+    ],
+    "short_quote": "India was governed for the benefit of Britain",
+    "anchor": "it had dropped to just over 3 per cent. The",
+    "caution": "The book gives 23, 25 and 27 per cent for dates around 1700. Say ‘about a quarter’.",
+    "tags": [],
+    "page": null
+  },
+  {
+    "id": "E8",
+    "book": "tharoor",
+    "chapter": "1",
+    "section": "Stealing From Indian Steel",
+    "speaker": "Shashi Tharoor, answering defenders of empire",
+    "speaker_type": "author",
+    "recall_prompt": "How do defenders of empire explain India’s industrial decline, and how does Tharoor reply?",
+    "paraphrase": "They say that machines ended hand weaving everywhere, and that India ‘missed the bus’ of industrialisation. Tharoor accepts that handlooms would have struggled, but says a free India could have used tariffs and imported technology.",
+    "so_what": "The debate to have ready. It rests on what might have happened, so neither side can prove its case.",
+    "supports": [
+      "counter-view",
+      "claim"
+    ],
+    "argument_lines": [
+      "A",
+      "B"
+    ],
+    "short_quote": "the British threw Indians under the wheels",
+    "anchor": "‘missed the bus’ for industrialization, failing to catch up on",
+    "caution": "‘Missed the bus’ is the defenders’ phrase. He turns it against them.",
+    "tags": [
+      "critical"
+    ],
+    "page": null
+  },
+  {
+    "id": "E9",
+    "book": "tharoor",
+    "chapter": "1",
+    "section": "The Destruction of Shipping and Shipbuilding",
+    "speaker": "Shashi Tharoor",
+    "speaker_type": "author",
+    "recall_prompt": "How did British rules treat Indian sailors, and what did that cost ship-owners?",
+    "paraphrase": "Indian sailors were classed as non-British, and companies were discouraged from taking them to England. A ship that did needed a British crew for the journey back from England. Its owner in effect paid for two crews, and British wages were much higher.",
+    "so_what": "A rule about people raised the cost of running Indian-built ships. It also gives a link to the Sylheti seamen in Begum’s first chapter.",
+    "supports": [
+      "claim"
+    ],
+    "argument_lines": [
+      "A",
+      "B"
+    ],
+    "short_quote": null,
+    "anchor": "the law required the ship-owner to hire a British crew",
+    "caution": "Tharoor does not mention Sylhet here. The link to Begum is ours, so say that you are making it.",
+    "tags": [],
+    "page": null
+  },
+  {
+    "id": "M3",
+    "book": "tharoor",
+    "chapter": "2",
+    "section": "Opening pages, before the first heading",
+    "speaker": "Shashi Tharoor",
+    "speaker_type": "author",
+    "recall_prompt": "What might India have become without the British, and what does Tharoor admit about that argument?",
+    "paraphrase": "Tharoor imagines the Marathas uniting India under a weak Mughal emperor and moving to constitutional rule, as England had. He admits that counterfactuals cannot be proved, but says it is unreasonable to think India would have been the exception.",
+    "so_what": "The by-product claim leans on this. If India could have modernised alone, empire earns little credit. It is also where he is easiest to challenge.",
+    "supports": [
+      "method",
+      "concession",
+      "counter-view"
+    ],
+    "argument_lines": [
+      "A",
+      "B"
+    ],
+    "short_quote": "Counterfactuals are, of course, impossible to prove",
+    "anchor": "Counterfactuals are, of course, impossible to prove. One cannot assert",
+    "caution": "A counterfactual is an argument about what would have happened if events had gone differently.",
+    "tags": [
+      "critical"
+    ],
+    "page": null
+  },
+  {
+    "id": "G1",
+    "book": "tharoor",
+    "chapter": "2",
+    "section": "Opening pages, before the first heading",
+    "speaker": "Shashi Tharoor",
+    "speaker_type": "author",
+    "recall_prompt": "What evidence does Tharoor give that India was an idea before the British?",
+    "paraphrase": "Empires such as the Maurya and the Mughal tried to rule the whole subcontinent. Epics told in many languages imagined one land. Temples and pilgrim routes linked Kerala to Kashmir.",
+    "so_what": "Attacks the claim that Britain created Indian unity. But a shared culture is not the same as a single state, so ask what it proves.",
+    "supports": [
+      "claim",
+      "context"
+    ],
+    "argument_lines": [
+      "A"
+    ],
+    "short_quote": "an impulsion for unity",
+    "anchor": "there has existed an impulsion for unity. This was manifest",
+    "caution": null,
+    "tags": [],
+    "page": null
+  },
+  {
+    "id": "G2",
+    "book": "tharoor",
+    "chapter": "2",
+    "section": "The Destruction of Political Institutions",
+    "speaker": "Shashi Tharoor",
+    "speaker_type": "author",
+    "recall_prompt": "What happened to village self-government under the British?",
+    "paraphrase": "Tharoor says villages had governed themselves while empires came and went. The British made deals with local landlords to raise revenue, and took judging and administration into central hands.",
+    "so_what": "Turns a claimed gift into a loss: institutions were removed before any ‘democracy’ was offered.",
+    "supports": [
+      "claim",
+      "long-term"
+    ],
+    "argument_lines": [
+      "A"
+    ],
+    "short_quote": null,
+    "anchor": "described the village communities as self-governing republics and functioning economic",
+    "caution": "Say ‘self-governing’, not ‘isolated’. He follows Jon Wilson in calling the villages well connected.",
+    "tags": [],
+    "page": null
+  },
+  {
+    "id": "G3",
+    "book": "tharoor",
+    "chapter": "2",
+    "section": "The Un-Indian Civil Service",
+    "speaker": "Shashi Tharoor",
+    "speaker_type": "author",
+    "recall_prompt": "What did Queen Victoria promise in 1858, and what had happened by 1930?",
+    "paraphrase": "Her Proclamation promised public office to qualified subjects of any race or creed. By 1930, on Will Durant’s figure, Indians held just 4 per cent of the top posts in the civil service.",
+    "so_what": "The gap between promise and practice, and his clearest test of British good faith.",
+    "supports": [
+      "claim"
+    ],
+    "argument_lines": [
+      "A",
+      "B"
+    ],
+    "short_quote": "of whatever race or creed",
+    "anchor": "our subjects, of whatever race or creed, be freely and",
+    "caution": "The 4 per cent is Durant’s figure and covers only the senior posts.",
+    "tags": [],
+    "page": null
+  },
+  {
+    "id": "G4",
+    "book": "tharoor",
+    "chapter": "2",
+    "section": "Indians in Imperial Service",
+    "speaker": "Shashi Tharoor",
+    "speaker_type": "author",
+    "recall_prompt": "What does Surendra Nath Banerjea’s career show?",
+    "paraphrase": "He joined the Indian Civil Service in 1869, won an appeal when he was barred, and was posted to Sylhet. In 1874 he was dismissed for a minor slip. He later became president of the Indian National Congress twice.",
+    "so_what": "Exclusion helped to make an opponent. One life links the civil service, Sylhet and the national movement.",
+    "supports": [
+      "claim",
+      "long-term"
+    ],
+    "argument_lines": [
+      "A"
+    ],
+    "short_quote": null,
+    "anchor": "was dismissed from the service altogether in 1874 for a",
+    "caution": "He later accepted a knighthood, so do not present him as a simple rebel.",
+    "tags": [],
+    "page": null
+  },
+  {
+    "id": "G5",
+    "book": "tharoor",
+    "chapter": "2",
+    "section": "The Great War and the Great Betrayal",
+    "speaker": "Shashi Tharoor",
+    "speaker_type": "author",
+    "recall_prompt": "Why did the First World War end in a sense of betrayal?",
+    "paraphrase": "India gave soldiers, money and supplies, and many expected self-government in return. Britain offered limited reforms, then passed the Rowlatt Act in 1919, which allowed detention without trial and secret trials.",
+    "so_what": "A short-term decision with a long-term effect: it turned moderate nationalists towards mass resistance.",
+    "supports": [
+      "influence",
+      "short-term",
+      "long-term"
+    ],
+    "argument_lines": [
+      "A"
+    ],
+    "short_quote": null,
+    "anchor": "It passed the repressive Rowlatt Act in 1919, reimposing upon",
+    "caution": "The book gives two different totals for Indian deaths. Say ‘tens of thousands’.",
+    "tags": [],
+    "page": null
+  },
+  {
+    "id": "G9",
+    "book": "tharoor",
+    "chapter": "2",
+    "section": "Indians in Imperial Service",
+    "speaker": "Lord Lytton, quoted by Tharoor",
+    "speaker_type": "archive",
+    "recall_prompt": "What did Viceroy Lytton admit in private about promises to educated Indians?",
+    "paraphrase": "Writing confidentially to London in 1878, he said that their hopes of the highest posts never could be fulfilled. Britain had to choose between prohibiting them and cheating them, and had picked the less honest course.",
+    "so_what": "Intention, in an official’s own words. That is harder to dismiss than any judgement of Tharoor’s.",
+    "supports": [
+      "claim",
+      "influence",
+      "method"
+    ],
+    "argument_lines": [
+      "A",
+      "B"
+    ],
+    "short_quote": "prohibiting them and cheating them",
+    "anchor": "to choose between prohibiting them and cheating them, and we",
+    "caution": null,
+    "tags": [],
+    "page": null
+  },
+  {
+    "id": "G10",
+    "book": "tharoor",
+    "chapter": "2",
+    "section": "British Governance, the Swadeshi Movement and the Advent of Mahatma Gandhi",
+    "speaker": "Shashi Tharoor",
+    "speaker_type": "author",
+    "recall_prompt": "How did opponents of the 1905 partition of Bengal respond, and with what result?",
+    "paraphrase": "They promoted swadeshi, the use of Indian-made goods, and boycotted British ones. Tharoor says that the picketing was never violent and that British sales fell sharply. He says the agitation triumphed: Britain reversed the partition.",
+    "so_what": "Resistance with a result. It showed what mass action could do before Gandhi returned in 1915.",
+    "supports": [
+      "influence",
+      "short-term",
+      "claim"
+    ],
+    "argument_lines": [
+      "A"
+    ],
+    "short_quote": "the agitation triumphed",
+    "anchor": "the agitation triumphed: the British reversed the Partition",
+    "caution": "Not everyone in Bengal opposed it. Chapter 4 says that the Nawab of Dacca and his followers came to support the partition.",
+    "tags": [],
+    "page": null
+  },
+  {
+    "id": "K7",
+    "book": "tharoor",
+    "chapter": "2",
+    "section": "British Governance, the Swadeshi Movement and the Advent of Mahatma Gandhi",
+    "speaker": "Shashi Tharoor",
+    "speaker_type": "author",
+    "recall_prompt": "What does Tharoor accept that British rule brought ‘on the positive side’?",
+    "paraphrase": "He accepts that it brought law and order when India looked close to anarchy, settled long conflicts and allowed less violent politics. Elsewhere in the chapter he notes that many former British colonies are democracies, but doubts that this was the policy.",
+    "so_what": "A concession on outcomes, with no credit for intentions. He makes the same move with railways and English.",
+    "supports": [
+      "concession",
+      "counter-view"
+    ],
+    "argument_lines": [
+      "A",
+      "B"
+    ],
+    "short_quote": "on the positive side",
+    "anchor": "its imperialism brought in law and order amid what looked",
+    "caution": null,
+    "tags": [
+      "critical"
+    ],
+    "page": null
+  },
+  {
+    "id": "K2",
+    "book": "tharoor",
+    "chapter": "3",
+    "section": "‘Rule of Law’: The Boot and the Spleen",
+    "speaker": "Shashi Tharoor",
+    "speaker_type": "author",
+    "recall_prompt": "Which parts of the colonial legal system does Tharoor say Indians are glad to have, and what does he add?",
+    "paraphrase": "He calls the courts, the penal code and respect for the law worthy legacies that Indians are glad to have. He adds that they were applied unfairly under empire, and left India with slow and overloaded courts.",
+    "so_what": "A real concession, framed by purpose: he says the law was built for control. He can grant a benefit without granting a good intention.",
+    "supports": [
+      "concession",
+      "long-term"
+    ],
+    "argument_lines": [
+      "A",
+      "B"
+    ],
+    "short_quote": "all worthy legacies",
+    "anchor": "are all worthy legacies, and Indians are glad to have",
+    "caution": "India replaced the Penal Code in 2024. Write ‘when Tharoor was writing’.",
+    "tags": [
+      "critical"
+    ],
+    "page": null
+  },
+  {
+    "id": "M2",
+    "book": "tharoor",
+    "chapter": "3",
+    "section": "Opening pages, before the first heading",
+    "speaker": "Niall Ferguson, quoted by Tharoor",
+    "speaker_type": "opponent",
+    "recall_prompt": "What does Niall Ferguson say that India owes to British rule?",
+    "paraphrase": "In his book Empire, Ferguson says that India’s democracy owes a great deal to Britain, and that its universities, civil service, army, press and parliament all follow British models. Tharoor sets out to test this.",
+    "so_what": "Tharoor names his main opponent and quotes him. The chapter answers a real argument, not an invented one.",
+    "supports": [
+      "counter-view",
+      "method"
+    ],
+    "argument_lines": [
+      "A"
+    ],
+    "short_quote": "owes more than it is fashionable to acknowledge to British rule",
+    "anchor": "the world’s largest democracy, owes more than it is fashionable",
+    "caution": "Lawrence James is the other defender of empire he often names.",
+    "tags": [
+      "critical"
+    ],
+    "page": null
+  },
+  {
+    "id": "G6",
+    "book": "tharoor",
+    "chapter": "3",
+    "section": "The (Partly) Free Press",
+    "speaker": "Shashi Tharoor",
+    "speaker_type": "author",
+    "recall_prompt": "How were Indian newspapers controlled, and were British-owned papers treated the same way?",
+    "paraphrase": "An Act of 1878 regulated papers in Indian languages. The Press Act of 1910 demanded a deposit, which a paper lost if the government disliked what it printed. Tharoor says that only Indian papers risked this. British-owned papers were never punished for racist abuse.",
+    "so_what": "A law with a racial double standard. He still credits Britain with starting newspapers in India, so the evidence cuts both ways.",
+    "supports": [
+      "claim",
+      "short-term"
+    ],
+    "argument_lines": [
+      "A",
+      "B"
+    ],
+    "short_quote": "fettered rather than free",
+    "anchor": "only Indian publications were vulnerable to forfeiting the substantial bond",
+    "caution": "Tharoor also quotes a British-owned paper encouraging violence. That example is from 1908, before the 1910 Act.",
+    "tags": [],
+    "page": null
+  },
+  {
+    "id": "G7",
+    "book": "tharoor",
+    "chapter": "3",
+    "section": "‘Rule of Law’: The Boot and the Spleen",
+    "speaker": "Shashi Tharoor, using Jordanna Bailkin",
+    "speaker_type": "author",
+    "recall_prompt": "What does the Fuller case show about justice in British India?",
+    "paraphrase": "In 1875 Robert Fuller’s Indian servant died after a blow. Fuller was convicted only of causing hurt: fifteen days in prison or a thirty-rupee fine. Bailkin finds just three cases in two centuries of Britons executed for killing Indians.",
+    "so_what": "Equal law on paper, unequal law in court. Use it to test the claim that Britain gave India the rule of law.",
+    "supports": [
+      "claim"
+    ],
+    "argument_lines": [
+      "A"
+    ],
+    "short_quote": null,
+    "anchor": "sentenced to fifteen days’ imprisonment or a fine of thirty",
+    "caution": "Not every official approved. Lord Curzon moved a whole regiment abroad after a killing in 1902.",
+    "tags": [],
+    "page": null
+  },
+  {
+    "id": "G8",
+    "book": "tharoor",
+    "chapter": "3",
+    "section": "Non-Interference or Manipulation?",
+    "speaker": "Shashi Tharoor",
+    "speaker_type": "author",
+    "recall_prompt": "Which colonial laws outlived the empire, and whom does Tharoor blame?",
+    "paraphrase": "Sedition became a crime in 1870 and was used against Gandhi. Section 377 banned same-sex relations. The adultery law treated men and women unequally. All were in force when Tharoor wrote in 2016. He says that Indians share the blame for keeping them.",
+    "so_what": "Effects that outlasted 1947. Britain had already changed its own laws.",
+    "supports": [
+      "long-term",
+      "concession"
+    ],
+    "argument_lines": [
+      "A",
+      "C"
+    ],
+    "short_quote": "its ill effects outlasted the Empire",
+    "anchor": "One of the worst legacies of colonialism is that its",
+    "caution": "Write ‘when Tharoor was writing’. In 2018 India’s Supreme Court struck down the adultery law, and Section 377 for consenting adults.",
+    "tags": [],
+    "page": null
+  },
+  {
+    "id": "G11",
+    "book": "tharoor",
+    "chapter": "3",
+    "section": "The Parliamentary System in India",
+    "speaker": "Shashi Tharoor",
+    "speaker_type": "author",
+    "recall_prompt": "If India’s parliament copies Westminster, does Tharoor give Britain the credit?",
+    "paraphrase": "He admits that democracy took root better in former British colonies than in others. But Indians chose the system themselves, in their own Constituent Assembly, and Britain never intended to give it. Nehru wrote in 1936 that British rule rested on fear.",
+    "so_what": "Separates influence from intention. A strong answer can credit the example without crediting the policy.",
+    "supports": [
+      "concession",
+      "counter-view"
+    ],
+    "argument_lines": [
+      "A",
+      "B"
+    ],
+    "short_quote": "the only sanction is fear",
+    "anchor": "Indians freely chose the parliamentary system themselves in a Constituent",
+    "caution": "The quotation is Nehru’s, from a letter to Lord Lothian.",
+    "tags": [
+      "critical"
+    ],
+    "page": null
+  },
+  {
+    "id": "V1",
+    "book": "tharoor",
+    "chapter": "4",
+    "section": "Opening pages, before the first heading",
+    "speaker": "Lord Elphinstone, quoted by Tharoor",
+    "speaker_type": "archive",
+    "recall_prompt": "What did Lord Elphinstone advise in 1859, and what had just happened?",
+    "paraphrase": "In 1857 Hindu and Muslim soldiers had rebelled together. Two years later Elphinstone, the governor of Bombay, told London that ‘divide and rule’ should be Britain’s motto, as he believed it had been Rome’s. Tharoor takes the Latin for his chapter title.",
+    "so_what": "Evidence of intention from inside the system. The shock of 1857 supplies the motive.",
+    "supports": [
+      "claim",
+      "influence"
+    ],
+    "argument_lines": [
+      "A"
+    ],
+    "short_quote": "Divide et impera was the old Roman maxim",
+    "anchor": "Divide et impera was the old Roman maxim, and it",
+    "caution": "One official’s advice does not prove a single plan followed for ninety years. Tharoor says the phrase came from Philip of Macedon, not from Rome.",
+    "tags": [],
+    "page": null
+  },
+  {
+    "id": "V2",
+    "book": "tharoor",
+    "chapter": "4",
+    "section": "How the Census Undermined Consensus",
+    "speaker": "Shashi Tharoor, using several scholars",
+    "speaker_type": "author",
+    "recall_prompt": "How could counting people divide them?",
+    "paraphrase": "The census of 1872, repeated every ten years from 1881, sorted Indians by religion and caste. Officials found that the lines were often blurred, and fixed them anyway. Tharoor says that people then began to see themselves in those boxes.",
+    "so_what": "Control through knowledge and not only force. A neutral-looking form can change how people act.",
+    "supports": [
+      "claim",
+      "influence"
+    ],
+    "argument_lines": [
+      "A"
+    ],
+    "short_quote": null,
+    "anchor": "undertook first in 1872 and then every ten years from",
+    "caution": "The census did not invent caste or religion. See K3.",
+    "tags": [],
+    "page": null
+  },
+  {
+    "id": "V3",
+    "book": "tharoor",
+    "chapter": "4",
+    "section": "How the Census Undermined Consensus",
+    "speaker": "Shashi Tharoor",
+    "speaker_type": "author",
+    "recall_prompt": "What were ‘martial races’ and ‘criminal tribes’?",
+    "paraphrase": "British labels for whole communities. ‘Martial races’ were thought fit to be soldiers, and regiments were built on caste. People from ‘criminal tribes’ could be searched, moved and detained because of the group they were born into.",
+    "so_what": "Classification decided who got work and who was policed. It turns an idea about race into a rule.",
+    "supports": [
+      "claim"
+    ],
+    "argument_lines": [
+      "A"
+    ],
+    "short_quote": null,
+    "anchor": "inventing extraordinary labels for entire communities, such as ‘martial races’",
+    "caution": "The detail on criminal tribes is in Chapter 3.",
+    "tags": [],
+    "page": null
+  },
+  {
+    "id": "V4",
+    "book": "tharoor",
+    "chapter": "4",
+    "section": "The Hindu-Muslim Divide",
+    "speaker": "Shashi Tharoor",
+    "speaker_type": "author",
+    "recall_prompt": "How did British policy give religion a political role in the early 1900s?",
+    "paraphrase": "Bengal was partitioned in 1905, creating a Muslim-majority province. Tharoor says that the Muslim League was founded in 1906 with British encouragement. Reforms then created separate electorates, in which Muslims voted only for Muslim candidates.",
+    "so_what": "Three steps that turned religion into politics. Risley’s own words show that dividing opponents was an aim.",
+    "supports": [
+      "claim",
+      "short-term",
+      "long-term"
+    ],
+    "argument_lines": [
+      "A"
+    ],
+    "short_quote": "one of our main objects is to split up",
+    "anchor": "one of our main objects is to split up and",
+    "caution": "The quotation is from Herbert Risley, who designed the partition. It was later reversed. See G10.",
+    "tags": [],
+    "page": null
+  },
+  {
+    "id": "V5",
+    "book": "tharoor",
+    "chapter": "4",
+    "section": "Stumbling Towards Armageddon",
+    "speaker": "Shashi Tharoor",
+    "speaker_type": "author",
+    "recall_prompt": "What did the Viceroy do in 1939, and who gained from it?",
+    "paraphrase": "Lord Linlithgow took India to war without asking its elected leaders. Congress ministries resigned, and he accepted the Muslim League as the voice of all Muslims. Its membership grew from 112,000 in 1941 to over two million in 1944.",
+    "so_what": "Links a wartime need to a lasting result. British choices and Congress’s choices both opened the way to partition.",
+    "supports": [
+      "claim",
+      "long-term"
+    ],
+    "argument_lines": [
+      "A",
+      "B"
+    ],
+    "short_quote": null,
+    "anchor": "its membership swelled from 112,000 in 1941 to over 2",
+    "caution": "Most Congress leaders were in jail from 1942. See K4 for their part.",
+    "tags": [],
+    "page": null
+  },
+  {
+    "id": "V6",
+    "book": "tharoor",
+    "chapter": "4",
+    "section": "Quitting India, Creating Pakistan",
+    "speaker": "Shashi Tharoor",
+    "speaker_type": "author",
+    "recall_prompt": "Who drew the borders of India and Pakistan, and at what cost?",
+    "paraphrase": "Sir Cyril Radcliffe, a lawyer on his first visit to India, drew them in forty days. Tharoor says that over a million people died and many millions were displaced. He calls this the direct result of a British policy of division.",
+    "so_what": "The heaviest consequence in the book. Test the word ‘direct’, because V5 and K4 show other causes.",
+    "supports": [
+      "long-term"
+    ],
+    "argument_lines": [
+      "A",
+      "B"
+    ],
+    "short_quote": "Britain could divide but it could no longer rule",
+    "anchor": "a lawyer who had never been to India before and",
+    "caution": "The chapter gives both 17 and 13 million displaced. Write ‘well over ten million’.",
+    "tags": [],
+    "page": null
+  },
+  {
+    "id": "V7",
+    "book": "tharoor",
+    "chapter": "4",
+    "section": "Two Surrenders: The British Give Up and the Congress Gives In",
+    "speaker": "Shashi Tharoor",
+    "speaker_type": "author",
+    "recall_prompt": "What did Nehru accept for the district of Sylhet in 1947?",
+    "paraphrase": "He reluctantly accepted Mountbatten’s proposal for a referendum in Sylhet, a Muslim-majority district. Tharoor gives this one line and does not report the result. Sylhet is where most of the families in Begum’s book come from.",
+    "so_what": "Worth one sentence of context at most. It shows partition being settled place by place.",
+    "supports": [
+      "context"
+    ],
+    "argument_lines": [
+      "A"
+    ],
+    "short_quote": null,
+    "anchor": "and in the Muslim-majority district of Sylhet, gave in on",
+    "caution": "Do not state the result as if Tharoor gives it.",
+    "tags": [],
+    "page": null
+  },
+  {
+    "id": "K3",
+    "book": "tharoor",
+    "chapter": "4",
+    "section": "Caste, Race and Classification",
+    "speaker": "Shashi Tharoor",
+    "speaker_type": "author",
+    "recall_prompt": "What does Tharoor concede about caste?",
+    "paraphrase": "Critics say that Britain cannot be blamed for divisions that were there before it came. He answers ‘fair enough’, but adds that British rule helped to harden caste, which had been more flexible. He allows that this may have been unintended.",
+    "so_what": "Moves the argument from inventing divisions to hardening them. That is easier to defend.",
+    "supports": [
+      "concession",
+      "counter-view"
+    ],
+    "argument_lines": [
+      "A",
+      "B"
+    ],
+    "short_quote": "knowingly or unknowingly",
+    "anchor": "the British can scarcely be blamed for the pre-existing divisions",
+    "caution": null,
+    "tags": [
+      "critical"
+    ],
+    "page": null
+  },
+  {
+    "id": "K4",
+    "book": "tharoor",
+    "chapter": "4",
+    "section": "Stumbling Towards Armageddon",
+    "speaker": "Shashi Tharoor",
+    "speaker_type": "author",
+    "recall_prompt": "Which mistakes does Tharoor say Congress made?",
+    "paraphrase": "He calls the resignation of its ministries in 1939 a monumental blunder. It gave away influence and handed Jinnah his chance. He says that the Quit India campaign of 1942 made things worse, by putting its leaders in jail.",
+    "so_what": "Complicates his own claim that partition was the direct result of British policy. Spotting that tension is first-class work.",
+    "supports": [
+      "concession",
+      "counter-view"
+    ],
+    "argument_lines": [
+      "A",
+      "B"
+    ],
+    "short_quote": "politically it proved a monumental blunder",
+    "anchor": "a point of principle, but politically it proved a monumental",
+    "caution": "Congress also has a share in the loss of Muslim trust after 1937. See K9.",
+    "tags": [
+      "critical"
+    ],
+    "page": null
+  },
+  {
+    "id": "K8",
+    "book": "tharoor",
+    "chapter": "4",
+    "section": "Notes and References",
+    "speaker": "Venkat Dhulipala, cited in a note",
+    "speaker_type": "scholar",
+    "recall_prompt": "Which of Nehru’s claims does one of Tharoor’s own notes challenge?",
+    "paraphrase": "Nehru said that religion was often a cover for vested interests, and that Muslims were ‘only technically a minority’. For the opposite view, a note points to Venkat Dhulipala, for evidence that Muslim separatism had deep roots in society and religion.",
+    "so_what": "A serious challenge, kept in the small print: British policy may not have been the only source of separatism. Use it for ‘how convincing’.",
+    "supports": [
+      "counter-view"
+    ],
+    "argument_lines": [
+      "A"
+    ],
+    "short_quote": null,
+    "anchor": "evidence for the idea that Muslim separatist consciousness had deep",
+    "caution": "You know this only from Tharoor’s note. Write ‘Tharoor’s own notes point to…’.",
+    "tags": [
+      "critical"
+    ],
+    "page": null
+  },
+  {
+    "id": "M5",
+    "book": "tharoor",
+    "chapter": "5",
+    "section": "The Brutish Raj",
+    "speaker": "Shashi Tharoor",
+    "speaker_type": "author",
+    "recall_prompt": "What does Tharoor admit about writing on Jallianwala Bagh?",
+    "paraphrase": "He says that no Indian can be objective about the massacre and what followed, so he lets the American Will Durant describe the punishments. He has already described the shooting himself, in strong language.",
+    "so_what": "Honest about his position, and also a tactic. Does quoting an outsider solve the problem, or only move it?",
+    "supports": [
+      "method",
+      "concession"
+    ],
+    "argument_lines": [
+      "A",
+      "C"
+    ],
+    "short_quote": "impossible for an Indian to write objectively",
+    "anchor": "since it is impossible for an Indian to write objectively",
+    "caution": null,
+    "tags": [
+      "critical"
+    ],
+    "page": null
+  },
+  {
+    "id": "F1",
+    "book": "tharoor",
+    "chapter": "5",
+    "section": "Feast and Famine: The British and ‘Starving India’",
+    "speaker": "Shashi Tharoor",
+    "speaker_type": "author",
+    "recall_prompt": "How many famine deaths does Tharoor blame on British rule, and how firm is the figure?",
+    "paraphrase": "He puts it at 30 to 35 million. Later in the chapter he writes ‘well over 35 million’, and once he counts epidemics too. Using Amartya Sen, he argues that famine ended when India had a democracy and a free press.",
+    "so_what": "Shows the scale of the charge. Sen’s argument about democracy is stronger than any total.",
+    "supports": [
+      "claim"
+    ],
+    "argument_lines": [
+      "A"
+    ],
+    "short_quote": null,
+    "anchor": "between 30 and 35 million Indians needlessly died of starvation",
+    "caution": "Always write ‘Tharoor puts it at’. He takes many of these figures from Durant. ‘British Colonial Holocaust’ is his phrase. Report it, but do not adopt it.",
+    "tags": [],
+    "page": null
+  },
+  {
+    "id": "F2",
+    "book": "tharoor",
+    "chapter": "5",
+    "section": "Feast and Famine: The British and ‘Starving India’",
+    "speaker": "Shashi Tharoor",
+    "speaker_type": "author",
+    "recall_prompt": "Which three ideas were used to justify doing little about famine?",
+    "paraphrase": "Free trade: leave the market alone. Malthus: hunger corrects overpopulation. Thrift: spend only what is budgeted. In the Orissa famine of 1866 a million or more people died while 200 million pounds of rice went to Britain.",
+    "so_what": "Explains neglect through ideas and not only cruelty. Tharoor says the main problem was that people could not buy food, not that none existed.",
+    "supports": [
+      "influence",
+      "claim"
+    ],
+    "argument_lines": [
+      "A"
+    ],
+    "short_quote": null,
+    "anchor": "the British insouciantly exported 200 million pounds of rice to",
+    "caution": "The chapter gives both one million and one and a half million deaths in Orissa.",
+    "tags": [],
+    "page": null
+  },
+  {
+    "id": "F3",
+    "book": "tharoor",
+    "chapter": "5",
+    "section": "Feast and Famine: The British and ‘Starving India’",
+    "speaker": "Shashi Tharoor, using Mike Davis",
+    "speaker_type": "author",
+    "recall_prompt": "What was the ‘Temple wage’?",
+    "paraphrase": "In the famine of 1876–77 Viceroy Lytton sent Sir Richard Temple to Madras to cut the cost of relief. Starving people did hard labour for too little food, while grain was still exported and taxes went up.",
+    "so_what": "Relief itself did harm. Temple had once imported rice for the starving and was attacked for it, so the system shaped the man.",
+    "supports": [
+      "claim",
+      "short-term"
+    ],
+    "argument_lines": [
+      "A"
+    ],
+    "short_quote": null,
+    "anchor": "Lytton dispatched an official named Sir Richard Temple to Madras",
+    "caution": "Leave out Davis’s comparison with a Nazi camp. It distracts from the point.",
+    "tags": [],
+    "page": null
+  },
+  {
+    "id": "F4",
+    "book": "tharoor",
+    "chapter": "5",
+    "section": "Feast and Famine: The British and ‘Starving India’",
+    "speaker": "Shashi Tharoor, using Madhusree Mukerjee",
+    "speaker_type": "author",
+    "recall_prompt": "What part does Tharoor say Churchill played in the Bengal famine of 1943?",
+    "paraphrase": "He says that Churchill ordered food away from Bengal to soldiers and to stockpiles in Europe, and that offers of American and Canadian aid were refused. The high prices paid to feed troops also put grain out of reach.",
+    "so_what": "Wartime need and contempt for Indians work together. It is a serious charge against one man, so name the source.",
+    "supports": [
+      "claim",
+      "short-term"
+    ],
+    "argument_lines": [
+      "A"
+    ],
+    "short_quote": null,
+    "anchor": "deliberately ordered the diversion of food from starving Indian civilians",
+    "caution": "Deaths are close to 3 million in one place and nearly 4 million in another. Write ‘around three million or more; estimates vary’.",
+    "tags": [],
+    "page": null
+  },
+  {
+    "id": "F5",
+    "book": "tharoor",
+    "chapter": "5",
+    "section": "Forced Migration: Transportation and Indentured Labour",
+    "speaker": "Shashi Tharoor",
+    "speaker_type": "author",
+    "recall_prompt": "How did empire move Indians around the world?",
+    "paraphrase": "Convicts were transported to work in places such as Singapore. After slavery ended, labourers on fixed contracts went to Mauritius, the Caribbean, Fiji and South Africa. Tharoor gives a range of 1.9 to 3.5 million people, and says that few ever returned.",
+    "so_what": "Empire moved people to where it needed labour, and changed the population of many countries.",
+    "supports": [
+      "claim",
+      "long-term"
+    ],
+    "argument_lines": [
+      "A"
+    ],
+    "short_quote": null,
+    "anchor": "Some 1.9 to 3.5 million Indians (the numbers vary in",
+    "caution": "Some signed up by choice, often because they were poor. Tharoor says that most had no real choice.",
+    "tags": [],
+    "page": null
+  },
+  {
+    "id": "F6",
+    "book": "tharoor",
+    "chapter": "5",
+    "section": "The Brutish Raj",
+    "speaker": "Shashi Tharoor",
+    "speaker_type": "author",
+    "recall_prompt": "What happened at Jallianwala Bagh in April 1919, and how was General Dyer treated afterwards?",
+    "paraphrase": "Dyer’s soldiers fired 1,650 rounds, without warning, into an unarmed crowd in a walled garden in Amritsar. Officially, at least 379 people died. The House of Commons censured him, the House of Lords cleared him, and supporters raised £26,317 for him.",
+    "so_what": "The reward matters as much as the shooting. It lets Tharoor argue that Dyer was not an exception.",
+    "supports": [
+      "claim",
+      "long-term"
+    ],
+    "argument_lines": [
+      "A"
+    ],
+    "short_quote": null,
+    "anchor": "they had used 1,650 rounds, killed at least 379 people",
+    "caution": "Write ‘at least 379, the official figure’. The Congress inquiry put it far higher. Tharoor says Britons in India ran the fund. Other accounts say a British newspaper did.",
+    "tags": [],
+    "page": null
+  },
+  {
+    "id": "B1",
+    "book": "tharoor",
+    "chapter": "6",
+    "section": "The Great Indian Railway Bizarre",
+    "speaker": "Shashi Tharoor",
+    "speaker_type": "author",
+    "recall_prompt": "Who carried the risk of building India’s railways, and who took the return?",
+    "paraphrase": "British investors are guaranteed 5 per cent a year, with any shortfall paid from Indian taxes. In the 1850s and 1860s a mile costs about £18,000 on average, against about £2,000 in the United States.",
+    "so_what": "Shows purpose through a contract, not only through motive. British capital was rewarded whether or not the line served Indians.",
+    "supports": [
+      "claim",
+      "influence"
+    ],
+    "argument_lines": [
+      "A",
+      "B"
+    ],
+    "short_quote": "private enterprise at public risk",
+    "anchor": "the government guaranteed returns on capital of 5 per cent",
+    "caution": "The quoted phrase comes from the time, and Tharoor does not name who said it. Give the cost figures to Tharoor.",
+    "tags": [],
+    "page": null
+  },
+  {
+    "id": "B4",
+    "book": "tharoor",
+    "chapter": "6",
+    "section": "Education and the English Language",
+    "speaker": "Shashi Tharoor, quoting Thomas Macaulay",
+    "speaker_type": "author",
+    "recall_prompt": "Whom did Macaulay want to teach in English, and what did Indians do with the language?",
+    "paraphrase": "Macaulay’s 1835 Minute aims to form a small class of interpreters between the British and the millions they governed. Tharoor puts literacy at 16 per cent in 1947, and says Indians turned English into a tool of liberation themselves.",
+    "so_what": "The clearest case of a benefit that outgrew its purpose. He credits Indian use, not British design.",
+    "supports": [
+      "claim",
+      "long-term"
+    ],
+    "argument_lines": [
+      "B"
+    ],
+    "short_quote": "to their credit, not by British design",
+    "anchor": "form a class who may be interpreters between us and",
+    "caution": "The interpreters phrase is Macaulay’s. Tharoor quotes it in order to criticise it.",
+    "tags": [],
+    "page": null
+  },
+  {
+    "id": "B6",
+    "book": "tharoor",
+    "chapter": "6",
+    "section": "Tea Without Sympathy",
+    "speaker": "Shashi Tharoor",
+    "speaker_type": "author",
+    "recall_prompt": "What does Tharoor give the British ‘full credit’ for, and why is that surprising?",
+    "paraphrase": "Tea was grown in India for Britain. Traders sold it widely to Indians only when British demand fell in the 1930s. Tharoor still gives full credit, and says it is hard to argue that tea would have spread without colonisation.",
+    "so_what": "It fits his rule about purpose, yet breaks his usual claim that India would have got there alone.",
+    "supports": [
+      "concession",
+      "counter-view"
+    ],
+    "argument_lines": [
+      "B"
+    ],
+    "short_quote": "Full credit, then, to the British",
+    "anchor": "it is difficult to argue that one could have had",
+    "caution": "The tone is partly playful. At the end of the section he half takes it back: Argentina grew tea without British rule.",
+    "tags": [
+      "critical"
+    ],
+    "page": null
+  },
+  {
+    "id": "B10",
+    "book": "tharoor",
+    "chapter": "6",
+    "section": "The Great Indian Railway Bizarre",
+    "speaker": "Lord Hardinge, quoted by Tharoor",
+    "speaker_type": "archive",
+    "recall_prompt": "What reasons did Lord Hardinge give for building railways in 1843?",
+    "paraphrase": "He said that they would help the commerce, government and military control of India. Ten years later Lord Dalhousie described India as a market for British goods and a source of raw materials. Neither quotation mentions what Indians needed.",
+    "so_what": "Evidence of purpose from before any line opened. It is stronger than a motive guessed afterwards.",
+    "supports": [
+      "claim",
+      "influence"
+    ],
+    "argument_lines": [
+      "A",
+      "B"
+    ],
+    "short_quote": "to the commerce, government and military control of the country",
+    "anchor": "to the commerce, government and military control of the country",
+    "caution": null,
+    "tags": [],
+    "page": null
+  },
+  {
+    "id": "B2",
+    "book": "tharoor",
+    "chapter": "6",
+    "section": "The Great Indian Railway Bizarre",
+    "speaker": "Shashi Tharoor",
+    "speaker_type": "author",
+    "recall_prompt": "How did race shape travel and work on the railways?",
+    "paraphrase": "Indians were packed into bare third-class carriages. Their fares became the companies’ main source of profit, because British traders kept freight charges low. Key jobs, from board directors to ticket collectors, went to Europeans on European pay.",
+    "so_what": "Everyday evidence to put beside the contract in B1. The same line served two groups very differently.",
+    "supports": [
+      "claim"
+    ],
+    "argument_lines": [
+      "A",
+      "B"
+    ],
+    "short_quote": null,
+    "anchor": "third-class passengers’ fares were made the railway companies’ principal source",
+    "caution": null,
+    "tags": [],
+    "page": null
+  },
+  {
+    "id": "B3",
+    "book": "tharoor",
+    "chapter": "6",
+    "section": "The Great Indian Railway Bizarre",
+    "speaker": "Shashi Tharoor",
+    "speaker_type": "author",
+    "recall_prompt": "Why, according to Tharoor, did India stop building its own locomotives?",
+    "paraphrase": "Tharoor says that workshops at Jamalpur and Ajmer began building them in 1878, as good as British ones and much cheaper. He says that an Act of Parliament stopped the work in 1912, and that India then depended on imports.",
+    "so_what": "In his account a rule, not a lack of skill, ended an industry. It repeats the pattern of cloth, ships and steel.",
+    "supports": [
+      "claim",
+      "long-term"
+    ],
+    "argument_lines": [
+      "A",
+      "B"
+    ],
+    "short_quote": null,
+    "anchor": "explicitly making it impossible for Indian workshops to design and",
+    "caution": "Disputed. In 1957 India’s railway minister told parliament that Ajmer had built engines until 1950. Always write ‘Tharoor says’.",
+    "tags": [],
+    "page": null
+  },
+  {
+    "id": "B5",
+    "book": "tharoor",
+    "chapter": "6",
+    "section": "Textual Harassment",
+    "speaker": "Shashi Tharoor",
+    "speaker_type": "author",
+    "recall_prompt": "What does Tharoor admit about the English language?",
+    "paraphrase": "He calls it Britain’s most valuable and lasting legacy, and sees the irony of attacking the empire in English. He is grateful for the language but not for the exploitation that came with it. Indians made it a language of nationalism.",
+    "so_what": "His most generous concession. He still separates enjoying a result from thanking the ruler.",
+    "supports": [
+      "concession",
+      "long-term"
+    ],
+    "argument_lines": [
+      "A",
+      "B"
+    ],
+    "short_quote": "Britain’s most valuable and abiding legacy to India",
+    "anchor": "English was undoubtedly Britain’s most valuable and abiding legacy to",
+    "caution": "Use it with B4, which gives Macaulay’s aim.",
+    "tags": [
+      "critical"
+    ],
+    "page": null
+  },
+  {
+    "id": "B7",
+    "book": "tharoor",
+    "chapter": "6",
+    "section": "The Indian Game of Cricket",
+    "speaker": "Shashi Tharoor",
+    "speaker_type": "author",
+    "recall_prompt": "How does Tharoor use cricket in his argument?",
+    "paraphrase": "The British brought cricket to India, and Indians made it their own and a way to beat their rulers. But Tharoor says that a British-run tournament with separate Hindu, Muslim and Parsi teams reminded players of their differences.",
+    "so_what": "Links culture to divide and rule. A benefit can carry a policy inside it.",
+    "supports": [
+      "claim",
+      "concession"
+    ],
+    "argument_lines": [
+      "A",
+      "B"
+    ],
+    "short_quote": null,
+    "anchor": "organizing a ‘Quadrangular Tournament’ that pitted teams of Hindus, Muslims,",
+    "caution": null,
+    "tags": [],
+    "page": null
+  },
+  {
+    "id": "B9",
+    "book": "tharoor",
+    "chapter": "7",
+    "section": "Imperial Pretensions, Colonial Consequences",
+    "speaker": "Shashi Tharoor",
+    "speaker_type": "author",
+    "recall_prompt": "On what terms does Tharoor accept that British rule brought India some benefits?",
+    "paraphrase": "He is happy to acknowledge benefits, but only as by-products never intended to help Indians. His examples are the railways and irrigation, which he says added some twenty million acres of farmland. The balance still weighs heavily against empire.",
+    "so_what": "His test in one sentence: judge a policy by whom it was meant to serve, not by who later used it.",
+    "supports": [
+      "claim",
+      "method",
+      "concession"
+    ],
+    "argument_lines": [
+      "A",
+      "B"
+    ],
+    "short_quote": "only as by-products",
+    "anchor": "happy to acknowledge them, but only as by-products, and not",
+    "caution": "Leave out his comparison with France. Twenty million acres is about a seventh of its area. He adds that almost all of this land is now in Pakistan.",
+    "tags": [
+      "critical"
+    ],
+    "page": null
+  },
+  {
+    "id": "K1",
+    "book": "tharoor",
+    "chapter": "7",
+    "section": "Opening pages, before the first heading",
+    "speaker": "Shashi Tharoor",
+    "speaker_type": "author",
+    "recall_prompt": "Which official does Tharoor single out for good work, and what limit does he put on that praise?",
+    "paraphrase": "He says he does not want to discredit everything Britain did. Sir Arthur Cotton’s dam on the Godavari irrigated over 1.5 million acres and is still celebrated. But such people eased the crime of empire. They did not justify it.",
+    "so_what": "Separates good individuals from a bad system. It sits awkwardly with his later claim that there are ‘simply no examples’ of Britain putting Indians first.",
+    "supports": [
+      "concession",
+      "counter-view"
+    ],
+    "argument_lines": [
+      "A",
+      "B"
+    ],
+    "short_quote": "alleviated, rather than justified",
+    "anchor": "built a dam across the Godavari that irrigated over 1.5",
+    "caution": "‘Simply no examples’ comes later in the chapter, under ‘The Moral Barrier’.",
+    "tags": [
+      "critical"
+    ],
+    "page": null
+  },
+  {
+    "id": "A1",
+    "book": "tharoor",
+    "chapter": "7",
+    "section": "Imperial Pretensions, Colonial Consequences",
+    "speaker": "Shashi Tharoor",
+    "speaker_type": "author",
+    "recall_prompt": "What did a 2014 poll find about the British empire, and how does Tharoor use it?",
+    "paraphrase": "In a YouGov poll, 59 per cent called the empire something to be proud of, and 19 per cent were ashamed of it. Tharoor connects this with Paul Gilroy’s phrase ‘postcolonial melancholia’, a yearning for past glory.",
+    "so_what": "Shows that the book is aimed at how Britain remembers empire now, and not only at the past.",
+    "supports": [
+      "context",
+      "long-term"
+    ],
+    "argument_lines": [
+      "C"
+    ],
+    "short_quote": null,
+    "anchor": "A 2014 YouGov poll revealed that 59 per cent of",
+    "caution": "The poll is from 2014. Do not write ‘today’.",
+    "tags": [],
+    "page": null
+  },
+  {
+    "id": "K5",
+    "book": "tharoor",
+    "chapter": "7",
+    "section": "Imperial Pretensions, Colonial Consequences",
+    "speaker": "Shashi Tharoor",
+    "speaker_type": "author",
+    "recall_prompt": "Whom does Tharoor hold responsible for India’s closed economy after 1947?",
+    "paraphrase": "Nationalists linked foreign business with conquest, so independent India shut it out for some forty-five years, and its economy suffered. Tharoor says that Britain cannot be blamed for choices that Indians made in reaction to British rule.",
+    "so_what": "Sets a limit on the case against empire. Slow growth after 1947 needs more than one cause.",
+    "supports": [
+      "concession",
+      "counter-view"
+    ],
+    "argument_lines": [
+      "A",
+      "B"
+    ],
+    "short_quote": "history sometimes teaches the wrong lessons",
+    "anchor": "One cannot blame the British for the choices Indians themselves",
+    "caution": null,
+    "tags": [
+      "critical"
+    ],
+    "page": null
+  },
+  {
+    "id": "B8",
+    "book": "tharoor",
+    "chapter": "7",
+    "section": "The Moral Barrier",
+    "speaker": "Shashi Tharoor",
+    "speaker_type": "author",
+    "recall_prompt": "How did the government of India profit from opium?",
+    "paraphrase": "Growing and selling opium were government monopolies. In 1930 Durant found 7,000 government-owned shops. The legislature had passed a ban in 1921, but the government refused to act on it. Tharoor says that a ninth of its revenue came from drugs.",
+    "so_what": "Profit set against a vote by elected Indians. It tests the claim that Britain was preparing India for self-government.",
+    "supports": [
+      "claim"
+    ],
+    "argument_lines": [
+      "A",
+      "B"
+    ],
+    "short_quote": null,
+    "anchor": "Durant found 7,000 opium shops in India, every single one",
+    "caution": null,
+    "tags": [],
+    "page": null
+  },
+  {
+    "id": "M4",
+    "book": "tharoor",
+    "chapter": "7",
+    "section": "The Moral Barrier",
+    "speaker": "Shashi Tharoor",
+    "speaker_type": "author",
+    "recall_prompt": "How does Tharoor answer the argument that people in the past had different standards?",
+    "paraphrase": "He shows that people condemned the policy at the time. Indian nationalists, foreign delegates and observers all attacked opium sales. Macaulay had told the House of Commons in 1833 that Britain would never drug a whole people.",
+    "so_what": "A method worth copying: answer ‘those were different times’ with voices from those times.",
+    "supports": [
+      "method",
+      "counter-view"
+    ],
+    "argument_lines": [
+      "A",
+      "C"
+    ],
+    "short_quote": null,
+    "anchor": "the British were roundly condemned during their execution of their",
+    "caution": null,
+    "tags": [],
+    "page": null
+  },
+  {
+    "id": "K6",
+    "book": "tharoor",
+    "chapter": "8",
+    "section": "Opening pages, before the first heading",
+    "speaker": "Shashi Tharoor",
+    "speaker_type": "author",
+    "recall_prompt": "What does Tharoor say he is not arguing about India’s problems today?",
+    "paraphrase": "He does not blame Britain for everything that is wrong in India now, or excuse India’s own failures. He says that blame for colonial wrongs has a time limit but memory does not, and that understanding the past is a duty.",
+    "so_what": "A limit that he sets himself. It works well in a conclusion that weighs the whole case.",
+    "supports": [
+      "concession"
+    ],
+    "argument_lines": [
+      "A",
+      "C"
+    ],
+    "short_quote": "none on human memory",
+    "anchor": "I do not seek to blame the British for everything",
+    "caution": null,
+    "tags": [
+      "critical"
+    ],
+    "page": null
+  },
+  {
+    "id": "K9",
+    "book": "tharoor",
+    "chapter": "4",
+    "section": "Stumbling Towards Armageddon",
+    "speaker": "Shashi Tharoor",
+    "speaker_type": "author",
+    "recall_prompt": "How did Congress lose the trust of many Muslims after the 1937 elections?",
+    "paraphrase": "It governed many provinces, and without meaning to it alarmed many Muslims, who feared being outvoted for ever in a mostly Hindu country. Tharoor says that its leaders hardly noticed, and did too little to calm those fears.",
+    "so_what": "A cause of partition that was not a British policy. It sits awkwardly with his claim that partition was Britain’s doing.",
+    "supports": [
+      "concession",
+      "counter-view"
+    ],
+    "argument_lines": [
+      "A",
+      "B"
+    ],
+    "short_quote": null,
+    "anchor": "unwittingly increased Muslim concern, even alarm, about the implications of",
+    "caution": "Tharoor also says that the Viceroy built up Jinnah in 1939. He blames both sides.",
+    "tags": [
+      "critical"
+    ],
+    "page": null
+  },
+  {
+    "id": "A2",
+    "book": "tharoor",
+    "chapter": "8",
+    "section": "Returning the Jewel in the Crown",
+    "speaker": "Shashi Tharoor",
+    "speaker_type": "author",
+    "recall_prompt": "What does Tharoor think Britain should do about the past?",
+    "paraphrase": "He says that no fair sum could be worked out and paid. He once suggested a pound a year as a symbol, but says it may not be practical. He prefers an apology, honest teaching in British schools, and the return of some looted treasures.",
+    "so_what": "Moves the argument from money to memory. It gives you a proposal to judge.",
+    "supports": [
+      "long-term",
+      "claim"
+    ],
+    "argument_lines": [
+      "C"
+    ],
+    "short_quote": "no accurate figure is payable and no payable figure is credible",
+    "anchor": "no accurate figure is payable and no payable figure is",
+    "caution": null,
+    "tags": [],
+    "page": null
+  },
+  {
+    "id": "A3",
+    "book": "tharoor",
+    "chapter": "8",
+    "section": "Returning the Jewel in the Crown",
+    "speaker": "Shashi Tharoor",
+    "speaker_type": "author",
+    "recall_prompt": "Why does Tharoor reject the idea that the Kohinoor diamond was a gift?",
+    "paraphrase": "The child ruler Duleep Singh handed it to Queen Victoria after Britain had defeated the Sikhs and taken Punjab in 1849. In 2016 India’s own government lawyer said that it had not been stolen. Tharoor replies that the boy had no choice.",
+    "so_what": "A small object that carries a large argument about consent. Other countries claim it too, so returning it is not simple.",
+    "supports": [
+      "long-term",
+      "claim"
+    ],
+    "argument_lines": [
+      "C"
+    ],
+    "short_quote": null,
+    "anchor": "child Sikh heir Maharaja Duleep Singh, who simply had no",
+    "caution": "Write ‘when Tharoor was writing’.",
+    "tags": [],
+    "page": null
+  },
+  {
+    "id": "A4",
+    "book": "tharoor",
+    "chapter": "8",
+    "section": "Resisting Colonialism: The Appeal of Gandhism",
+    "speaker": "Shashi Tharoor",
+    "speaker_type": "author",
+    "recall_prompt": "When does Tharoor think that non-violent protest works?",
+    "paraphrase": "Only against opponents who can be shamed, such as a democracy with a free press. He says that it could have done nothing for Jews under Hitler. He adds that revolts by Indian soldiers and sailors also helped to end British rule.",
+    "so_what": "An awkward compliment to Britain, and a challenge to any essay that gives Gandhi all the credit.",
+    "supports": [
+      "concession",
+      "counter-view"
+    ],
+    "argument_lines": [
+      "A",
+      "B"
+    ],
+    "short_quote": "capable of being shamed into conceding defeat",
+    "anchor": "It could only work against opponents vulnerable to a loss",
+    "caution": "The book dates the naval mutiny to 1945. It began in February 1946.",
+    "tags": [
+      "critical"
+    ],
+    "page": null
+  },
+  {
+    "id": "A5",
+    "book": "tharoor",
+    "chapter": "8",
+    "section": "Cast a Long Shadow: The Residual Problems of Colonialism",
+    "speaker": "Shashi Tharoor",
+    "speaker_type": "author",
+    "recall_prompt": "Which unfinished conflicts does Tharoor trace to colonial rule?",
+    "paraphrase": "India and Pakistan above all. He also names Cyprus, Palestine, the borders of the Sykes–Picot Agreement of 1916, and Rwanda, where Belgian rulers fixed the line between Hutus and Tutsis. He warns today’s leaders not to use this as an excuse.",
+    "so_what": "Widens the case beyond Britain and India. One sentence is enough in an essay about India.",
+    "supports": [
+      "long-term"
+    ],
+    "argument_lines": [
+      "C"
+    ],
+    "short_quote": null,
+    "anchor": "the Belgian classification of Hutus and Tutsis in Rwanda and",
+    "caution": null,
+    "tags": [],
+    "page": null
+  },
+  {
+    "id": "A6",
+    "book": "tharoor",
+    "chapter": "8",
+    "section": "Cast a Long Shadow: The Residual Problems of Colonialism",
+    "speaker": "Shashi Tharoor",
+    "speaker_type": "author",
+    "recall_prompt": "How does Tharoor connect the idea of ‘martial races’ to Pakistan’s army?",
+    "paraphrase": "British recruiting was so uneven that in 1947 Pakistan received 30 per cent of the army with 21 per cent of the people. Its first budget gave the forces three-quarters. Tharoor says that so large an army had to invent a threat to justify itself.",
+    "so_what": "A chain that you can test link by link, from a colonial idea to a modern army.",
+    "supports": [
+      "long-term",
+      "claim"
+    ],
+    "argument_lines": [
+      "A",
+      "C"
+    ],
+    "short_quote": null,
+    "anchor": "With 21 per cent of India’s population and 17 per",
+    "caution": "Contested. Tharoor was an Indian member of parliament when he wrote this, and he gives no Pakistani view. Write ‘Tharoor argues’.",
+    "tags": [],
+    "page": null
+  }
+]

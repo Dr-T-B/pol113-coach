@@ -1,0 +1,219 @@
+{
+  "id": "LS07",
+  "code": "T2",
+  "title": "Tharoor, Chapter 2: Did the British Give India Political Unity?",
+  "book": "tharoor",
+  "chapter": "2",
+  "day": "2026-12-31",
+  "minutes": 35,
+  "outcomes": [
+    "LO1",
+    "LO7"
+  ],
+  "cards": [
+    "G1",
+    "G2",
+    "G3",
+    "G4",
+    "G5",
+    "G9",
+    "G10",
+    "K7",
+    "M3"
+  ],
+  "student": {
+    "lesson_question": "If British rule brought order and left a democracy, why does Tharoor give it so little credit?",
+    "recall": {
+      "minutes": 5,
+      "intro": "From Lesson 6. Write your answers before you look back.",
+      "prompts": [
+        "How did a trading company become a tax collector?",
+        "How did tariffs damage Bengal’s textile trade?",
+        "How do defenders of empire explain India’s industrial decline, and how does Tharoor reply?"
+      ]
+    },
+    "priority_reading": {
+      "minutes": 6,
+      "passages": [
+        {
+          "section": "Indians in Imperial Service",
+          "from": "Lord Lytton, writing confidentially as viceroy in 1878",
+          "to": "by dismissal from its employment.",
+          "look_for": "What a viceroy admits in private, and what then happens to one man."
+        },
+        {
+          "section": "British Governance, the Swadeshi Movement and the Advent of Mahatma Gandhi",
+          "from": "Britain’s motives may have been entirely selfish",
+          "to": "if only because they had no choice.",
+          "look_for": "The concession. What exactly does he accept, and how does he limit it?"
+        }
+      ],
+      "optional": {
+        "section": "British Governance, the Swadeshi Movement and the Advent of Mahatma Gandhi",
+        "from": "Since such approaches never worked, the national movement",
+        "to": "the British reversed the Partition.",
+        "look_for": "If you have two more minutes: what made this protest work?"
+      }
+    },
+    "notes": {
+      "minutes": 8,
+      "sections": [
+        {
+          "heading": "What the chapter argues",
+          "paragraphs": [
+            "Britain is often given credit for uniting India and teaching it democracy. Tharoor rejects both claims. Unity, he says, was an old Indian idea (G1). And British rule took apart institutions that could have grown into something of India’s own (G2)."
+          ]
+        },
+        {
+          "heading": "How he makes the case",
+          "paragraphs": [
+            "He holds promises against practice. In 1858 Queen Victoria promises office to Indians of any race or creed. By 1930, on Will Durant’s figure, they hold 4 per cent of the top posts (G3). In the First World War Indians expect self-government in return for their support. In 1919 they get the Rowlatt Act (G5).",
+            "Wherever he can, he uses British voices to do it. A viceroy’s private letter does more damage than an Indian complaint, because it comes from the other side.",
+            "He also imagines another history, in which Indian rulers unite the country without Britain. This is a counterfactual. He admits that it cannot be proved, then relies on it anyway (M3)."
+          ]
+        },
+        {
+          "heading": "Three pieces of evidence to know well",
+          "paragraphs": [
+            "Lytton’s confession (G9). In 1878 the Viceroy writes privately that Britain had to choose between ‘prohibiting them and cheating them’, and chose the less honest course. This is direct evidence of intention, from the top.",
+            "Banerjea (G4). He passes the exam, is posted to Sylhet, and is dismissed in 1874 for a minor slip. He goes on to lead the Indian National Congress. Exclusion turns an official into an opponent.",
+            "The partition of 1905 (G10). Opponents in Bengal answer with swadeshi: buying Indian goods and boycotting British ones. Tharoor says that sales fall and Britain gives way. It is one of the clearest cases in the book of Indians changing policy themselves. Not everyone agreed, though: Chapter 4 says that some Muslim leaders came to support the partition."
+          ]
+        },
+        {
+          "heading": "One thing to question",
+          "paragraphs": [
+            "Tharoor accepts that British rule brought law and order, and that many former British colonies became democracies (K7). He denies credit because that was not the aim. Is that fair? If a result is good, does the motive matter? He would probably say that credit belongs to the Indians who built the democracy. On unity, a shared culture is not the same as one state with one government. He shows that people imagined India. He cannot show that they would have governed it as one country."
+          ]
+        },
+        {
+          "heading": "Link to the exam",
+          "paragraphs": [
+            "Use this chapter for questions about resistance, and for ‘how convincing’. The move to copy is his own: grant the point, then limit it. ‘British rule brought order, but …’ is a stronger opening than pretending it did not."
+          ]
+        }
+      ]
+    },
+    "key_terms": [
+      {
+        "term": "Proclamation of 1858",
+        "meaning": "Queen Victoria’s statement of how India would be ruled after the Crown took over from the Company."
+      },
+      {
+        "term": "Indian Civil Service",
+        "meaning": "The small group of senior officials who ran British India."
+      },
+      {
+        "term": "Viceroy",
+        "meaning": "The monarch’s representative and head of government in British India."
+      },
+      {
+        "term": "Counterfactual",
+        "meaning": "An argument about what would have happened if events had gone differently."
+      },
+      {
+        "term": "Swadeshi",
+        "meaning": "Relying on Indian-made goods, used as a form of protest."
+      },
+      {
+        "term": "Rowlatt Act",
+        "meaning": "A law of 1919 allowing arrest on suspicion, detention without trial and secret trials."
+      }
+    ],
+    "task": {
+      "minutes": 12,
+      "title": "Grant it, then limit it",
+      "instructions": [
+        "The question: on the evidence of this chapter, how much credit does Britain deserve for Indian democracy? Decide on a one-sentence answer (2 minutes).",
+        "Write one paragraph of about 120 words. Start with something that Tharoor concedes, then use one case of promise against practice (8 minutes).",
+        "End with a judgement that has a limit in it, using a word such as ‘partly’, ‘only’ or ‘unless’ (2 minutes)."
+      ]
+    },
+    "exit_check": {
+      "minutes": 4,
+      "questions": [
+        "What did Lytton admit in 1878, and why is it such useful evidence?",
+        "What did the swadeshi campaign achieve?",
+        "What can Tharoor not prove about Indian unity?"
+      ]
+    },
+    "task_check": [
+      "Your opening should grant something real, such as law and order (K7).",
+      "**Promise against practice:** use the civil service (G3, G9) or the First World War (G5).",
+      "**A judgement with a limit might be:** Britain deserves some credit for the framework, but only as a by-product of a system designed to keep power in British hands.",
+      "**To lift it:** separate credit for results from credit for intentions. They are different questions."
+    ]
+  },
+  "tutor": {
+    "aim": "She can use Tharoor’s own concessions to write a balanced judgement.",
+    "before_you_start": [
+      "Read the two priority passages. They are short.",
+      "This is the longest day. If she is tired, use the 15-minute version and leave the task until tomorrow."
+    ],
+    "opening": "Ask her: if someone helps you by accident while helping themselves, do you owe them thanks? Let her argue it. Then say that this is Tharoor’s question about Britain.",
+    "questions_timing": "She can read the teaching notes in about three minutes. Use the other five for two of these questions, and keep the rest for after the task.",
+    "questions": [
+      {
+        "ask": "Why is Lytton’s letter stronger evidence than anything Tharoor could say?",
+        "strong": "It is private, from the head of the government, and against his own side’s interest. He had no reason to invent it.",
+        "weak": "‘Because it is a primary source.’ True, but ask what kind.",
+        "follow_up": "Where would you put it in an essay: at the start, or as the final blow?"
+      },
+      {
+        "ask": "What does Banerjea’s story add that the 4 per cent figure does not?",
+        "strong": "The figure shows the pattern. The story shows how exclusion worked, and what it led to.",
+        "weak": "‘It makes it more human.’ Ask what we learn from it.",
+        "follow_up": "Why might it interest a reader of Begum? (He was posted to Sylhet.)"
+      },
+      {
+        "ask": "Tharoor admits his alternative history cannot be proved. Why does he still use it?",
+        "strong": "His opponents rely on one too: that India would have stayed divided or backward. He is showing that theirs is no safer than his.",
+        "weak": "‘Because he believes it.’",
+        "follow_up": "Does the admission make you trust him more?"
+      },
+      {
+        "ask": "Does a good result deserve credit if nobody intended it?",
+        "strong": "Any reasoned view. For example: credit for outcomes and blame for intentions are different questions, and Tharoor is mostly answering the second.",
+        "weak": "A yes or a no without a reason.",
+        "follow_up": "Which of those two questions would an examiner be asking?"
+      }
+    ],
+    "mistakes": [
+      {
+        "mistake": "She leaves out the concession because it seems to hurt the argument.",
+        "correction": "Show her that Tharoor makes it himself. Conceding a point and limiting it scores better than hiding it."
+      },
+      {
+        "mistake": "She treats ‘India’ and ‘the British’ as single people with one mind.",
+        "correction": "Ask which Indians and which British. Lytton, Banerjea and Bengali boycotters are better subjects for a sentence."
+      }
+    ],
+    "recall_answers": [
+      {
+        "answer": "Plassey in 1757 gave it control of Bengal. In August 1765 it gained the right to collect revenue in Bengal, Bihar and Orissa.",
+        "card": "E1"
+      },
+      {
+        "answer": "Duties of 70 to 80 per cent on Indian cloth, while British goods entered India free. Dhaka shrank from several hundred thousand people to about fifty thousand.",
+        "card": "E2"
+      },
+      {
+        "answer": "Machines ended hand weaving everywhere, and India missed the bus. He says a free India could have used tariffs and imported technology.",
+        "card": "E8"
+      }
+    ],
+    "task_guide": [
+      "The opening should grant something real, such as law and order (K7).",
+      "The promise-against-practice case can be the civil service (G3, G9) or the First World War (G5).",
+      "The judgement needs a limit. For example: ‘Britain deserves some credit for the framework, but only as a by-product of a system designed to keep power in British hands.’",
+      "A First will separate credit for results from credit for intentions. A 2:1 will balance the two sides. A 2:2 will list good and bad points."
+    ],
+    "exit_answers": [
+      "That promises to educated Indians never could be kept, and that Britain had chosen to cheat them. It is private, official and against his own side.",
+      "British sales fell, and Tharoor says Britain reversed the partition of Bengal.",
+      "That India would have become one country with one government without British rule."
+    ],
+    "stretch": "In Lesson 6, Tharoor judged economic policy by who it was meant to serve. Is he using the same test here? Does it work as well for politics as it does for trade?",
+    "fifteen_minutes": "Read the Lytton and Banerjea passage together. Ask the first and fourth questions. Leave the task for another day."
+  }
+}

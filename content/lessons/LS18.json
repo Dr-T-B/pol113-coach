@@ -1,0 +1,228 @@
+{
+  "id": "LS18",
+  "code": "S4",
+  "title": "Two essays in three hours",
+  "book": "both",
+  "chapter": null,
+  "day": "2027-01-04",
+  "minutes": 35,
+  "outcomes": [
+    "LO5"
+  ],
+  "cards": [],
+  "student": {
+    "lesson_question": "How do you give both essays your best writing?",
+    "recall": {
+      "minutes": 5,
+      "intro": "From the last few days. Write your answers before you look back.",
+      "prompts": [
+        "What are the four moves in a paragraph?",
+        "What four things must a plan contain?",
+        "Which three criteria carry most of the marks?"
+      ]
+    },
+    "worked_example": {
+      "minutes": 6,
+      "title": "The three hours, minute by minute",
+      "intro": "This is the plan from Lesson 1, with clock times. Copy it by hand once, so that you remember it. You cannot take it in with you.",
+      "header": [
+        "Clock",
+        "What to do",
+        "Watch out for"
+      ],
+      "widths": [
+        2.8,
+        7.6,
+        6.6
+      ],
+      "rows": [
+        [
+          "1:00–1:10",
+          "Read both questions. Plan the first essay.",
+          "Starting to write before you have a one-sentence answer."
+        ],
+        [
+          "1:10–2:20",
+          "Write: an introduction, four or five main paragraphs, a conclusion. About 12 minutes for each main paragraph.",
+          "One favourite paragraph that takes half an hour."
+        ],
+        [
+          "2:20–2:30",
+          "Look up what you marked. Read the first sentence of each paragraph.",
+          "Adding new ideas in the last minutes."
+        ],
+        [
+          "2:30–2:40",
+          "Stop. Turn the page. Plan the second essay.",
+          "Going back to the first one."
+        ],
+        [
+          "2:40–3:50",
+          "Write the second essay, in the same shape.",
+          "Tiredness. Stretch your hand at 3:15."
+        ],
+        [
+          "3:50–4:00",
+          "Look up, check, and write both question numbers clearly.",
+          "Leaving without a conclusion."
+        ]
+      ],
+      "after": "On Tuesday you will test this plan for real, from 1pm to 4pm."
+    },
+    "notes": {
+      "minutes": 8,
+      "sections": [
+        {
+          "heading": "Equal marks, equal time",
+          "paragraphs": [
+            "Each essay is worth 50 marks. The most expensive mistake in this exam is to spend two hours on the first one. An essay that stops halfway cannot answer every part of the question, however good the first half is. So half past two is a wall. When the clock reaches it, finish the sentence and move on. If there are minutes left at the end, go back."
+          ]
+        },
+        {
+          "heading": "Which essay first?",
+          "paragraphs": [
+            "Unless the paper says otherwise, you can answer either one first. Write its number clearly. Many people begin with the question that they feel surer of, because it calms them down. The risk is that they enjoy it and run over. If you know that about yourself, begin with the harder one. Decide before the exam, not in it. Your two timed essays have already told you which kind of person you are."
+          ]
+        },
+        {
+          "heading": "Look-ups",
+          "paragraphs": [
+            "Your books are there to confirm, not to teach. When you need a detail, leave a short line in your answer and keep writing. Look everything up in the last ten minutes of the essay. Allow three look-ups, and no more than ninety seconds for each.",
+            "Look up a date, a name or a short phrase. Never look up an argument. If you have not found it after ninety seconds, write around it: ‘in the mid-1970s’ is better than a wrong date.",
+            "To find things quickly, remember the chapter and the section heading. That is why the cards give both. (Our copy of Begum’s Chapter 4 has no headings, so those cards say early, middle or late.)"
+          ]
+        },
+        {
+          "heading": "When something goes wrong",
+          "paragraphs": [
+            "**You misread the question.** Do not start again. Write one sentence that links what you have to what was asked, and turn the next paragraph towards it.",
+            "**You run out of time.** Write your remaining points as full sentences, one for each, with the evidence in brackets. Then write a one-sentence conclusion. Notes can earn something. A blank page cannot.",
+            "**You cannot remember a name.** Use the role: ‘one squatter’, ‘a former BHAG secretary’, ‘the viceroy’. Then move on.",
+            "**You panic.** Put the pen down, breathe out slowly three times, and read the question again slowly. It costs twenty seconds."
+          ]
+        },
+        {
+          "heading": "The last ten minutes of each essay",
+          "paragraphs": [
+            "Do your look-ups first. Then read for three things only. Does the first sentence of each paragraph make a claim? Does every view have a speaker? Is there a conclusion that answers the question? Correct those before you correct spelling. Neat crossing-out is fine. Leave a line between paragraphs as you write, so that you have room to add one."
+          ]
+        }
+      ]
+    },
+    "key_terms": [
+      {
+        "term": "Look-up",
+        "meaning": "Opening the book to check one detail."
+      },
+      {
+        "term": "Hard stop",
+        "meaning": "A time at which you change task, whatever you are doing."
+      },
+      {
+        "term": "Rubric",
+        "meaning": "The instructions at the top of an exam paper."
+      },
+      {
+        "term": "Script",
+        "meaning": "The answer booklet that you hand in."
+      }
+    ],
+    "task": {
+      "minutes": 12,
+      "title": "Rescue an essay",
+      "instructions": [
+        "Imagine that it is 3:42pm. You have eighteen minutes left, and your second essay has an introduction and one paragraph. Choose either timed essay that you wrote this weekend and cover everything after the first body paragraph (1 minute).",
+        "Write one sentence for each point that you still need, with evidence in brackets (6 minutes).",
+        "Write a conclusion of two or three sentences (3 minutes).",
+        "Compare it with what you wrote at the weekend. Which one answers more of the question? (2 minutes)"
+      ]
+    },
+    "exit_check": {
+      "minutes": 4,
+      "questions": [
+        "What do you do at 2:30?",
+        "How many look-ups do you allow, and how long is each?",
+        "What is the first thing to do if you have misread the question?"
+      ]
+    },
+    "task_check": [
+      "**Your sentences should still argue.** ‘Squatters won tenancies, but the organisation faded (Howe)’ works. ‘Tenancies, Howe, 1978’ does not.",
+      "**Cover every part of the question,** even if one part has only a sentence.",
+      "**The conclusion comes before the last piece of evidence.** An essay without an ending usually looks weaker than one with a point missing.",
+      "If your rescue version answered more of the question than your real one, look at how you divided your time."
+    ]
+  },
+  "tutor": {
+    "aim": "She has a timetable for the exam and a plan for each thing that could go wrong.",
+    "before_you_start": [
+      "Have both of her timed essays on the table.",
+      "Agree with her now which question she will answer first, and write it down.",
+      "This lesson is about calm. Keep it practical and short."
+    ],
+    "opening": "Ask her: what is the worst thing that could happen in the exam? Take each fear in turn and ask what she would do in the first thirty seconds.",
+    "questions_timing": "She can read the teaching notes in about three minutes. Use the other five for two of these questions, and keep the rest for after the task.",
+    "questions": [
+      {
+        "ask": "Which essay will you start with, and why?",
+        "strong": "A decision based on her own two timed essays, with a plan for the risk that it brings.",
+        "weak": "‘I will see on the day.’",
+        "follow_up": "What will you do at 2:15 if it is going well?"
+      },
+      {
+        "ask": "What is worth looking up?",
+        "strong": "One date, name or short phrase that the paragraph needs. Nothing that she has to read to understand.",
+        "weak": "‘Quotations, so that I have lots.’",
+        "follow_up": "Which three facts for each book would you want to check?"
+      },
+      {
+        "ask": "If you had only five minutes left, what would you write?",
+        "strong": "A conclusion that answers the question, then any missing part in one sentence.",
+        "weak": "‘Another example.’",
+        "follow_up": "Say that conclusion now, for Saturday’s essay."
+      },
+      {
+        "ask": "What went wrong in your timing this weekend?",
+        "strong": "Something exact: the plan ran over, one paragraph was too long, or she looked up too much.",
+        "weak": "‘I was too slow.’",
+        "follow_up": "Where exactly did the minutes go?"
+      }
+    ],
+    "mistakes": [
+      {
+        "mistake": "She plans to use the book for ideas.",
+        "correction": "Test it. Give her ninety seconds to find an argument in a chapter. She will see that it does not work."
+      },
+      {
+        "mistake": "She wants to rewrite the first essay when she should be on the second.",
+        "correction": "Remind her: the first marks in a new essay are easier to win than the last marks in an old one."
+      }
+    ],
+    "recall_answers": [
+      {
+        "answer": "Claim, evidence, explain, then test and link.",
+        "source": "Lesson 8"
+      },
+      {
+        "answer": "One sentence that answers the question, three or four points, evidence under each, and the best objection.",
+        "source": "Lesson 8"
+      },
+      {
+        "answer": "Quality of argument, addressing the task, and knowledge and understanding.",
+        "source": "Lesson 1"
+      }
+    ],
+    "task_guide": [
+      "The rescue version should touch every part of the question.",
+      "Each point must be a sentence that argues, not a note.",
+      "Praise speed here, not polish.",
+      "If the rescue version is better than the original, talk about where the time went."
+    ],
+    "exit_answers": [
+      "Finish the sentence and start the second essay.",
+      "Three for each essay, ninety seconds each, in the last ten minutes.",
+      "Write a sentence that links what you have to what was asked, and turn the next paragraph towards it."
+    ],
+    "stretch": "Ask her to teach you the timetable from memory, with no paper. If she can teach it, she knows it.",
+    "fifteen_minutes": "Agree on the order of the essays and the 2:30 stop. Go through the four things that can go wrong. Leave the task."
+  }
+}

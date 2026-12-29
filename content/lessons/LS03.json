@@ -1,0 +1,208 @@
+{
+  "id": "LS03",
+  "code": "B0",
+  "title": "Begum, Introduction: Number 12 Deal Street",
+  "book": "begum",
+  "chapter": "0",
+  "day": "2026-12-31",
+  "minutes": 35,
+  "outcomes": [
+    "LO1",
+    "LO7"
+  ],
+  "cards": [
+    "R1",
+    "R2",
+    "R3",
+    "R4",
+    "R5",
+    "O6"
+  ],
+  "student": {
+    "lesson_question": "Why does Begum tell this history through the people who lived it?",
+    "recall": {
+      "minutes": 5,
+      "intro": "From yesterday. Write your answers before you look anything up.",
+      "prompts": [
+        "What are the four layers of any chapter?",
+        "What is the three-part sentence pattern that keeps voices apart?",
+        "How should you divide 90 minutes between planning, writing and checking?"
+      ]
+    },
+    "priority_reading": {
+      "minutes": 6,
+      "passages": [
+        {
+          "section": "SITUATING SQUATTING",
+          "from": "This book also draws on and challenges",
+          "to": "they had previously enjoyed.",
+          "look_for": "Her main claim. What gets hidden when ‘deprivation’ squatting is set against ‘political’ squatting?"
+        },
+        {
+          "section": "TELLING STORIES",
+          "from": "The muted presence of Bengali squatters",
+          "to": "involves considerable subjective interpretation.",
+          "look_for": "Her method, and the limits she admits. Notice how openly she does it."
+        }
+      ]
+    },
+    "notes": {
+      "minutes": 8,
+      "sections": [
+        {
+          "heading": "What the Introduction argues",
+          "paragraphs": [
+            "Begum makes two claims at once. The first is about the 1970s. Bengali families were not passive victims of a housing crisis. They claimed homes, and that was political, even when it began in need (R4).",
+            "The second is about history. Their part in London’s squatting movement was left out of the record, and that silence still does harm (R3). So writing the book is itself a way of putting them back.",
+            "She also warns against a simple story of victory. The squatters won a right to social housing, but discrimination did not end (O6)."
+          ]
+        },
+        {
+          "heading": "How she makes the case",
+          "paragraphs": [
+            "She starts with her own family. The book opens on a photograph from 1976, taken just after her parents left a squat at 12 Deal Street. She was a baby. That private memory becomes a research question: why was there so little about people like them?",
+            "Her answer is to build a new archive. She interviews just over forty squatters and activists, and reads the old records for what they miss (R1).",
+            "She also follows people’s ties across borders. She calls this ‘here and there’: Spitalfields and Sylhet, each shaping the other. Scholars call it a transnational approach."
+          ]
+        },
+        {
+          "heading": "Three pieces of evidence to know well",
+          "paragraphs": [
+            "The missing squatters (R3). A 230-page book on squatting gives Bengali squatters one short section. Photographs show their children without names. The gap is not a footnote. It is her reason for writing.",
+            "The interviews (R1). They were done in Bengali and English, and include her own parents. Many of these people had never been asked before.",
+            "Home at several levels (R5). A home can be a house, a neighbourhood or a city. In Sylhet the para, the neighbourhood, was part of home. This explains why squatters later fought for the streets as well as the flats."
+          ]
+        },
+        {
+          "heading": "One thing to question",
+          "paragraphs": [
+            "How far can we trust memories nearly fifty years old, translated and edited by someone who grew up inside the story? Begum raises the problem herself (R2). She says she chose the words, and that translation involved her own judgement. A weak answer stops at ‘biased’. A strong one asks what her closeness made possible: people spoke to her who had never spoken to a researcher. So a limit can also be a strength."
+          ]
+        },
+        {
+          "heading": "Link to the exam",
+          "paragraphs": [
+            "This lesson answers ‘how does Begum examine’. Give it two or three sentences near the start of an essay. Then come back to it each time you use someone’s testimony. Ask what only that person could have told her."
+          ]
+        }
+      ]
+    },
+    "key_terms": [
+      {
+        "term": "Oral history",
+        "meaning": "History built from recorded interviews with people about their own lives."
+      },
+      {
+        "term": "Para",
+        "meaning": "The neighbourhood around a home in Sylhet, felt as part of the home itself."
+      },
+      {
+        "term": "Transnational",
+        "meaning": "Looking at people’s ties and lives across more than one country."
+      },
+      {
+        "term": "Racialised",
+        "meaning": "Treated as belonging to a separate and lesser race. Begum uses it to stress that this is something done to people."
+      },
+      {
+        "term": "Nijor manush",
+        "meaning": "‘One of our own’. How many participants saw Begum."
+      }
+    ],
+    "task": {
+      "minutes": 12,
+      "title": "Method as argument",
+      "instructions": [
+        "Write a paragraph of about 120 words on this question: how does Begum’s method shape her argument? (9 minutes)",
+        "Include one strength of the method and one limit that she admits herself.",
+        "Underline the sentence that answers the question. If you cannot find one, write it now (3 minutes)."
+      ]
+    },
+    "exit_check": {
+      "minutes": 4,
+      "questions": [
+        "What are the two claims the Introduction makes?",
+        "Why is Begum wary of treating ‘deprivation’ and ‘political’ squatting as opposites?",
+        "Why does the idea of para matter for what comes later in the book?"
+      ]
+    },
+    "task_check": [
+      "Your underlined sentence should link the method to the argument. For example: because the archives ignored Bengali squatters, interviewing them is part of the case that they belong in the record.",
+      "**A strength you could use:** it reaches people nobody had asked (R1, R3).",
+      "**A limit you could use:** memory, selection and translation (R2).",
+      "**To lift it:** do not only mention the limit. Say how it affects the argument, or how Begum deals with it."
+    ]
+  },
+  "tutor": {
+    "aim": "She can explain Begum’s method in two or three sentences, and give one strength and one limit.",
+    "before_you_start": [
+      "Read the two priority passages. Together they are about 660 words.",
+      "Begum did this research as a PhD at Queen Mary, the same university. It is worth mentioning."
+    ],
+    "opening": "Ask her: if someone wrote the history of our family from official records alone, what would be in it, and what would be missing? Then say that Begum had the same problem with a whole community.",
+    "questions_timing": "She can read the teaching notes in about three minutes. Use the other five for two of these questions, and keep the rest for after the task.",
+    "questions": [
+      {
+        "ask": "Why does Begum begin with a photograph of her own family?",
+        "strong": "It shows where the question came from and is honest about her position. It also makes the point that this history lives in families and not in archives.",
+        "weak": "‘To make it interesting.’",
+        "follow_up": "Does it make you trust her more or less?"
+      },
+      {
+        "ask": "What is wrong with calling this ‘deprivation squatting’?",
+        "strong": "It makes need look like the opposite of politics. Begum says the need had racist causes, and that occupying a building is a political act whatever the motive.",
+        "weak": "‘It sounds rude.’ Bring her back to what the label hides.",
+        "follow_up": "Begum also says the distinction can be helpful. Why might she admit that?"
+      },
+      {
+        "ask": "Is being ‘one of our own’ a strength or a weakness for a researcher?",
+        "strong": "Both. Some people spoke to her who had never spoken to a researcher. But she may share their hopes, and she chose and translated the words.",
+        "weak": "‘A weakness, because she is biased.’ Ask what an outsider would have missed.",
+        "follow_up": "How does Begum protect herself against the problem? (She says it openly, and uses other sources too.)"
+      },
+      {
+        "ask": "How can writing a history book be a kind of claim?",
+        "strong": "If people have been left out of the record, then putting them in says that they belong there. The book claims a place in history as the squatters claimed a place in the city.",
+        "weak": "‘Because she is saying they were right.’",
+        "follow_up": "Could you use that idea in a conclusion?"
+      }
+    ],
+    "mistakes": [
+      {
+        "mistake": "She lists the parts of the method without saying what they do.",
+        "correction": "After each part, ask ‘so that …?’ For example: she interviews squatters so that people the archives ignored can speak."
+      },
+      {
+        "mistake": "She mixes up nijor manush, the phrase, with Nijjor Manush, the campaign group in Chapter 5.",
+        "correction": "It is the same Bengali phrase, spelled two ways. In this book, one j and small letters means ‘one of our own’. Two js and capitals is the group, which took the phrase as its name."
+      }
+    ],
+    "recall_answers": [
+      {
+        "answer": "Claim, method, voice and evidence.",
+        "source": "Lesson 2"
+      },
+      {
+        "answer": "“[Speaker] says … . [Author] uses this to … . This matters because … .”",
+        "source": "Lesson 2"
+      },
+      {
+        "answer": "10 minutes to plan, 70 to write and 10 to check.",
+        "source": "Lesson 1"
+      }
+    ],
+    "task_guide": [
+      "The answer should be a claim about the link between method and argument. For example: because the archives ignored Bengali squatters, interviewing them is part of the argument that they belong in the record.",
+      "Strength: it reaches people nobody had asked (R1, R3). Limit: memory, selection and translation (R2).",
+      "A First will say how the limit affects the argument, or how Begum deals with it. A 2:1 will mention the limit and move on.",
+      "Watch for paragraphs that describe the interviews but never mention what Begum argues."
+    ],
+    "exit_answers": [
+      "Bengali squatting was a political claim to a home, and leaving these people out of history does harm.",
+      "It hides the racist causes of the need, and ignores that occupying a building is a political act.",
+      "It explains why squatters went on to defend the streets: the neighbourhood was part of home."
+    ],
+    "stretch": "Begum says her book is not an authoritative account. Is that modesty, a method, or a way of avoiding criticism?",
+    "fifteen_minutes": "Read the ‘Telling Stories’ passage together. Ask the second and third questions. Finish with the exit check."
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "name": "pol113-coach",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "content": "node tools/manifest.mjs && node tools/build-pack.mjs",
+    "dev": "vite",
+    "build": "node tools/manifest.mjs && node tools/build-pack.mjs --check && tsc --noEmit && vite build && node tools/check-leaks.mjs",
+    "test": "vitest run",
+    "test:e2e": "playwright test",
+    "check:books": "node tools/check-books.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/bricolage-grotesque": "^6.0.2",
+    "@fontsource-variable/literata": "^6.0.2",
+    "@supabase/supabase-js": "^2.121.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@electric-sql/pglite": "^0.6.4",
+    "@playwright/test": "^1.66.1",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.4.0",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6",
+    "vitest": "^5.1.2"
+  }
+}

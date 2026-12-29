@@ -1,0 +1,219 @@
+{
+  "id": "LS10",
+  "code": "B4",
+  "title": "Begum, Chapter 4: Winning tenancies",
+  "book": "begum",
+  "chapter": "4",
+  "day": "2027-01-01",
+  "minutes": 35,
+  "outcomes": [
+    "LO1",
+    "LO2",
+    "LO6"
+  ],
+  "cards": [
+    "S9",
+    "S17",
+    "I9",
+    "S10",
+    "O2",
+    "O3",
+    "O4",
+    "O7",
+    "L1",
+    "L2",
+    "L3",
+    "L4",
+    "L8"
+  ],
+  "student": {
+    "lesson_question": "Did the squatters win?",
+    "recall": {
+      "minutes": 5,
+      "intro": "From Lesson 9. Write your answers before you look back.",
+      "prompts": [
+        "How did activists take the National Front’s newspaper pitch?",
+        "What two views of going outside do Komla and Husnara give?",
+        "On what grounds did Nurul Hoque claim a place in Britain?"
+      ]
+    },
+    "priority_reading": {
+      "minutes": 6,
+      "passages": [
+        {
+          "section": "Middle of the chapter (after the Montefiore Centre meeting)",
+          "from": "On the one hand, this was a monumental victory for BHAG.",
+          "to": "send remittances back to Desh.",
+          "look_for": "Two definitions of victory. Which people want which?"
+        }
+      ],
+      "optional": {
+        "section": "Late in the chapter (Husnara’s home today)",
+        "from": "When asked about where she was most happy and at home, she responds:",
+        "to": "once squatted home in East London.",
+        "look_for": "If you have two more minutes: how one image carries an argument."
+      }
+    },
+    "notes": {
+      "minutes": 8,
+      "sections": [
+        {
+          "heading": "What the chapter argues",
+          "paragraphs": [
+            "The title asks a question: settling down or selling out? Begum’s answer is that success depends on whose aim you use. Most squatters wanted a safe, legal home near other Bengalis, and they got one. Race Today wanted a lasting political organisation, and it lost one. She respects both views, but gives more weight to the people who needed the homes."
+          ]
+        },
+        {
+          "heading": "How she makes the case",
+          "paragraphs": [
+            "The first half follows a negotiation. In winter 1975 a small group takes three demands to County Hall and is refused (S9). By 1977–78 the Greater London Council is registering squatters for tenancies (O2). In between, the numbers have grown and eviction has become expensive and embarrassing. The council has also accepted that racist attacks are a real threat, and the Conservatives, who were more sympathetic to the squatters, have won the election of May 1977.",
+            "The second half leaves politics and goes home. Begum asks people where they belong now. This is where the long-term consequences are, and most of them are about children, not councils."
+          ]
+        },
+        {
+          "heading": "Three pieces of evidence to know well",
+          "paragraphs": [
+            "Howe against a front door (O4, O7). Darcus Howe warned that tenancies would drain the movement. Jashimuddin remembers that his wife loved having a door that she could lock, and a bath. Put these two side by side and you have the whole debate.",
+            "Safe areas (S10, O3). BHAG drew a map of where its members would live. A GLC official then spoke of setting aside a few blocks for people from Bangladesh, and newspapers called it a ‘ghetto plan’. BHAG’s leaflet replies that it asked for safety, not separation. It blames the press and also some self-appointed community leaders.",
+            "Roots and branches (L4). Husnara says that her roots are in Bangladesh and her branches are here. Begum says that she is the one squatter still in the same property. Guljahan calls the family’s house in Sylhet her ‘number two home’ (L8)."
+          ]
+        },
+        {
+          "heading": "One thing to question",
+          "paragraphs": [
+            "How lasting was the victory? Former squatters ran housing co-operatives, and several later struggled or were taken over (L1). Two former squatters became councillors (L2), but one of them says that Labour acted from ‘mutual benefit rather than mutual respect’. So the gains were real and also limited. Notice, too, that we meet Jashimuddin’s wife only through her husband. Even a book about missing voices has some."
+          ]
+        },
+        {
+          "heading": "Link to the exam",
+          "paragraphs": [
+            "The example question asks for short-term and long-term consequences. This chapter has both. Short-term: tenancies in the area they chose, and the end of BHAG. Long-term: co-operatives, councillors, a school that was later weakened by cuts (L3) and a changed idea of home. A strong essay does not only sort them by date. It asks whether the short-term win made the long-term gains possible, or used up the energy that might have achieved more. One practical point: our copy of this chapter has no section headings. If yours has them, write them on your card sheets."
+          ]
+        }
+      ]
+    },
+    "key_terms": [
+      {
+        "term": "Amnesty",
+        "meaning": "An official decision not to punish people for breaking a rule. Here, squatters could register for tenancies."
+      },
+      {
+        "term": "Tenancy",
+        "meaning": "A legal right to live in a rented home."
+      },
+      {
+        "term": "County Hall",
+        "meaning": "The headquarters of the Greater London Council."
+      },
+      {
+        "term": "Housing co-operative",
+        "meaning": "Housing owned and run by a group that includes the tenants."
+      },
+      {
+        "term": "Autonomy",
+        "meaning": "The freedom to run your own affairs."
+      },
+      {
+        "term": "Desh",
+        "meaning": "Homeland. Many people in the book use it for Bangladesh."
+      }
+    ],
+    "task": {
+      "minutes": 12,
+      "title": "Whose victory?",
+      "instructions": [
+        "In one sentence each, say how Darcus Howe and Jashimuddin’s wife would define success (2 minutes).",
+        "Decide which definition Begum prefers, and find one piece of evidence for that (2 minutes).",
+        "Write a paragraph of about 120 words that answers: was the amnesty a victory? Use both people, and end with your own judgement (8 minutes)."
+      ]
+    },
+    "exit_check": {
+      "minutes": 4,
+      "questions": [
+        "What did the 1975 delegation ask for?",
+        "Why did Race Today stop supporting BHAG?",
+        "What do Husnara’s ‘branches’ stand for?"
+      ]
+    },
+    "task_check": [
+      "**Howe:** success is a political organisation that lasts. **Jashimuddin’s wife:** success is a secure door and a bath.",
+      "**Begum leans towards the squatters.** Her view is that tenancies were the main aim for most of them (O4).",
+      "**A strong judgement has a condition:** a victory for the families, and a loss for the organisation.",
+      "**To lift it:** use Helal Abbas or the co-operatives to ask what the victory led to (L1, L2).",
+      "Check that you did not write ‘Begum says that they sold out’. That is closer to Howe’s view."
+    ]
+  },
+  "tutor": {
+    "aim": "She can argue about whether the squatters won, using two different definitions of success.",
+    "before_you_start": [
+      "Read the long priority passage. It is the most useful few pages in the book for the exam.",
+      "The files used for this pack show no headings in this chapter, so she finds passages by their opening words.",
+      "Dates here disagree. Use ‘1977–78’ for the amnesty."
+    ],
+    "opening": "Ask her: if a strike ends because the workers get a pay rise and the union then falls apart, did they win? Let her decide, then ask who would disagree.",
+    "questions_timing": "She can read the teaching notes in about three minutes. Use the other five for two of these questions, and keep the rest for after the task.",
+    "questions": [
+      {
+        "ask": "Why did the council agree in the end?",
+        "strong": "Several reasons came together. Eviction had become costly and embarrassing. A report had attacked the council’s housing record. It had accepted that racist attacks were a real threat. And the Conservatives, who won in May 1977, were more sympathetic.",
+        "weak": "One reason only. Ask what else had changed by 1977.",
+        "follow_up": "Which reason would you put first? Does it matter why they agreed?"
+      },
+      {
+        "ask": "Was Darcus Howe right?",
+        "strong": "Right that BHAG would fade. But he judged it by an aim that most squatters did not share.",
+        "weak": "‘No, because they got houses.’ That ignores his argument.",
+        "follow_up": "Could both be right?"
+      },
+      {
+        "ask": "Why did the newspapers call it a ‘ghetto plan’?",
+        "strong": "An official had talked about setting blocks aside, and the press built on that. A demand for safety was reported as a demand for separation.",
+        "weak": "‘Because newspapers lie.’",
+        "follow_up": "How does BHAG’s own leaflet answer it?"
+      },
+      {
+        "ask": "Why does Begum end the chapter with gardens and grandchildren?",
+        "strong": "The book is about home, not only housing. The long-term result is where people feel they belong.",
+        "weak": "‘To finish on a happy note.’",
+        "follow_up": "What would a chapter that ended with the amnesty have missed?"
+      }
+    ],
+    "mistakes": [
+      {
+        "mistake": "She writes that the squatters won and stops.",
+        "correction": "Ask: won what, for how long, and according to whom?"
+      },
+      {
+        "mistake": "She mixes up the two councils.",
+        "correction": "The Greater London Council gave the amnesty. Tower Hamlets Council was slower and more hostile."
+      }
+    ],
+    "recall_answers": [
+      {
+        "answer": "They slept on the pavement on Saturday nights so that they were there first.",
+        "card": "S7"
+      },
+      {
+        "answer": "Komla stayed in out of fear. Husnara went out to cook, faced danger, and found company.",
+        "card": "S15"
+      },
+      {
+        "answer": "Citizenship, and Britain’s imperial past.",
+        "card": "I8"
+      }
+    ],
+    "task_guide": [
+      "Both definitions must appear, each given to the right person.",
+      "Begum’s own view is that tenancies were the core aim for most squatters. She also grants that BHAG lost its strength (O4).",
+      "The best endings set a condition: ‘a victory for the families, although not for the organisation’.",
+      "If she writes only about 1978, ask about the co-operatives, the councillors and the school (L1, L2, L3)."
+    ],
+    "exit_answers": [
+      "That evictions stop until other homes were offered, that families be rehoused in the area, and that they have time to view homes.",
+      "It wanted a lasting political organisation, and thought that tenancies would dissolve it.",
+      "Her children, who have grown up in London."
+    ],
+    "stretch": "Helal Abbas says that change came from ‘mutual benefit rather than mutual respect’. Is that a weaker kind of change, or a more reliable one?",
+    "fifteen_minutes": "Read the priority passage together from ‘Of course, in many ways Darcus was right’. Ask the second question. She writes the two definitions and one sentence of judgement."
+  }
+}

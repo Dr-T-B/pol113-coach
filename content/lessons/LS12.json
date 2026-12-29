@@ -1,0 +1,227 @@
+{
+  "id": "LS12",
+  "code": "T4",
+  "title": "Tharoor, Chapter 4: Divide Et Impera",
+  "book": "tharoor",
+  "chapter": "4",
+  "day": "2027-01-01",
+  "minutes": 35,
+  "outcomes": [
+    "LO1",
+    "LO7"
+  ],
+  "cards": [
+    "V1",
+    "V2",
+    "V3",
+    "V4",
+    "V5",
+    "V6",
+    "V7",
+    "K3",
+    "K4",
+    "K9",
+    "K8",
+    "G10"
+  ],
+  "student": {
+    "lesson_question": "Did Britain create India’s divisions, or use them?",
+    "recall": {
+      "minutes": 5,
+      "intro": "From Lessons 7 and 11. Write your answers before you look back.",
+      "prompts": [
+        "How did opponents respond to the partition of Bengal in 1905?",
+        "What was unfair about the Press Act of 1910?",
+        "What does Tharoor call ‘worthy legacies’?"
+      ]
+    },
+    "priority_reading": {
+      "minutes": 6,
+      "passages": [
+        {
+          "section": "The Hindu-Muslim Divide",
+          "from": "Meanwhile Lord Curzon’s decision in 1905 to partition Bengal,",
+          "to": "weaken a solid body of opponents to our rule.’",
+          "look_for": "Public reasons beside private ones."
+        },
+        {
+          "section": "Quitting India, Creating Pakistan",
+          "from": "Britain’s own tactics before and during the war",
+          "to": "in their headlong rush to the exits.",
+          "look_for": "How many causes he gives, and whose mistakes they are."
+        }
+      ],
+      "optional": {
+        "section": "Caste, Race and Classification",
+        "from": "Some critics point out that the British can scarcely be blamed",
+        "to": "it has now become conventional wisdom.",
+        "look_for": "If you have two more minutes: what he grants, and how he turns it."
+      }
+    },
+    "notes": {
+      "minutes": 8,
+      "sections": [
+        {
+          "heading": "What the chapter argues",
+          "paragraphs": [
+            "The title means ‘divide and rule’. Tharoor argues that Britain sorted Indians into groups, rewarded some against others, and so made religion the basis of politics. The result was the partition of 1947. He calls its horrors the direct result of deliberate policy."
+          ]
+        },
+        {
+          "heading": "How he makes the case",
+          "paragraphs": [
+            "He builds a chain. First comes the motive: in 1857 Hindu and Muslim soldiers rebelled together, and two years later a governor recommended dividing them (V1). Then the tools: a census that fixed people in boxes (V2), and labels such as ‘martial races’ (V3). Then politics: separate electorates (V4) and wartime favour for the Muslim League (V5). Then the outcome (V6).",
+            "A chain is a powerful way to argue. It is also only as strong as its weakest link, so test each one."
+          ]
+        },
+        {
+          "heading": "Three pieces of evidence to know well",
+          "paragraphs": [
+            "Risley’s admission (V4). The official who planned the partition of Bengal wrote that one aim was to ‘split up’ and weaken opponents. Intention is usually hard to prove. Here it is in writing.",
+            "The Viceroy’s war (V5, K4). In 1939 Lord Linlithgow declared war for India without asking its leaders. Congress resigned in protest, and the League filled the space. Tharoor blames Britain, and also calls the resignation a monumental blunder.",
+            "Forty days (V6). Cyril Radcliffe, who had never been to India, drew the borders in forty days. Tharoor says that more than a million people died."
+          ]
+        },
+        {
+          "heading": "One thing to question",
+          "paragraphs": [
+            "‘Direct result’ is a strong phrase. Tharoor himself shows other causes: Jinnah’s choices, and errors by Congress (K4), which governed many provinces after 1937 and, without meaning to, alarmed many Muslims (K9). He accepts that caste and difference were there before the British, and says that they were hardened, not invented (K3). He quotes Nehru, who thought that religion was mostly a cover for other interests. A note at the end then points to a historian, Venkat Dhulipala, for the opposite view (K8). None of this destroys his case. It does mean that your verb matters. Which one would you defend?"
+          ]
+        },
+        {
+          "heading": "Link to the exam",
+          "paragraphs": [
+            "This is the best chapter for a question about a process, what drove it and what followed. Choose three links from the chain and explain how each leads to the next. Then test the last one. Bengal runs through the chapter: divided in 1905, reunited after protest (G10), and divided again in 1947. The district of Sylhet had its own vote (V7). In an essay on Tharoor, that link to Begum is worth one sentence and no more."
+          ]
+        }
+      ]
+    },
+    "key_terms": [
+      {
+        "term": "Divide et impera",
+        "meaning": "Latin for ‘divide and rule’."
+      },
+      {
+        "term": "Census",
+        "meaning": "An official count of the population."
+      },
+      {
+        "term": "Communal",
+        "meaning": "In this book, to do with religious communities, usually in conflict."
+      },
+      {
+        "term": "Separate electorates",
+        "meaning": "Voters of one religion choosing only candidates of that religion."
+      },
+      {
+        "term": "Partition",
+        "meaning": "The division of a country. In 1905, of Bengal. In 1947, of India."
+      },
+      {
+        "term": "Viceroy",
+        "meaning": "The head of British government in India."
+      },
+      {
+        "term": "Referendum",
+        "meaning": "A public vote on one question."
+      }
+    ],
+    "task": {
+      "minutes": 12,
+      "title": "Test the chain",
+      "instructions": [
+        "Write the chain in five boxes: motive, tools, politics, war, partition. Put one fact in each (3 minutes).",
+        "Circle the weakest link. Say why in one sentence (1 minute).",
+        "Write a paragraph of about 120 words: how far was partition the result of British policy? Use one strong link and the weak one (8 minutes)."
+      ]
+    },
+    "exit_check": {
+      "minutes": 4,
+      "questions": [
+        "What happened in 1857 that alarmed the British, according to Tharoor?",
+        "How did separate electorates work?",
+        "Name one thing, other than British policy, that Tharoor says helped to bring partition."
+      ]
+    },
+    "task_check": [
+      "**A full chain:** 1857 and Elphinstone (V1), the census (V2), Bengal and separate electorates (V4), 1939 and the League (V5), Radcliffe (V6).",
+      "**Common weak links:** from the census to hatred between neighbours, or from separate electorates to a separate country.",
+      "**Evidence that tests it:** Congress’s own errors (K4), differences older than British rule (K3), Congress rule after 1937 (K9), and the note on Dhulipala (K8).",
+      "**To lift it:** choose your verb with care. ‘Encouraged’, ‘hardened’, ‘made likely’ and ‘caused’ are four different claims. Ask what each one would need as proof.",
+      "Give the million deaths to Tharoor, and do not write a figure for people displaced."
+    ]
+  },
+  "tutor": {
+    "aim": "She can explain divide and rule as a chain of causes, and test the weakest link.",
+    "before_you_start": [
+      "This is a long chapter, and she reads only a small part of it. That is enough.",
+      "Partition is close to home for many families, perhaps including yours. If it is, let her say so, then come back to what the book argues.",
+      "Do not let the names pile up. She needs Elphinstone, Risley, Linlithgow, Jinnah and Radcliffe."
+    ],
+    "opening": "Ask her: a teacher splits a class into two teams for a year and gives them different rules. In June they dislike each other. Is that the teacher’s fault? What if they already sat apart in September?",
+    "questions_timing": "She can read the teaching notes in about three minutes. Use the other five for two of these questions, and keep the rest for after the task.",
+    "questions": [
+      {
+        "ask": "Why does Tharoor start in 1857?",
+        "strong": "Because Hindus and Muslims rebelled together. It gives Britain a motive to divide them.",
+        "weak": "‘Because that is when it started.’",
+        "follow_up": "Is one governor’s advice enough to prove a policy?"
+      },
+      {
+        "ask": "How can a census divide people? It only counts them.",
+        "strong": "It makes them choose one box, and then money, jobs and votes follow the boxes.",
+        "weak": "‘Because it was racist.’ Ask how it worked.",
+        "follow_up": "Can you think of a form today that makes people choose one identity?"
+      },
+      {
+        "ask": "Tharoor calls partition the direct result of British policy. Does his own evidence support ‘direct’?",
+        "strong": "Either answer can be strong. For ‘direct’: each policy led to the next. Against it: he also shows choices by Jinnah and errors by Congress. Look for his own evidence on both sides.",
+        "weak": "‘Yes, because Radcliffe drew the line.’ That is how it was done, not why.",
+        "follow_up": "Which word would you use in its place?"
+      },
+      {
+        "ask": "Why might an author put a serious challenge in a note?",
+        "strong": "It is honest to mention it, and a note does not interrupt the case. A critic would say that it hides a problem.",
+        "weak": "‘Because it was not important.’",
+        "follow_up": "If you were his editor, where would you put it?"
+      }
+    ],
+    "mistakes": [
+      {
+        "mistake": "She writes that Hindus and Muslims never fought before the British.",
+        "correction": "He says that large-scale religious conflict began only under colonial rule, and historians dispute that. She needs ‘Tharoor argues that’."
+      },
+      {
+        "mistake": "She tells the story of 1939 to 1947.",
+        "correction": "Limit her to two events, and make her say what each one caused."
+      }
+    ],
+    "recall_answers": [
+      {
+        "answer": "They bought Indian goods and boycotted British ones. Tharoor says that the protest won, because the partition was reversed.",
+        "card": "G10"
+      },
+      {
+        "answer": "Only Indian papers could lose the deposit they had to pay.",
+        "card": "G6"
+      },
+      {
+        "answer": "The courts, the penal code and respect for the law.",
+        "card": "K2"
+      }
+    ],
+    "task_guide": [
+      "Check that each box leads to the next one. ‘And then’ is not a cause.",
+      "The weak link is hers to choose. What matters is the reason.",
+      "A First uses his concessions (K3, K4, K9) and the note (K8) to adjust the claim. A 2:1 adds them at the end. A 2:2 retells events.",
+      "She should give the deaths to Tharoor and avoid a number for people displaced, because the chapter gives two."
+    ],
+    "exit_answers": [
+      "Hindu and Muslim soldiers fought together against British rule.",
+      "Muslims voted only for Muslim candidates, and other groups were treated in a similar way.",
+      "Congress alarming many Muslims after 1937, resigning its ministries in 1939, or going to jail over Quit India in 1942. Jinnah’s choices are also a good answer."
+    ],
+    "stretch": "Tharoor says that Britain ‘could divide but it could no longer rule’. If Britain was too weak to rule in 1947, was it strong enough to be blamed for everything that followed?",
+    "fifteen_minutes": "Draw the five boxes together. Ask the third question. She writes one sentence with a carefully chosen verb."
+  }
+}

@@ -1,0 +1,236 @@
+[
+  {
+    "term": "amnesty",
+    "book": "begum",
+    "meaning": "An official promise not to punish. Here, squatters could register for legal tenancies.",
+    "card": "O2"
+  },
+  {
+    "term": "bari",
+    "book": "begum",
+    "meaning": "A family homestead in rural Sylhet, usually with several related households.",
+    "card": "I3"
+  },
+  {
+    "term": "BHAG",
+    "book": "begum",
+    "meaning": "The Bengali Housing Action Group, formed in February 1976. In Bengali the word can mean ‘tiger’ and ‘share’.",
+    "card": "S5"
+  },
+  {
+    "term": "by-product",
+    "book": "tharoor",
+    "meaning": "Something useful that you did not set out to make.",
+    "card": "B9"
+  },
+  {
+    "term": "census",
+    "book": "tharoor",
+    "meaning": "An official count of the whole population.",
+    "card": "V2"
+  },
+  {
+    "term": "Congress",
+    "book": "tharoor",
+    "meaning": "The Indian National Congress, the main party that campaigned for independence.",
+    "card": "K4"
+  },
+  {
+    "term": "counterfactual",
+    "book": "tharoor",
+    "meaning": "An argument about what would have happened if events had gone differently.",
+    "card": "M3"
+  },
+  {
+    "term": "deprivation squatting",
+    "book": "begum",
+    "meaning": "Squatting because you have nowhere to live. Begum says that the label hides why people were in need.",
+    "card": "R4"
+  },
+  {
+    "term": "divide and rule",
+    "book": "tharoor",
+    "meaning": "Keeping power by encouraging the people you govern to oppose one another.",
+    "card": "V1"
+  },
+  {
+    "term": "drain of wealth",
+    "book": "tharoor",
+    "meaning": "The argument that money left India for Britain every year with nothing coming back.",
+    "card": "E4"
+  },
+  {
+    "term": "E1",
+    "book": "begum",
+    "meaning": "The postcode for Spitalfields and Whitechapel. Squatters asked to be housed there for safety.",
+    "card": "S9"
+  },
+  {
+    "term": "gentrification",
+    "book": "begum",
+    "meaning": "Richer people and businesses move into an area, and prices rise until poorer people have to leave.",
+    "card": "L6"
+  },
+  {
+    "term": "GLC",
+    "book": "begum",
+    "meaning": "The Greater London Council, which ran many of London’s council homes in the 1970s.",
+    "card": "O2"
+  },
+  {
+    "term": "housing co-operative",
+    "book": "begum",
+    "meaning": "A group that owns or runs its homes together.",
+    "card": "L1"
+  },
+  {
+    "term": "indentured labour",
+    "book": "tharoor",
+    "meaning": "Work under a fixed contract, often overseas, that the worker could not easily leave.",
+    "card": "F5"
+  },
+  {
+    "term": "Malthus",
+    "book": "tharoor",
+    "meaning": "An English writer who argued that population grows faster than food. Officials used the idea to excuse doing little about famine.",
+    "card": "F2"
+  },
+  {
+    "term": "National Front",
+    "book": "begum",
+    "meaning": "A British far-right party that sold its newspaper on Brick Lane in the 1970s.",
+    "card": "S7"
+  },
+  {
+    "term": "nijor manush",
+    "book": "begum",
+    "meaning": "‘One of our own people.’ A phrase used about Begum. Nijjor Manush, with two j’s, is a campaign group.",
+    "card": "R2"
+  },
+  {
+    "term": "oral history",
+    "book": "begum",
+    "meaning": "History recorded by interviewing people about what they lived through.",
+    "card": "R1"
+  },
+  {
+    "term": "para",
+    "book": "begum",
+    "meaning": "A neighbourhood in Sylhet, felt as part of home.",
+    "card": "R5"
+  },
+  {
+    "term": "partition",
+    "book": "tharoor",
+    "meaning": "Dividing a territory. Bengal in 1905, and India and Pakistan in 1947.",
+    "card": "V6"
+  },
+  {
+    "term": "polemic",
+    "book": "tharoor",
+    "meaning": "Writing that attacks an opinion. It takes a side openly.",
+    "card": "M5"
+  },
+  {
+    "term": "political squatting",
+    "book": "begum",
+    "meaning": "Squatting in order to challenge how housing is owned and shared.",
+    "card": "R4"
+  },
+  {
+    "term": "postcolonial melancholia",
+    "book": "tharoor",
+    "meaning": "Paul Gilroy’s phrase for sadness about a lost empire.",
+    "card": "A1"
+  },
+  {
+    "term": "Race Today",
+    "book": "begum",
+    "meaning": "A magazine and a group of activists in Brixton. It supported Bengali squatters until 1978.",
+    "card": "I2"
+  },
+  {
+    "term": "racialised",
+    "book": "begum",
+    "meaning": "Treated as a separate and lesser race.",
+    "card": "R4"
+  },
+  {
+    "term": "Raj",
+    "book": "tharoor",
+    "meaning": "British government rule in India, from 1858 to 1947.",
+    "card": "G3"
+  },
+  {
+    "term": "rent book",
+    "book": "begum",
+    "meaning": "A record of rent paid. Having one showed that you were a legal tenant.",
+    "card": "S1"
+  },
+  {
+    "term": "reparations",
+    "book": "tharoor",
+    "meaning": "Payment to make up for a wrong. Tharoor prefers an apology and honest teaching.",
+    "card": "A2"
+  },
+  {
+    "term": "right to buy",
+    "book": "begum",
+    "meaning": "A scheme that let council tenants buy their homes.",
+    "card": "L6"
+  },
+  {
+    "term": "sedition",
+    "book": "tharoor",
+    "meaning": "The crime of encouraging people to oppose the government.",
+    "card": "G8"
+  },
+  {
+    "term": "separate electorates",
+    "book": "tharoor",
+    "meaning": "A system in which voters of one religion chose only candidates of that religion.",
+    "card": "V4"
+  },
+  {
+    "term": "squatting",
+    "book": "begum",
+    "meaning": "Living in an empty property without the owner’s permission.",
+    "card": "S1"
+  },
+  {
+    "term": "swadeshi",
+    "book": "tharoor",
+    "meaning": "‘Of one’s own country.’ A campaign to buy Indian goods and refuse British ones.",
+    "card": "G10"
+  },
+  {
+    "term": "tariff",
+    "book": "tharoor",
+    "meaning": "A tax on goods that enter a country.",
+    "card": "E2"
+  },
+  {
+    "term": "transnational",
+    "book": "begum",
+    "meaning": "Connecting lives in more than one country at the same time.",
+    "card": "L8"
+  },
+  {
+    "term": "un-homing",
+    "book": "begum",
+    "meaning": "Being denied the feeling or fact of home. Begum uses it for racist violence and official refusals in the 1970s, and for rising prices and redevelopment today.",
+    "card": "L6"
+  },
+  {
+    "term": "Viceroy",
+    "book": "tharoor",
+    "meaning": "The person who governed India for the British monarch.",
+    "card": "V5"
+  },
+  {
+    "term": "zamindar",
+    "book": "tharoor",
+    "meaning": "A landlord who collected revenue from farmers for the state.",
+    "card": "E3"
+  }
+]

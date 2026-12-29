@@ -1,0 +1,443 @@
+[
+  {
+    "name": "Shabna Begum",
+    "book": "begum",
+    "who": "The author. Her parents squatted in Spitalfields when she was a baby.",
+    "use_for": "Method and argument",
+    "cards": [
+      "R1",
+      "R2",
+      "L8"
+    ]
+  },
+  {
+    "name": "Guljahan Begum",
+    "book": "begum",
+    "who": "The author’s mother. Lived in the squat at 12 Deal Street.",
+    "use_for": "Fear, and a changed idea of home",
+    "cards": [
+      "S12",
+      "L8"
+    ]
+  },
+  {
+    "name": "Abdul Kadir",
+    "book": "begum",
+    "who": "A worker and squatter. Broke into an empty council flat.",
+    "use_for": "Claiming a home, and the belief that it was owed",
+    "cards": [
+      "S1",
+      "I5"
+    ]
+  },
+  {
+    "name": "Sufia and Shafia",
+    "book": "begum",
+    "who": "Women who held their squats while the men were at work.",
+    "use_for": "Women’s daily resistance",
+    "cards": [
+      "S2",
+      "S17"
+    ]
+  },
+  {
+    "name": "Mashuk Miah",
+    "book": "begum",
+    "who": "Squatted with his family as a teenager. Later moved to Essex, regretted it, and settled in Manor Park.",
+    "use_for": "Violence, return to squatting, and later loss",
+    "cards": [
+      "S3",
+      "C10",
+      "L6"
+    ]
+  },
+  {
+    "name": "Husnara",
+    "book": "begum",
+    "who": "A squatter who still lives in the property she squatted.",
+    "use_for": "War, women’s work and roots in London",
+    "cards": [
+      "S15",
+      "S16",
+      "I4",
+      "L4"
+    ]
+  },
+  {
+    "name": "Komla Bibi",
+    "book": "begum",
+    "who": "A woman kept indoors by fear of attack.",
+    "use_for": "What racism cost women",
+    "cards": [
+      "S14"
+    ]
+  },
+  {
+    "name": "Hajera",
+    "book": "begum",
+    "who": "Squatted with her parents as a child. Not her real name.",
+    "use_for": "How a memory changes with age",
+    "cards": [
+      "S18"
+    ]
+  },
+  {
+    "name": "Terry Fitzpatrick",
+    "book": "begum",
+    "who": "A white builder and squatter who helped families into empty homes. Begum adds that he was convicted of racially aggravated harassment decades later.",
+    "use_for": "Practical help from outside",
+    "cards": [
+      "I1",
+      "S6",
+      "O2"
+    ]
+  },
+  {
+    "name": "Darcus Howe",
+    "book": "begum",
+    "who": "A leader of Race Today. Thought that the tenancies would weaken the movement.",
+    "use_for": "The ‘hollow victory’ debate",
+    "cards": [
+      "O4"
+    ]
+  },
+  {
+    "name": "Mala Sen",
+    "book": "begum",
+    "who": "A Race Today activist who spoke Bengali.",
+    "use_for": "Bringing women into protest",
+    "cards": [
+      "I2",
+      "I9"
+    ]
+  },
+  {
+    "name": "Khosru Miah",
+    "book": "begum",
+    "who": "A BHAG activist and a leader of the march of 1976.",
+    "use_for": "Organisation, and the link to 1978",
+    "cards": [
+      "S6",
+      "O5"
+    ]
+  },
+  {
+    "name": "Gedu Miah",
+    "book": "begum",
+    "who": "A BHAG supporter who joined the patrols. He never squatted.",
+    "use_for": "Taking the street back",
+    "cards": [
+      "S7"
+    ]
+  },
+  {
+    "name": "Rafique Ullah",
+    "book": "begum",
+    "who": "Took part in the protests after the racist murder of Altab Ali.",
+    "use_for": "How 1976 prepared for 1978",
+    "cards": [
+      "O5"
+    ]
+  },
+  {
+    "name": "Helal Abbas",
+    "book": "begum",
+    "who": "BHAG’s secretary as a teenager. Elected for Labour in 1985 and later leader of the council.",
+    "use_for": "Representation, and the silence about squatting",
+    "cards": [
+      "L2",
+      "L10"
+    ]
+  },
+  {
+    "name": "Nurul Hoque",
+    "book": "begum",
+    "who": "A squatter who started a Bengali school and won a council seat in 1982.",
+    "use_for": "Empire as a ground for rights",
+    "cards": [
+      "I8",
+      "L2",
+      "L3"
+    ]
+  },
+  {
+    "name": "Altab Ali",
+    "book": "begum",
+    "who": "A Bengali man killed in a racist murder in 1978. A park now has his name.",
+    "use_for": "Memory. Never use his death as decoration",
+    "cards": [
+      "O5",
+      "L5"
+    ]
+  },
+  {
+    "name": "Jashimuddin",
+    "book": "begum",
+    "who": "Rehoused with his family from Pelham Buildings.",
+    "use_for": "What a tenancy meant",
+    "cards": [
+      "O7"
+    ]
+  },
+  {
+    "name": "Fatima Rajina",
+    "book": "begum",
+    "who": "Co-founder of Nijjor Manush, the campaign group.",
+    "use_for": "Save Brick Lane, and women leading in public",
+    "cards": [
+      "L11"
+    ]
+  },
+  {
+    "name": "Julie Begum",
+    "book": "begum",
+    "who": "Co-founder of the Swadhinata Trust. Not the author.",
+    "use_for": "Doubts about Save Brick Lane",
+    "cards": [
+      "L9"
+    ]
+  },
+  {
+    "name": "Sarah Glynn",
+    "book": "begum",
+    "who": "A scholar who sees Bengali links with Race Today as practical.",
+    "use_for": "The ‘need or politics’ debate",
+    "cards": [
+      "S11"
+    ]
+  },
+  {
+    "name": "Paul Dimeo",
+    "book": "begum",
+    "who": "A scholar who traces the image of the ‘passive Bengali’ to British India.",
+    "use_for": "How empire shaped the 1970s",
+    "cards": [
+      "S13"
+    ]
+  },
+  {
+    "name": "Shashi Tharoor",
+    "book": "tharoor",
+    "who": "The author. A former UN diplomat, and a member of India’s parliament when he wrote the book.",
+    "use_for": "Method and argument",
+    "cards": [
+      "M5",
+      "K6"
+    ]
+  },
+  {
+    "name": "Will Durant",
+    "book": "tharoor",
+    "who": "An American historian who visited India in 1930.",
+    "use_for": "A Western witness for the prosecution",
+    "cards": [
+      "M1",
+      "G3",
+      "F1"
+    ]
+  },
+  {
+    "name": "Niall Ferguson",
+    "book": "tharoor",
+    "who": "A British historian who defends much of the empire’s record.",
+    "use_for": "The main opponent",
+    "cards": [
+      "M2"
+    ]
+  },
+  {
+    "name": "Dadabhai Naoroji",
+    "book": "tharoor",
+    "who": "An Indian thinker who used British accounts to argue that wealth was drained from India.",
+    "use_for": "The drain debate",
+    "cards": [
+      "E4"
+    ]
+  },
+  {
+    "name": "Angus Maddison",
+    "book": "tharoor",
+    "who": "An economic historian who estimated countries’ shares of the world economy.",
+    "use_for": "The headline figure",
+    "cards": [
+      "E7"
+    ]
+  },
+  {
+    "name": "Surendra Nath Banerjea",
+    "book": "tharoor",
+    "who": "Entered the civil service, was posted to Sylhet, and was dismissed in 1874.",
+    "use_for": "Broken promises",
+    "cards": [
+      "G4"
+    ]
+  },
+  {
+    "name": "Lord Lytton",
+    "book": "tharoor",
+    "who": "Viceroy. Admitted in private that promises to Indians would not be kept.",
+    "use_for": "Intention, and famine policy",
+    "cards": [
+      "G9",
+      "F3"
+    ]
+  },
+  {
+    "name": "Robert Fuller",
+    "book": "tharoor",
+    "who": "A British employer lightly punished after his servant’s death in 1875.",
+    "use_for": "Unequal justice",
+    "cards": [
+      "G7"
+    ]
+  },
+  {
+    "name": "Lord Elphinstone",
+    "book": "tharoor",
+    "who": "Governor of Bombay. Recommended ‘divide and rule’ in 1859.",
+    "use_for": "Intention behind division",
+    "cards": [
+      "V1"
+    ]
+  },
+  {
+    "name": "Herbert Risley",
+    "book": "tharoor",
+    "who": "An official who designed the partition of Bengal.",
+    "use_for": "Division stated in writing",
+    "cards": [
+      "V4"
+    ]
+  },
+  {
+    "name": "Lord Linlithgow",
+    "book": "tharoor",
+    "who": "Viceroy who took India into war in 1939 without asking its leaders.",
+    "use_for": "The road to 1947",
+    "cards": [
+      "V5"
+    ]
+  },
+  {
+    "name": "Muhammad Ali Jinnah",
+    "book": "tharoor",
+    "who": "Leader of the Muslim League.",
+    "use_for": "Choices made by Indians",
+    "cards": [
+      "V5",
+      "K4",
+      "K9"
+    ]
+  },
+  {
+    "name": "Venkat Dhulipala",
+    "book": "tharoor",
+    "who": "A historian who finds deep roots for Muslim separatism. Named only in a note.",
+    "use_for": "Testing the claim about partition",
+    "cards": [
+      "K8"
+    ]
+  },
+  {
+    "name": "Cyril Radcliffe",
+    "book": "tharoor",
+    "who": "The lawyer who drew the borders of 1947 in forty days.",
+    "use_for": "Careless power",
+    "cards": [
+      "V6"
+    ]
+  },
+  {
+    "name": "Jawaharlal Nehru",
+    "book": "tharoor",
+    "who": "Congress leader and first prime minister of India.",
+    "use_for": "British rule as fear, and Sylhet’s vote",
+    "cards": [
+      "G11",
+      "V7"
+    ]
+  },
+  {
+    "name": "Mahatma Gandhi",
+    "book": "tharoor",
+    "who": "Leader of non-violent protest.",
+    "use_for": "The limits of non-violence",
+    "cards": [
+      "A4",
+      "G8"
+    ]
+  },
+  {
+    "name": "Sir Richard Temple",
+    "book": "tharoor",
+    "who": "Sent to Madras to cut the cost of famine relief.",
+    "use_for": "A policy and its result",
+    "cards": [
+      "F3"
+    ]
+  },
+  {
+    "name": "Winston Churchill",
+    "book": "tharoor",
+    "who": "Prime minister during the Bengal famine of 1943.",
+    "use_for": "Wartime choices. Name the source",
+    "cards": [
+      "F4"
+    ]
+  },
+  {
+    "name": "General Dyer",
+    "book": "tharoor",
+    "who": "Ordered the shooting at Jallianwala Bagh in 1919.",
+    "use_for": "Violence and its supporters",
+    "cards": [
+      "F6"
+    ]
+  },
+  {
+    "name": "Thomas Macaulay",
+    "book": "tharoor",
+    "who": "Wrote the Minute on education in 1835. Had condemned the drugging of a people in 1833.",
+    "use_for": "Purpose, and critics at the time",
+    "cards": [
+      "B4",
+      "M4"
+    ]
+  },
+  {
+    "name": "Lord Hardinge",
+    "book": "tharoor",
+    "who": "Gave the reasons for building railways in 1843.",
+    "use_for": "Purpose stated before the event",
+    "cards": [
+      "B10"
+    ]
+  },
+  {
+    "name": "Sir Arthur Cotton",
+    "book": "tharoor",
+    "who": "An engineer whose dam still waters farmland.",
+    "use_for": "The best concession",
+    "cards": [
+      "K1"
+    ]
+  },
+  {
+    "name": "Paul Gilroy",
+    "book": "tharoor",
+    "who": "A scholar who wrote about ‘postcolonial melancholia’.",
+    "use_for": "How Britain remembers",
+    "cards": [
+      "A1"
+    ]
+  },
+  {
+    "name": "Duleep Singh",
+    "book": "tharoor",
+    "who": "The child ruler who handed over the Kohinoor.",
+    "use_for": "Consent under pressure",
+    "cards": [
+      "A3"
+    ]
+  }
+]

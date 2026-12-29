@@ -1,0 +1,477 @@
+{
+  "label": "Practice scheme, based on the School’s 2020–21 criteria. Not the official POL113 scheme.",
+  "source": {
+    "title": "SPIR Assessment Criteria, Appendix A, POL249 handbook 2020–21",
+    "url": "https://drjamesstrong.wordpress.com/wp-content/uploads/2021/01/pol249-handbook-2021.pdf"
+  },
+  "total": 50,
+  "note": "The seven criteria and the percentage ranges are the School’s. The wording, the guide marks, the four-chapter target and the limits are ours. So are the names ‘High First’ and ‘Marginal fail’: the School calls everything from 70 up ‘First Class’, and everything below 40 a ‘Fail’. It publishes no weights.",
+  "how_to_mark": [
+    "Read the whole essay once without marking.",
+    "Place each of the seven criteria in a band. Point to a sentence in the essay as your reason.",
+    "Turn each band into marks with the table below. Add them up. If the total ends in a half, round it towards your overall judgement.",
+    "Compare the total with your overall judgement. If they disagree, reread the essay and settle on the best fit. An essay does not need every feature of a band. Few essays should pass 45.",
+    "Check the limits below the table, and lower the total if one applies. Then write three targets for next time."
+  ],
+  "bands": [
+    {
+      "id": "high_first",
+      "name": "High First",
+      "percent": "80+",
+      "low": 40,
+      "high": 50
+    },
+    {
+      "id": "first",
+      "name": "First",
+      "percent": "70–79",
+      "low": 35,
+      "high": 39
+    },
+    {
+      "id": "high_21",
+      "name": "High 2:1",
+      "percent": "65–69",
+      "low": 33,
+      "high": 34
+    },
+    {
+      "id": "low_21",
+      "name": "Low 2:1",
+      "percent": "60–64",
+      "low": 30,
+      "high": 32
+    },
+    {
+      "id": "two_two",
+      "name": "2:2",
+      "percent": "50–59",
+      "low": 25,
+      "high": 29
+    },
+    {
+      "id": "third",
+      "name": "Third",
+      "percent": "40–49",
+      "low": 20,
+      "high": 24
+    },
+    {
+      "id": "marginal_fail",
+      "name": "Marginal fail",
+      "percent": "30–39",
+      "low": 15,
+      "high": 19
+    },
+    {
+      "id": "fail",
+      "name": "Fail",
+      "percent": "0–29",
+      "low": 0,
+      "high": 14
+    }
+  ],
+  "criteria": [
+    {
+      "id": "task",
+      "name": "Addressing the task",
+      "guide_marks": 10,
+      "meaning": "Answers every part of the question, and makes the relevance of each point clear.",
+      "bands": {
+        "high_first": "Every part is answered in depth, and the links between the parts carry the essay. The wording of the question is itself examined.",
+        "first": "Every part is answered fully. The reader always knows why a point is there.",
+        "high_21": "Every part is answered with purpose. Any storytelling is brief and useful.",
+        "low_21": "The question is answered, but one part is thin or the focus slips into narrative.",
+        "two_two": "Some of the question is answered. Long stretches retell events, and some material does not help.",
+        "third": "Attempts the question but misses an important part, or wanders from it. If the question has only one part, judge how much of it is answered.",
+        "marginal_fail": "Mostly about the topic, not the question.",
+        "fail": "Does not engage with the question, or barely begins."
+      },
+      "self_mark": "Find the sentence that answers each part of the question. Is one missing?",
+      "lift_to_21": "Turn each part of the question into a sentence that you answer.",
+      "lift_to_first": "Show how one part explains another, such as how an influence shaped a consequence."
+    },
+    {
+      "id": "knowledge",
+      "name": "Knowledge and understanding",
+      "guide_marks": 10,
+      "meaning": "Accurate, specific knowledge of the book and its context, applied to the question.",
+      "bands": {
+        "high_first": "Exact and detailed command of the book. Details are combined to show something that one alone would not.",
+        "first": "Secure, accurate knowledge, put to work to explain the issue.",
+        "high_21": "Good, accurate knowledge applied to the question, with only small gaps.",
+        "low_21": "Knows the book and applies most of it, with some general or undeveloped points.",
+        "two_two": "Partial knowledge. Some details are vague, missing or wrong, and loosely applied. A made-up fact counts against this criterion.",
+        "third": "Basic familiarity, with serious gaps or misunderstandings and little application.",
+        "marginal_fail": "Little sign that the book has been understood.",
+        "fail": "No reliable knowledge of the book."
+      },
+      "self_mark": "Circle every name, date, place and number. Are there enough, and are they right?",
+      "lift_to_21": "Replace every general noun with a name, place, date or number.",
+      "lift_to_first": "Put two details together and say what the pair shows."
+    },
+    {
+      "id": "argument",
+      "name": "Quality of argument",
+      "guide_marks": 14,
+      "meaning": "A sustained line of argument, supported by evidence, that engages with debate and tests the author’s case.",
+      "bands": {
+        "high_first": "An independent, very well supported line that tests the author’s case and weighs other views.",
+        "first": "A clear line from first paragraph to last, well supported, that engages with debate and judges how well the author’s case holds.",
+        "high_21": "A coherent, supported argument that uses recognised positions but tests them only in places.",
+        "low_21": "An argument is present and mostly holds together. Some claims lack support, and evaluation is brief.",
+        "two_two": "Claims appear here and there but are not sustained. Evidence is often left to speak for itself.",
+        "third": "A summary of the book with little argument.",
+        "marginal_fail": "No argument that the reader can identify.",
+        "fail": "No argument."
+      },
+      "self_mark": "Read only the first sentence of each paragraph. Do they make an argument on their own?",
+      "lift_to_21": "Begin each paragraph with a claim, not an event.",
+      "lift_to_first": "Bring in the strongest objection, then change your claim to meet it."
+    },
+    {
+      "id": "research",
+      "name": "Research",
+      "guide_marks": 6,
+      "meaning": "In this exam: well-chosen evidence from across the book, including the scholars and witnesses it uses.",
+      "bands": {
+        "high_first": "Precise evidence from the whole book, including its scholars, witnesses and opponents, chosen with a clear purpose.",
+        "first": "Varied, well-chosen evidence from at least four chapters.",
+        "high_21": "A good range, including the chapters that matter most to the question.",
+        "low_21": "A reasonable range that leans on two or three chapters.",
+        "two_two": "Some relevant evidence, but key chapters are missing, one example is overused, or many chapters are touched without a clear purpose.",
+        "third": "Too little evidence, mostly from one part of the book.",
+        "marginal_fail": "Evidence is rare or comes from general knowledge.",
+        "fail": "Almost no evidence."
+      },
+      "self_mark": "Write a chapter number beside each example. How many chapters have you used?",
+      "lift_to_21": "Add one example from a chapter you have not used.",
+      "lift_to_first": "Use a scholar or opponent the author answers, and say who has the better of the exchange."
+    },
+    {
+      "id": "structure",
+      "name": "Structure",
+      "guide_marks": 5,
+      "meaning": "One integrated essay: a clear introduction, linked paragraphs and a conclusion. No subheadings.",
+      "bands": {
+        "high_first": "The order of ideas is itself persuasive. Each paragraph sets up the next, and the conclusion follows from them.",
+        "first": "A clear introduction, linked paragraphs and a conclusion that answers the question.",
+        "high_21": "Mostly clear. The introduction and conclusion do their jobs, with some signposting.",
+        "low_21": "A visible plan, but some paragraphs could be swapped without loss.",
+        "two_two": "Some order, but hard to follow in places, or with a weak opening or ending.",
+        "third": "Little order. The introduction or conclusion does not work.",
+        "marginal_fail": "Disorganised and hard to follow.",
+        "fail": "No clear structure."
+      },
+      "self_mark": "Imagine swapping two paragraphs. If nothing breaks, a link is missing.",
+      "lift_to_21": "Decide your conclusion’s main sentence before you start writing.",
+      "lift_to_first": "End each paragraph on the point that the next one takes up."
+    },
+    {
+      "id": "communication",
+      "name": "Communication and presentation",
+      "guide_marks": 3,
+      "meaning": "Clear, concise, accurate prose that can be read easily by hand.",
+      "bands": {
+        "high_first": "Exact, fluent and economical throughout.",
+        "first": "Clear, confident and concise, with few errors.",
+        "high_21": "Clear, with minor slips.",
+        "low_21": "Generally clear, with some awkward or loose sentences.",
+        "two_two": "Meaning is sometimes blurred by errors or clumsy phrasing.",
+        "third": "Errors often get in the way.",
+        "marginal_fail": "Large parts cannot be understood.",
+        "fail": "Most of it cannot be understood."
+      },
+      "self_mark": "Read one paragraph aloud. Mark where you stumble.",
+      "lift_to_21": "Cut any sentence that repeats the one before it.",
+      "lift_to_first": "Replace ‘shows’ with a verb that says what the evidence does."
+    },
+    {
+      "id": "sources",
+      "name": "Representation of sources",
+      "guide_marks": 2,
+      "meaning": "In this exam: the right speaker for every view. Quotations are brief and exact, with a page number if she looked them up. No bibliography.",
+      "bands": {
+        "high_first": "Every view belongs to the right speaker, including views the author quotes in order to reject.",
+        "first": "Speakers are kept apart throughout. Any quotation is brief and exact.",
+        "high_21": "Speakers are right, with one unclear attribution.",
+        "low_21": "Mostly right, but several points are left without a speaker.",
+        "two_two": "The author and the people quoted are sometimes confused.",
+        "third": "It is often unclear whose view is being given.",
+        "marginal_fail": "Views are given to the wrong people, or paraphrase is presented as quotation.",
+        "fail": "No reliable attribution."
+      },
+      "self_mark": "For each opinion, write down whose it is.",
+      "lift_to_21": "Name who is speaking each time.",
+      "lift_to_first": "Say why the author lets that person speak, or why an opponent is quoted."
+    }
+  ],
+  "ceilings": [
+    {
+      "rule": "An essay that leaves out a named part of the question goes no higher than 32 (Low 2:1).",
+      "reason": "It cannot be said to have answered the question fully. One relevant sentence on a part counts as an attempt at it, so the limit does not apply."
+    },
+    {
+      "rule": "An essay that retells events without an argument goes no higher than 29 (2:2).",
+      "reason": "The School places work that only summarises in the Third class for argument. Strong knowledge can lift the total, but not into a 2:1. An opinion added at the end, such as ‘this was unfair’, is not an argument."
+    },
+    {
+      "rule": "An unfinished essay has no ceiling. Mark what is on the page. If a named part is missing altogether, the first limit still applies.",
+      "reason": "The missing parts already lose marks under task and structure."
+    }
+  ],
+  "conversion": {
+    "note": "Ours, not the School’s. It turns a band into marks for each criterion. Prose, sources and structure do not separate every band. Task, knowledge and argument decide most results.",
+    "short_names": {
+      "task": "Task",
+      "knowledge": "Knowledge",
+      "argument": "Argument",
+      "research": "Research",
+      "structure": "Structure",
+      "communication": "Prose",
+      "sources": "Sources"
+    },
+    "marks": {
+      "high_first": {
+        "task": [
+          8,
+          10
+        ],
+        "knowledge": [
+          8,
+          10
+        ],
+        "argument": [
+          12,
+          14
+        ],
+        "research": [
+          5,
+          6
+        ],
+        "structure": [
+          4,
+          5
+        ],
+        "communication": [
+          2.5,
+          3
+        ],
+        "sources": [
+          2,
+          2
+        ]
+      },
+      "first": {
+        "task": [
+          7,
+          7.5
+        ],
+        "knowledge": [
+          7,
+          7.5
+        ],
+        "argument": [
+          10,
+          11
+        ],
+        "research": [
+          4.5,
+          4.5
+        ],
+        "structure": [
+          3.5,
+          3.5
+        ],
+        "communication": [
+          2,
+          2
+        ],
+        "sources": [
+          1.5,
+          1.5
+        ]
+      },
+      "high_21": {
+        "task": [
+          6.5,
+          6.5
+        ],
+        "knowledge": [
+          6.5,
+          6.5
+        ],
+        "argument": [
+          9.5,
+          9.5
+        ],
+        "research": [
+          4,
+          4
+        ],
+        "structure": [
+          3,
+          3
+        ],
+        "communication": [
+          2,
+          2
+        ],
+        "sources": [
+          1.5,
+          1.5
+        ]
+      },
+      "low_21": {
+        "task": [
+          6,
+          6
+        ],
+        "knowledge": [
+          6,
+          6
+        ],
+        "argument": [
+          8.5,
+          9
+        ],
+        "research": [
+          3.5,
+          3.5
+        ],
+        "structure": [
+          3,
+          3
+        ],
+        "communication": [
+          2,
+          2
+        ],
+        "sources": [
+          1,
+          1
+        ]
+      },
+      "two_two": {
+        "task": [
+          5,
+          5.5
+        ],
+        "knowledge": [
+          5,
+          5.5
+        ],
+        "argument": [
+          7,
+          8
+        ],
+        "research": [
+          3,
+          3
+        ],
+        "structure": [
+          2.5,
+          2.5
+        ],
+        "communication": [
+          1.5,
+          1.5
+        ],
+        "sources": [
+          1,
+          1
+        ]
+      },
+      "third": {
+        "task": [
+          4,
+          4.5
+        ],
+        "knowledge": [
+          4,
+          4.5
+        ],
+        "argument": [
+          6,
+          6.5
+        ],
+        "research": [
+          2.5,
+          2.5
+        ],
+        "structure": [
+          2,
+          2
+        ],
+        "communication": [
+          1,
+          1
+        ],
+        "sources": [
+          0.5,
+          0.5
+        ]
+      },
+      "marginal_fail": {
+        "task": [
+          3,
+          3.5
+        ],
+        "knowledge": [
+          3,
+          3.5
+        ],
+        "argument": [
+          4.5,
+          5
+        ],
+        "research": [
+          2,
+          2
+        ],
+        "structure": [
+          1.5,
+          1.5
+        ],
+        "communication": [
+          1,
+          1
+        ],
+        "sources": [
+          0.5,
+          0.5
+        ]
+      },
+      "fail": {
+        "task": [
+          0,
+          2.5
+        ],
+        "knowledge": [
+          0,
+          2.5
+        ],
+        "argument": [
+          0,
+          4
+        ],
+        "research": [
+          0,
+          1.5
+        ],
+        "structure": [
+          0,
+          1
+        ],
+        "communication": [
+          0,
+          0.5
+        ],
+        "sources": [
+          0,
+          0
+        ]
+      }
+    }
+  }
+}

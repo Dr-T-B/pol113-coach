@@ -1,0 +1,221 @@
+{
+  "id": "LS14",
+  "code": "T5",
+  "title": "Tharoor, Chapter 5: The Myth of Enlightened Despotism",
+  "book": "tharoor",
+  "chapter": "5",
+  "day": "2027-01-02",
+  "minutes": 35,
+  "outcomes": [
+    "LO1",
+    "LO6",
+    "LO7"
+  ],
+  "cards": [
+    "M5",
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "F5",
+    "F6",
+    "E4"
+  ],
+  "student": {
+    "lesson_question": "How do you write about mass suffering as evidence, and not only as horror?",
+    "recall": {
+      "minutes": 5,
+      "intro": "From Lesson 12. Write your answers before you look back.",
+      "prompts": [
+        "What did Lord Elphinstone recommend in 1859?",
+        "How did the census make divisions sharper?",
+        "Which mistakes does Tharoor say that Congress made?"
+      ]
+    },
+    "priority_reading": {
+      "minutes": 6,
+      "passages": [
+        {
+          "section": "Feast and Famine: The British and ‘Starving India’",
+          "from": "The British tended to base their refusal to intervene",
+          "to": "nature’s way of responding to overpopulation’.",
+          "look_for": "Three ideas. Could each one sound reasonable to someone at the time?"
+        },
+        {
+          "section": "The Brutish Raj",
+          "from": "No doubt some good Englishmen will say",
+          "to": "for each human life.",
+          "look_for": "The argument against ‘one bad man’."
+        }
+      ],
+      "optional": {
+        "section": "Feast and Famine: The British and ‘Starving India’ (Lawrence James)",
+        "from": "The facts of British culpability,",
+        "to": "James avoids mentioning those figures.",
+        "look_for": "If you have two more minutes: how Tharoor takes an opponent’s evidence and turns it."
+      }
+    },
+    "notes": {
+      "minutes": 8,
+      "sections": [
+        {
+          "heading": "What the chapter argues",
+          "paragraphs": [
+            "An ‘enlightened despot’ is a ruler who gives people no vote but looks after them. Some defenders say that this is what British India was. Tharoor answers with three tests: famine, forced migration and violence. If rulers who claimed to care let millions die, moved people like goods and rewarded a massacre, then the claim is a myth."
+          ]
+        },
+        {
+          "heading": "How he makes the case",
+          "paragraphs": [
+            "He argues from choices. Droughts happen. What matters is what officials then decided. So he looks for orders, prices, exports and wages, and not only for numbers of dead.",
+            "He also uses contrast. Before the British, he says, Indian rulers cut taxes and fixed prices in hard times. After independence there was no large famine. British rule is the part in between.",
+            "His tone is angrier here than anywhere else in the book. He says himself that no Indian can write about Jallianwala Bagh objectively (M5)."
+          ]
+        },
+        {
+          "heading": "Three pieces of evidence to know well",
+          "paragraphs": [
+            "Three reasons to do little (F2). Free trade, Malthus and saving money. These are ideas, held by educated people. That makes the point stronger than cruelty would, because it shows how a system can kill without anyone intending it.",
+            "The Temple wage (F3). Starving people had to do hard labour for too little food. Temple had once imported rice for the hungry, and was attacked for it. The next time, he cut costs. One career shows how the system rewarded harshness.",
+            "Jallianwala Bagh (F6). Troops fired 1,650 rounds into an unarmed crowd. Officially at least 379 people died, and the Congress inquiry put the number far higher. The House of Commons censured General Dyer, the House of Lords cleared him, and supporters raised £26,317 for him. Those reactions are why Tharoor can treat the massacre as more than one man’s crime."
+          ]
+        },
+        {
+          "heading": "One thing to question",
+          "paragraphs": [
+            "Were the officials cruel, or helpless? Lawrence James, a defender of empire, says that they were humane but short of resources. Tharoor replies that James’s only proof is a rising population, which tells us nothing about the places where people starved. Then test the figures too. Tharoor puts famine deaths at 30 to 35 million, and the total shifts within the chapter (F1). For the famine of 1943, he puts much of the blame on Churchill and relies mainly on one historian, Madhusree Mukerjee (F4). The safest use of this chapter is to argue from policies, which can be checked, and to give totals to the person who counted them."
+          ]
+        },
+        {
+          "heading": "Link to the exam",
+          "paragraphs": [
+            "Write plainly. You do not need words like ‘horrific’ to show that something mattered. State what was decided, by whom, and what followed. One exact policy with its consequence is worth more than a paragraph of outrage. Use famine for a question about motives, forced migration for one about long-term effects (F5), and Jallianwala Bagh for one about how resistance grew."
+          ]
+        }
+      ]
+    },
+    "key_terms": [
+      {
+        "term": "Enlightened despotism",
+        "meaning": "Rule without democracy that claims to be for the people’s good."
+      },
+      {
+        "term": "Malthusian",
+        "meaning": "From Thomas Malthus: the idea that hunger and disease limit a growing population."
+      },
+      {
+        "term": "Laissez-faire",
+        "meaning": "Leaving the market alone."
+      },
+      {
+        "term": "Indenture",
+        "meaning": "A contract that binds a worker to one employer for a fixed time."
+      },
+      {
+        "term": "Transportation",
+        "meaning": "Sending convicts to work in distant colonies."
+      },
+      {
+        "term": "Relief",
+        "meaning": "Help given in a famine, such as food or paid work."
+      }
+    ],
+    "task": {
+      "minutes": 12,
+      "title": "Argue from a decision",
+      "instructions": [
+        "Choose one: the Temple wage, the rice exports of 1866, or the fund for General Dyer (1 minute).",
+        "Write three short lines: who decided, what they decided, and what it led to (3 minutes).",
+        "Turn them into a paragraph of about 120 words that proves something about British rule. Use no adjectives of horror (8 minutes)."
+      ]
+    },
+    "exit_check": {
+      "minutes": 4,
+      "questions": [
+        "What were the three reasons for not intervening in famines?",
+        "Why does the fund for Dyer matter to Tharoor’s argument?",
+        "Why should you write ‘Tharoor puts it at’ before a death toll?"
+      ]
+    },
+    "task_check": [
+      "**Temple wage (F3):** Lytton sends Temple to cut costs. Relief becomes hard labour for too little food. It shows that saving money came before saving lives.",
+      "**Rice exports (F2):** officials leave the market alone. Food leaves Orissa while a million or more people die. It shows an idea at work, not only neglect.",
+      "**Dyer’s fund (F6):** supporters reward him after the Commons has censured him. It shows approval that went beyond one officer.",
+      "**To lift it:** add what a defender might say, such as Lawrence James’s claim that officials were humane and short of resources, and answer it.",
+      "Check every number. Does it have an owner?"
+    ]
+  },
+  "tutor": {
+    "aim": "She can use a policy and its consequence as evidence, calmly and accurately.",
+    "before_you_start": [
+      "This chapter describes famine and a massacre. Check that she is ready for it, and stop if she needs to.",
+      "The reading avoids the worst descriptions. The rest of the chapter is not needed.",
+      "She has her first timed essay today at 1pm, and it is on Begum. Do this lesson in the morning and then leave Tharoor alone."
+    ],
+    "opening": "Ask her: which is worse, someone who harms you on purpose, or someone who could have helped and had a theory about why they should not? Tharoor’s chapter is mostly about the second.",
+    "questions_timing": "She can read the teaching notes in about three minutes. Use the other five for two of these questions, and keep the rest for after the task.",
+    "questions": [
+      {
+        "ask": "Why is ‘three ideas’ a stronger argument than ‘they were cruel’?",
+        "strong": "Ideas can be shown in documents and explain a pattern over many years. Cruelty describes one person.",
+        "weak": "‘Because it sounds more academic.’",
+        "follow_up": "Which of the three ideas do you still hear today?"
+      },
+      {
+        "ask": "Lawrence James says that the officials were humane but short of resources. How does Tharoor reply?",
+        "strong": "He says that James’s only proof is a rising population, which tells you nothing about the places where people starved.",
+        "weak": "‘He says James is wrong.’ Ask how.",
+        "follow_up": "Is there any part of James’s point that you would keep?"
+      },
+      {
+        "ask": "Why does it matter that the public raised money for Dyer?",
+        "strong": "It shows approval beyond one officer. Tharoor uses it as evidence about the British in India. Other accounts say that a British newspaper ran the fund, so ‘supporters’ is the safest word.",
+        "weak": "‘It shows that people were evil.’",
+        "follow_up": "Parliament’s two Houses disagreed about him. Does that help or hurt Tharoor?"
+      },
+      {
+        "ask": "Is it a weakness that Tharoor says he cannot be objective?",
+        "strong": "It is honest, and it warns the reader. It also means that you should check his strongest language against his evidence.",
+        "weak": "‘Yes, so we cannot trust him.’",
+        "follow_up": "Does Begum have the same problem?"
+      }
+    ],
+    "mistakes": [
+      {
+        "mistake": "She lists horrors.",
+        "correction": "Ask what each one proves about how India was governed. If she cannot say, cut it."
+      },
+      {
+        "mistake": "She writes ‘35 million people were killed by Britain’.",
+        "correction": "Two problems: the owner of the number is missing, and ‘killed’ is not what Tharoor shows. He argues that policy made famine deadly."
+      }
+    ],
+    "recall_answers": [
+      {
+        "answer": "‘Divide and rule’, after Hindus and Muslims had rebelled together.",
+        "card": "V1"
+      },
+      {
+        "answer": "It fixed people in single boxes by religion and caste, when lines had often been blurred.",
+        "card": "V2"
+      },
+      {
+        "answer": "Resigning its ministries in 1939, and the Quit India campaign that put its leaders in jail.",
+        "card": "K4"
+      }
+    ],
+    "task_guide": [
+      "The paragraph should name a decision-maker, a decision and a result.",
+      "Temple wage: F3. Rice exports: F2. The fund for Dyer: F6.",
+      "If she uses ‘horrific’, ‘terrible’ or ‘evil’, ask her to replace the word with a fact.",
+      "A First adds a defender’s reply and answers it."
+    ],
+    "exit_answers": [
+      "Free trade, Malthus’s ideas about population, and saving public money.",
+      "It suggests that many people approved, so he cannot be explained away as one bad officer.",
+      "Because totals are estimates, and the chapter itself gives more than one."
+    ],
+    "stretch": "Tharoor compares death tolls under British rule with those of Stalin and Mao, and calls such comparisons ‘invidious’. Why make them, then?",
+    "fifteen_minutes": "Read the ‘three considerations’ passage together. Ask the first and second questions. She writes the three short lines only."
+  }
+}

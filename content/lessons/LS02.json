@@ -1,0 +1,234 @@
+{
+  "id": "LS02",
+  "code": "S2",
+  "title": "Reading a book as an argument",
+  "book": "both",
+  "chapter": null,
+  "day": "2026-12-30",
+  "minutes": 35,
+  "outcomes": [
+    "LO5",
+    "LO7"
+  ],
+  "cards": [
+    "R1",
+    "R2",
+    "R4",
+    "S1",
+    "S4",
+    "M1",
+    "E2",
+    "E7",
+    "S11"
+  ],
+  "student": {
+    "lesson_question": "How do you write about a book, and not only about what happened in it?",
+    "recall": {
+      "minutes": 5,
+      "intro": "From Lesson 1. Write your answers before you look back.",
+      "prompts": [
+        "Which three criteria carry 34 of the 50 marks?",
+        "Which words in the example question tell you to write about Begum’s method?",
+        "What does a First do with a piece of evidence that a 2:1 does not?"
+      ]
+    },
+    "worked_example": {
+      "minutes": 6,
+      "title": "Four layers, two books",
+      "intro": "Every chapter you read has four layers. Ask one question of each.",
+      "header": [
+        "Layer",
+        "Ask yourself",
+        "Begum",
+        "Tharoor"
+      ],
+      "widths": [
+        2.2,
+        3.6,
+        5.6,
+        5.6
+      ],
+      "rows": [
+        [
+          "Claim",
+          "What does the author want me to believe?",
+          "Squatting was a political claim to a home, not only a sign of need (R4).",
+          "India was governed for the benefit of Britain (E7)."
+        ],
+        [
+          "Method",
+          "How does the author build the case?",
+          "Interviews with just over forty squatters and activists, read beside thin archives (R1).",
+          "Takes a benefit claimed for empire and asks who gained, often through Western witnesses (M1)."
+        ],
+        [
+          "Voice",
+          "Who is actually speaking here?",
+          "Kadir demands a rent book. Begum explains what the demand means (S1).",
+          "“Greatest crime in all history” is Durant’s phrase. Tharoor quotes it (M1)."
+        ],
+        [
+          "Evidence",
+          "What detail could I remember and use?",
+          "22 adults and 50 children, Old Montague Street, summer 1975 (S4).",
+          "Duties of 70 to 80 per cent on Indian cloth (E2)."
+        ]
+      ],
+      "after": "Notice that only the last layer is about facts. Argument is the largest single criterion, so a list of facts cannot take an essay very far."
+    },
+    "notes": {
+      "minutes": 8,
+      "sections": [
+        {
+          "heading": "Two very different authors",
+          "paragraphs": [
+            "Begum works upwards from people. She collects their stories, sets them beside official records, and builds a claim from the pattern. She is open about her limits, and says that her book is not the final account (R2).",
+            "Tharoor works downwards from an accusation. He takes something said in empire’s favour, such as railways or good government, and argues against it. He says openly that he wants to refute empire’s defenders. He is closer to a lawyer making a case than to a judge weighing one.",
+            "One quick test of method is to watch what each author does with people who disagree. Begum quotes the historian Sarah Glynn, accepts part of her view and then adds to it (S11). Tharoor names the historian Niall Ferguson and argues against him directly.",
+            "Neither way is wrong. But each has its own strengths and its own risks, and good essays name both."
+          ]
+        },
+        {
+          "heading": "Keep the voices apart",
+          "paragraphs": [
+            "Both books are full of other people talking. The most common mistake is to give their words to the author. If you write “Tharoor calls empire the greatest crime in all history”, you are wrong: Will Durant did.",
+            "One sentence pattern solves this and adds analysis at the same time: “[Speaker] says … . [Author] uses this to … . This matters because … .” For example: “Abdul Kadir demands a rent book. Begum uses this to show that squatters wanted to be recognised as tenants. This matters because it turns a break-in into a claim on the state.”"
+          ]
+        },
+        {
+          "heading": "Choose verbs that do some work",
+          "paragraphs": [
+            "“Says” and “shows” are weak. Try these. An author argues, challenges, concedes or concludes. A witness recalls, insists or admits. A piece of evidence supports, complicates or undermines a claim. The right verb tells the marker who is speaking and how strong the point is."
+          ]
+        },
+        {
+          "heading": "Question both books",
+          "paragraphs": [
+            "Questioning an author is not the same as disagreeing. Ask three things. What does this evidence prove? What does it leave open? What would someone on the other side say? You can admire a book and still answer all three. In fact, the strongest praise in an essay comes after a fair test. Do this as you go, not in a separate paragraph."
+          ]
+        },
+        {
+          "heading": "Link to the exam",
+          "paragraphs": [
+            "Any question with the author’s name in it is asking for all four layers. When you plan, write C, M, V and E down the side of the page and check that each one appears. If a letter has nothing beside it, that is the next thing to think about."
+          ]
+        }
+      ]
+    },
+    "key_terms": [
+      {
+        "term": "Claim",
+        "meaning": "Something the author wants you to accept, which could be disputed."
+      },
+      {
+        "term": "Method",
+        "meaning": "How the author finds evidence and builds the argument."
+      },
+      {
+        "term": "Concede",
+        "meaning": "To accept that part of the other side’s case is right."
+      },
+      {
+        "term": "Archive",
+        "meaning": "A collection of records kept from the past, such as letters, reports, photographs or films."
+      }
+    ],
+    "task": {
+      "minutes": 12,
+      "title": "Find the four layers",
+      "instructions": [
+        "Open your printed copy of Inglorious Empire at the start of Chapter 1. Read from “In 1930, a young American historian” to the end of the first long quotation (3 minutes).",
+        "Write four short sentences: one for the claim, one for the method, one for the voice and one for the evidence (5 minutes).",
+        "Use the three-part pattern to write about Durant: “Durant says … . Tharoor uses this to … . This matters because …” (4 minutes)."
+      ]
+    },
+    "exit_check": {
+      "minutes": 4,
+      "questions": [
+        "Name the four layers.",
+        "Who called British rule the “greatest crime in all history”?",
+        "Give one strength and one risk of the way Tharoor argues."
+      ]
+    },
+    "task_check": [
+      "**Claim:** Britain’s conquest of India was deliberate plunder by a trading company.",
+      "**Method:** Tharoor opens with a Western witness who was shocked by what he saw, and uses the language of crime.",
+      "**Voice:** the strongest words are Durant’s. Tharoor adds his approval by calling the book a classic.",
+      "**Evidence:** a visit in 1930, a book called The Case for India, and 173 years of plunder, which takes us back to 1757.",
+      "**Your three-part pattern:** the second sentence should say what Tharoor gains by quoting Durant, and not only that he quotes him."
+    ]
+  },
+  "tutor": {
+    "aim": "She can separate what an author claims from how it is argued, who is speaking, and what the evidence is.",
+    "before_you_start": [
+      "Read the first two paragraphs of Tharoor’s Chapter 1 yourself, with the quotation that follows them.",
+      "She needs her printed copy of Inglorious Empire for the task."
+    ],
+    "opening": "Tell her about something you both saw or did this week, but tell it with a clear slant. Then ask: what was I trying to make you believe, and how did I do it? That is reading for argument.",
+    "questions_timing": "She can read the teaching notes in about three minutes. Use the other five for two of these questions, and keep the rest for after the task.",
+    "questions": [
+      {
+        "ask": "How is the way Begum argues different from the way Tharoor argues?",
+        "strong": "Begum builds up from people’s stories and admits limits. Tharoor starts with a claim made for empire and takes it apart, like a lawyer.",
+        "weak": "‘One is about London and the other is about India.’ That is topic, not method.",
+        "follow_up": "Which way do you find more persuasive, and why?"
+      },
+      {
+        "ask": "Why would an Indian author open his book with an American?",
+        "strong": "An outsider cannot be dismissed as having a national grudge. It makes the accusation look independent.",
+        "weak": "‘Because Durant was a famous historian.’ Partly true, but it misses the tactic.",
+        "follow_up": "What is the risk of relying on him? (He was angry too, and he is one voice.)"
+      },
+      {
+        "ask": "Why does it matter who is speaking?",
+        "strong": "The same words mean different things from a witness, a scholar and the author. A wrong attribution is a factual error, and it hides how the author uses the voice.",
+        "weak": "‘You lose marks for referencing.’ It is about meaning before it is about marks.",
+        "follow_up": "Turn this into two sentences: ‘Begum says take me to court or give me a rent book.’"
+      },
+      {
+        "ask": "Can you think a book is right and still criticise it?",
+        "strong": "Yes. You can accept the main claim and say that one piece of evidence is thin, or that a question is left open.",
+        "weak": "‘Only if you disagree with it.’",
+        "follow_up": "Try it with something you like: a film, a song or a book."
+      }
+    ],
+    "mistakes": [
+      {
+        "mistake": "She writes a summary when asked for the claim.",
+        "correction": "Ask: ‘Could someone disagree with that sentence?’ If not, it is a fact and not a claim."
+      },
+      {
+        "mistake": "She says Tharoor is ‘biased’ and leaves it there.",
+        "correction": "Ask what his approach lets him do well, and what it makes him leave out. One of each."
+      }
+    ],
+    "recall_answers": [
+      {
+        "answer": "Quality of argument, addressing the task, and knowledge and understanding.",
+        "source": "Lesson 1"
+      },
+      {
+        "answer": "“How does Shabna Begum examine”.",
+        "source": "Practice paper"
+      },
+      {
+        "answer": "It tests the evidence: it asks how far it holds or what someone else would say.",
+        "source": "Lesson 1"
+      }
+    ],
+    "task_guide": [
+      "Claim: Britain’s conquest of India was deliberate plunder by a trading company.",
+      "Method: he opens with a Western witness who was shocked by what he saw, and with the language of crime.",
+      "Voice: the strongest words are Durant’s. Tharoor adds his own approval by calling the book a classic.",
+      "Evidence: a visit in 1930, a book called The Case for India, and 173 years of plunder, which takes us back to 1757.",
+      "For the pattern, accept any answer in which the second sentence says what Tharoor gains by quoting Durant."
+    ],
+    "exit_answers": [
+      "Claim, method, voice and evidence.",
+      "Will Durant, in The Case for India. Tharoor quotes him.",
+      "Strength: he takes on the other side’s best points directly and is clear about where he stands. Risk: he may choose the evidence that suits the case, or lean on one angry source."
+    ],
+    "stretch": "Ask her to find one sentence on the first two pages where Tharoor tells the reader what to feel. What would the sentence lose if it were neutral?",
+    "fifteen_minutes": "Go through the four-layer table together. Do the second and third parts of the task. Finish with the exit check."
+  }
+}

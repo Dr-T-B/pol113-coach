@@ -1,0 +1,218 @@
+{
+  "id": "LS11",
+  "code": "T3",
+  "title": "Tharoor, Chapter 3: Democracy, the Press and the Rule of Law",
+  "book": "tharoor",
+  "chapter": "3",
+  "day": "2027-01-01",
+  "minutes": 35,
+  "outcomes": [
+    "LO1",
+    "LO7"
+  ],
+  "cards": [
+    "M2",
+    "G6",
+    "G7",
+    "G8",
+    "G11",
+    "K2",
+    "G9"
+  ],
+  "student": {
+    "lesson_question": "Did Britain leave India its freedoms, or only the forms of them?",
+    "recall": {
+      "minutes": 5,
+      "intro": "From Lesson 7. Write your answers before you look back.",
+      "prompts": [
+        "What did Queen Victoria promise in 1858, and what had happened by 1930?",
+        "What is a counterfactual, and what does Tharoor admit about his?",
+        "What does Tharoor accept that British rule brought ‘on the positive side’?"
+      ]
+    },
+    "priority_reading": {
+      "minutes": 6,
+      "passages": [
+        {
+          "section": "The (Partly) Free Press (near the end)",
+          "from": "The revised Press Act of 1910 was designed",
+          "to": "the Indians who worked in the media.",
+          "look_for": "The mechanism, and who it does not apply to. Also the credit he gives at the end."
+        },
+        {
+          "section": "‘Rule of Law’: The Boot and the Spleen (the last paragraph)",
+          "from": "Of course, the court system, the penal code,",
+          "to": "every other country in the world.",
+          "look_for": "What he grants, and what he adds straight after it."
+        }
+      ],
+      "optional": {
+        "section": "‘Rule of Law’: The Boot and the Spleen",
+        "from": "A certain type of case popped up frequently",
+        "to": "‘moderate’ violence would have ruptured it.)",
+        "look_for": "If you have two more minutes: what the court decided, and how small the punishment was."
+      }
+    },
+    "notes": {
+      "minutes": 8,
+      "sections": [
+        {
+          "heading": "What the chapter argues",
+          "paragraphs": [
+            "Defenders of empire point to three gifts: a free press, a parliament and the rule of law. Tharoor accepts that all three existed under British rule. He argues that each was bent to suit the rulers. India kept them and made them its own, so the credit for what they are today is mostly Indian."
+          ]
+        },
+        {
+          "heading": "How he makes the case",
+          "paragraphs": [
+            "He opens with his opponent. Niall Ferguson says that Indian democracy owes a great deal to Britain (M2). Tharoor then takes the gifts one at a time, and uses the same method each time: here is the principle, here is how it worked for Indians.",
+            "This is a different kind of argument from Chapter 1. There he showed harm. Here he shows a gap between a rule on paper and a rule in practice. It is harder to answer, because he does not need to deny that the rule existed."
+          ]
+        },
+        {
+          "heading": "Three pieces of evidence to know well",
+          "paragraphs": [
+            "The Press Act of 1910 (G6). Papers had to pay a deposit, which they lost if they displeased the government. Tharoor says that only Indian papers were at risk. British-owned papers were never punished in this way for racist abuse.",
+            "The Fuller case (G7). An Indian servant dies after a blow from his British master. The punishment is fifteen days or a small fine. Tharoor gives Jordanna Bailkin’s count: in two centuries, only three cases led to Britons being executed for killing Indians.",
+            "Laws that stayed (G8). Laws on sedition, same-sex relations and adultery were still in force when Tharoor wrote in 2016. Britain had changed its own by then. In 2018, after the book came out, India’s Supreme Court struck down the law on adultery, and the ban on same-sex relations between consenting adults."
+          ]
+        },
+        {
+          "heading": "One thing to question",
+          "paragraphs": [
+            "How much credit is fair? Tharoor says that the courts, the penal code and respect for the law are ‘worthy legacies’ (K2). He also says that democracy lasted better in former British colonies than in others (G11). If a thing works well now, does it matter that it was unfair then? His answer is that Indians chose it and repaired it. A defender would say that they still needed something to repair."
+          ]
+        },
+        {
+          "heading": "Link to the exam",
+          "paragraphs": [
+            "Use this chapter when a question asks ‘how convincing’. It contains the most honest concessions in the book. A good paragraph takes one gift, grants what is true, shows the double standard, and then decides. Do not say ‘Tharoor denies that Britain brought the rule of law’. He says that it was brought, and that it was not applied equally. That small difference shows the marker that you have read him carefully."
+          ]
+        }
+      ]
+    },
+    "key_terms": [
+      {
+        "term": "Vernacular",
+        "meaning": "The everyday language of a place. Here, Indian languages as opposed to English."
+      },
+      {
+        "term": "Sedition",
+        "meaning": "Encouraging people to oppose the government. Under British rule, a crime."
+      },
+      {
+        "term": "Penal code",
+        "meaning": "A set of criminal laws."
+      },
+      {
+        "term": "Rule of law",
+        "meaning": "The idea that everyone is under the same law, including the powerful."
+      },
+      {
+        "term": "Double standard",
+        "meaning": "One rule for some people and another for others."
+      },
+      {
+        "term": "Constituent Assembly",
+        "meaning": "The body of Indians that wrote independent India’s constitution."
+      }
+    ],
+    "task": {
+      "minutes": 12,
+      "title": "On paper and in practice",
+      "instructions": [
+        "Choose one ‘gift’: the press, parliament or the law (1 minute).",
+        "Fill in four short lines: what defenders say, what is true, what Tharoor shows, and what is still open (3 minutes).",
+        "Turn them into one paragraph of about 120 words. Start with what is true, not with the criticism (8 minutes)."
+      ]
+    },
+    "exit_check": {
+      "minutes": 4,
+      "questions": [
+        "Why was the Press Act of 1910 unfair even to papers that broke no law?",
+        "What does the Fuller case prove, and what does it not prove?",
+        "Who chose India’s parliamentary system, according to Tharoor?"
+      ]
+    },
+    "task_check": [
+      "**Press:** Britain did start newspapers in India, and allowed Indian ones. The Press Act then put only Indian papers at risk (G6).",
+      "**Parliament:** India copied Westminster by choice. Nehru said that British rule itself rested on fear (G11).",
+      "**Law:** the courts and code are ‘worthy legacies’ (K2). The Fuller case shows that they were not applied equally (G7).",
+      "**Still open:** whether an unfair start cancels the value of what followed.",
+      "**To lift it:** say which word in the defenders’ claim is wrong. Often it is ‘gave’."
+    ]
+  },
+  "tutor": {
+    "aim": "She can grant a benefit, show how it was applied unequally, and reach a judgement.",
+    "before_you_start": [
+      "Read the three short passages, including the optional one.",
+      "This chapter quotes a racist slur from Lord Curzon. It is not in her passages.",
+      "The part about present-day India is ten years old. Remind her to write ‘when Tharoor was writing’."
+    ],
+    "opening": "Ask her: if a school has a perfect rule about bullying but only punishes some pupils under it, does it have a rule? That is this chapter.",
+    "questions_timing": "She can read the teaching notes in about three minutes. Use the other five for two of these questions, and keep the rest for after the task.",
+    "questions": [
+      {
+        "ask": "Why does Tharoor begin with Ferguson’s claim and not his own?",
+        "strong": "It shows that the argument is real, and it lets him answer point by point.",
+        "weak": "‘To show that Ferguson is wrong.’ He has not shown it yet.",
+        "follow_up": "What would the chapter lose if Ferguson were missing?"
+      },
+      {
+        "ask": "Tharoor quotes a British-owned paper that urged violence in 1908 and suffered nothing. Why is that stronger than saying Indian papers were censored?",
+        "strong": "Censorship alone could be about public order. Treating two groups differently shows that it was about power.",
+        "weak": "‘Because violence is worse.’",
+        "follow_up": "Find me one more double standard in the book."
+      },
+      {
+        "ask": "Is it a problem for Tharoor that India kept these institutions?",
+        "strong": "It could be. He answers that India chose them and changed them, so keeping them is not gratitude.",
+        "weak": "‘No, because they were bad.’ He says some were good.",
+        "follow_up": "What would convince you that Britain deserves some credit?"
+      },
+      {
+        "ask": "What does ‘the only sanction is fear’ add, and whose words are they?",
+        "strong": "Nehru’s. He lived under the system and was jailed by it, so he speaks as a witness.",
+        "weak": "‘Tharoor says that British rule was based on fear.’",
+        "follow_up": "Turn that into two sentences with both names."
+      }
+    ],
+    "mistakes": [
+      {
+        "mistake": "She writes that there was no free press or law under the British.",
+        "correction": "He says that there was, but not equally. Ask her to add ‘but only for’."
+      },
+      {
+        "mistake": "She treats the laws in this chapter as still in force.",
+        "correction": "The adultery law was struck down in 2018, and Section 377 no longer covers consenting adults. ‘When Tharoor was writing’ keeps it right."
+      }
+    ],
+    "recall_answers": [
+      {
+        "answer": "Equal access to public office. By 1930 Indians held 4 per cent of the top posts, on Durant’s figure.",
+        "card": "G3"
+      },
+      {
+        "answer": "An argument about what would have happened if events had gone differently. He admits that it cannot be proved.",
+        "card": "M3"
+      },
+      {
+        "answer": "Law and order, an end to long conflicts and less violent politics.",
+        "card": "K7"
+      }
+    ],
+    "task_guide": [
+      "The paragraph should begin by granting something real.",
+      "Press: G6. Parliament: G11. Law: K2 with G7. Laws that stayed: G8.",
+      "Look for the word ‘but’ or ‘yet’ in the middle. That is where the argument turns.",
+      "A First says exactly what remains open. A 2:1 gives both sides. A 2:2 lists unfair laws."
+    ],
+    "exit_answers": [
+      "Papers had to pay a deposit in advance. Tharoor says that only Indian ones risked losing it, and the government decided what counted as an offence.",
+      "It proves that a British killer could be punished lightly. It does not show on its own how common that was. The three executions in two centuries help with that.",
+      "Indians, in their own Constituent Assembly."
+    ],
+    "stretch": "Tharoor would like India to have a president and not a prime minister. Does his view of today’s politics affect how he judges the past?",
+    "fifteen_minutes": "Read the ‘worthy legacies’ passage together. Ask the second and third questions. She writes the four short lines for the law."
+  }
+}

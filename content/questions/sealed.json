@@ -1,0 +1,309 @@
+[
+  {
+    "id": "SQ1-A",
+    "paper": "Question 1",
+    "book": "tharoor",
+    "shape": "A",
+    "origin": "new",
+    "label": "Practice question, written for this pack. Not a prediction.",
+    "marks": 50,
+    "minutes": 90,
+    "wording": "In Inglorious Empire, how does Tharoor examine the way Britain governed India, what drove British policy, and what were its short-term and long-term consequences?",
+    "parts": [
+      "How does Tharoor examine it? Say how he builds his case.",
+      "How did Britain govern? Choose two or three methods and explain how each worked.",
+      "What drove policy? Rank the motives.",
+      "What were the short-term consequences?",
+      "What were the long-term consequences?"
+    ],
+    "trap": "Writing about how Britain made money. That is part of the answer to ‘what drove policy’, but the question is about governing: law, office, division and force.",
+    "planning_prompt": [
+      "Minutes 1–2: number the five jobs. Write a one-sentence answer.",
+      "Minutes 3–6: choose three ways of governing, from three different chapters.",
+      "Minutes 7–8: rank profit, control and ideas such as free trade.",
+      "Minutes 9–10: plan one long-term effect that Tharoor regrets and one that he values."
+    ],
+    "counter_argument": "Tharoor may join separate decisions into one plan. Governors disagreed, some officials objected, and some of the results, such as the courts, are things that Indians kept.",
+    "map": [
+      "Method: promises set against practice (G3), British witnesses (G9).",
+      "Governing by race: careers blocked (G4), unequal courts (G7), press rules (G6).",
+      "Governing by division: census and electorates (V2, V4).",
+      "Governing cheaply: famine relief (F2, F3).",
+      "Motives to rank: revenue (E1), control after 1857 (V1), free-trade ideas (F2).",
+      "Short term: betrayal after the war (G5), Amritsar (F6).",
+      "Long term: partition (V6), laws that stayed (G8), courts that Indians value (K2).",
+      "Possible line 1: fair rules on paper, unequal rule in practice.",
+      "Possible line 2: not one policy but several, which Tharoor joins together too neatly."
+    ],
+    "map_cards": [
+      "G3",
+      "G9",
+      "G4",
+      "G7",
+      "G6",
+      "V2",
+      "V4",
+      "F2",
+      "F3",
+      "E1",
+      "V1",
+      "G5",
+      "F6",
+      "V6",
+      "G8",
+      "K2"
+    ],
+    "bands": {
+      "first": "Ranks the motives and shows how each shaped a way of governing. Uses a concession to refine the claim.",
+      "two_one": "Covers all five jobs with accurate evidence, and gives a counter-view near the end.",
+      "two_two": "Describes injustices one after another. Motives and consequences get a sentence each."
+    },
+    "outcomes": [
+      "LO1",
+      "LO5"
+    ],
+    "use": "2027-01-03"
+  },
+  {
+    "id": "SQ1-B",
+    "paper": "Question 1",
+    "book": "tharoor",
+    "shape": "B",
+    "origin": "new",
+    "label": "Practice question, written for this pack. Not a prediction.",
+    "marks": 50,
+    "minutes": 90,
+    "wording": "How far does Tharoor persuade you that India would have been better off without British rule?",
+    "parts": [
+      "What does he say would have happened?",
+      "What evidence supports that?",
+      "What counts against it?",
+      "How far are you persuaded, and about what?"
+    ],
+    "trap": "Listing the harm that Britain did. Harm shows that British rule was bad. It does not show what would have happened without it.",
+    "planning_prompt": [
+      "Minutes 1–2: write the difference between ‘harmed’ and ‘would have been better off’.",
+      "Minutes 3–6: choose three areas: industry, unity and government.",
+      "Minutes 7–8: for each, ask how sure anyone can be.",
+      "Minutes 9–10: write your answer to ‘how far’, with a condition."
+    ],
+    "counter_argument": "Without Britain, India might have faced another empire, or wars between its own rulers. Tharoor chooses a hopeful alternative, and nobody can check it.",
+    "map": [
+      "A counterfactual, and he admits that it cannot be proved (M3).",
+      "Support: old ideas of unity (G1), self-governing villages (G2), industries that worked until rules stopped them (E2, E5).",
+      "Harm that would not have happened in this form: famine policy (F2), separate electorates (V4).",
+      "Against: machines would have hurt weavers anyway (E8), caste was there already (K3), law and order (K7), mistakes after 1947 (K5).",
+      "Possible line 1: he proves harm, not the better India that might have been.",
+      "Possible line 2: largely persuaded. Industries that already worked (E2, E5) make his alternative likely, though not certain.",
+      "Reward essays that keep ‘harmed’ and ‘better off’ apart."
+    ],
+    "map_cards": [
+      "M3",
+      "G1",
+      "G2",
+      "E2",
+      "E5",
+      "F2",
+      "V4",
+      "E8",
+      "K3",
+      "K7",
+      "K5"
+    ],
+    "bands": {
+      "first": "Keeps harm and alternative apart, judges different areas differently, and says what no evidence could settle.",
+      "two_one": "Weighs support and objections with accurate evidence. Treats the counterfactual as one problem among several.",
+      "two_two": "Lists damage done by Britain and treats it as proof of what would have happened."
+    },
+    "outcomes": [
+      "LO5",
+      "LO7"
+    ],
+    "use": "2027-01-05"
+  },
+  {
+    "id": "SQ1-D",
+    "paper": "Question 1",
+    "book": "tharoor",
+    "shape": "D",
+    "origin": "new",
+    "label": "Practice question, written for this pack. Not a prediction.",
+    "marks": 50,
+    "minutes": 90,
+    "wording": "How does Inglorious Empire try to change the way that Britain remembers its empire, and how well does it succeed?",
+    "parts": [
+      "How does Tharoor think that Britain remembers its empire?",
+      "How does the book try to change that?",
+      "Which methods work best?",
+      "What would success look like, and does the book reach it?"
+    ],
+    "trap": "Reviewing the whole book. Keep to memory: what is forgotten, how he brings it back, and what he hopes will follow.",
+    "planning_prompt": [
+      "Minutes 1–2: write what he thinks people remember, and what they forget.",
+      "Minutes 3–6: choose three methods: witnesses, hard facts and fairness.",
+      "Minutes 7–8: ask which would persuade someone who is proud of the empire.",
+      "Minutes 9–10: decide what ‘succeed’ means before you judge."
+    ],
+    "counter_argument": "People who are proud of the empire may never read the book, or may stop when the language becomes angry. A calmer book might change more minds.",
+    "map": [
+      "The problem: pride in the empire (A1).",
+      "Methods: a Western witness first (M1), defenders quoted and answered (M2), critics from the time (M4).",
+      "Facts to remember: Dyer’s fund (F6), Bengal in 1943 (F4), railways at Indian risk (B1).",
+      "Proposals: apology and teaching (A2), the Kohinoor (A3).",
+      "Fairness: Cotton’s dam (K1), the courts (K2), limits on blame (K6).",
+      "Risk: leaning on Durant for figures (F1).",
+      "Possible line 1: better at replacing facts than at changing feelings.",
+      "Possible line 2: its fairness persuades more than its anger.",
+      "Reward a clear test of success."
+    ],
+    "map_cards": [
+      "A1",
+      "M1",
+      "M2",
+      "M4",
+      "F6",
+      "F4",
+      "B1",
+      "A2",
+      "A3",
+      "K1",
+      "K2",
+      "K6",
+      "F1"
+    ],
+    "bands": {
+      "first": "Defines success, compares methods by the reader they would reach, and judges the book against that test.",
+      "two_one": "Explains the methods accurately and gives a view, but ‘success’ is not defined.",
+      "two_two": "Summarises what Britain did and says that the book opens people’s eyes."
+    },
+    "outcomes": [
+      "LO5",
+      "LO7"
+    ],
+    "use": "spare"
+  },
+  {
+    "id": "SQ2-A",
+    "paper": "Question 2",
+    "book": "begum",
+    "shape": null,
+    "origin": "new",
+    "label": "Practice question, written for this pack. Not a prediction.",
+    "marks": 50,
+    "minutes": 90,
+    "wording": "In From Sylhet to Spitalfields, how does Shabna Begum examine the struggle to make the streets of Spitalfields safe, what shaped it, and what it led to in the short term and the long term?",
+    "parts": [
+      "How does Begum examine it? Say how she uses memories and records.",
+      "What did people do to make the streets safe?",
+      "What shaped the way they did it?",
+      "What did it lead to in the short term?",
+      "What did it lead to in the long term?"
+    ],
+    "trap": "Writing the essay you prepared on squatting. Housing matters here only where it connects to the street.",
+    "planning_prompt": [
+      "Minutes 1–2: number the five jobs. Write one sentence that answers them together.",
+      "Minutes 3–6: choose three actions, from groups at the baths to the march.",
+      "Minutes 7–8: rank police failure, ideas of home and Bangladesh’s war.",
+      "Minutes 9–10: plan one result within two years and one many years later."
+    ],
+    "counter_argument": "The patrols and the march were mostly men’s work. For some women, the street stayed dangerous, so ‘safe’ needs a limit.",
+    "map": [
+      "Method: street memories (C10, S7) beside dated events (I6, S8).",
+      "Actions: going out in groups (C10), patrols and the newspaper pitch (S7), the march (S8).",
+      "Shaped by: police failure (I6), home as a neighbourhood (R5), Bangladesh’s war (I4), age (I7).",
+      "Not the same for all: Komla stayed in (S14), Husnara went out (S15).",
+      "Short term: a public movement, and a map of safe areas (S10).",
+      "Long term: the protests of 1978 (O5), Altab Ali Park (L5), new pressures (L6).",
+      "Possible line 1: safe streets were part of home, not a separate fight.",
+      "Possible line 2: the street made the movement public, and left many women behind."
+    ],
+    "map_cards": [
+      "C10",
+      "S7",
+      "I6",
+      "S8",
+      "R5",
+      "I4",
+      "I7",
+      "S14",
+      "S15",
+      "S10",
+      "O5",
+      "L5",
+      "L6"
+    ],
+    "bands": {
+      "first": "Answers all five jobs in one argument, connects street and home, and says for whom the streets became safer.",
+      "two_one": "Covers every job with accurate evidence, but women’s experience or the long term is brief.",
+      "two_two": "Describes attacks, patrols and the march in order, or writes mainly about squatting."
+    },
+    "outcomes": [
+      "LO1",
+      "LO2",
+      "LO5"
+    ],
+    "use": "2027-01-05"
+  },
+  {
+    "id": "SQ2-B",
+    "paper": "Question 2",
+    "book": "begum",
+    "shape": null,
+    "origin": "new",
+    "label": "Practice question, written for this pack. Not a prediction.",
+    "marks": 50,
+    "minutes": 90,
+    "wording": "How far does Shabna Begum present the squatters’ gains as the result of their own actions?",
+    "parts": [
+      "What were the gains?",
+      "What did squatters do for themselves?",
+      "What came from others?",
+      "What did the state do for reasons of its own?",
+      "How does Begum balance these?"
+    ],
+    "trap": "Choosing one hero. Begum gives credit to several people, and none of them is the whole story.",
+    "planning_prompt": [
+      "Minutes 1–2: list three gains.",
+      "Minutes 3–6: beside each, write who made it happen: squatters, helpers or the state.",
+      "Minutes 7–8: ask what would have happened without each.",
+      "Minutes 9–10: write your answer to ‘how far’, with a condition."
+    ],
+    "counter_argument": "The GLC may have offered tenancies mainly because eviction was expensive. Then the squatters created the problem, but the state chose the solution.",
+    "map": [
+      "Own actions: Kadir’s challenge (S1), women on guard (S2), Old Montague Street (S4), the newspaper pitch (S7), the map (S10).",
+      "Own reasons: a belief that they were owed a home (I5).",
+      "Helpers: Fitzpatrick (I1), Race Today (I2), Mala Sen (I9), an older London movement (C6).",
+      "The state’s reasons: cost, bad publicity, and a growing acceptance that attacks were a real danger (O2).",
+      "Later gains: councillors (L2), and co-operatives that bigger bodies took over (L1).",
+      "Today: what they won is at risk (L6).",
+      "Possible line 1: helpers opened doors, and families held them.",
+      "Possible line 2: squatters made the pressure, and the state’s costs turned it into tenancies."
+    ],
+    "map_cards": [
+      "S1",
+      "S2",
+      "S4",
+      "S7",
+      "S10",
+      "I5",
+      "I1",
+      "I2",
+      "I9",
+      "C6",
+      "O2",
+      "L2",
+      "L1",
+      "L6"
+    ],
+    "bands": {
+      "first": "Weighs squatters, helpers and state for each gain, and shows how Begum shares out the credit.",
+      "two_one": "Gives all three a fair share with accurate evidence, but in separate sections.",
+      "two_two": "Says that the squatters won because they were determined, with stories as proof."
+    },
+    "outcomes": [
+      "LO2",
+      "LO7"
+    ],
+    "use": "spare"
+  }
+]

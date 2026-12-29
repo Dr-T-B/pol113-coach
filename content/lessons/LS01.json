@@ -1,0 +1,227 @@
+{
+  "id": "LS01",
+  "code": "S1",
+  "title": "What the paper asks and how it is marked",
+  "book": "both",
+  "chapter": null,
+  "day": "2026-12-30",
+  "minutes": 35,
+  "outcomes": [
+    "LO5",
+    "LO7"
+  ],
+  "cards": [
+    "S1"
+  ],
+  "student": {
+    "lesson_question": "What does a marker want from each 90-minute essay?",
+    "recall": {
+      "minutes": 5,
+      "intro": "This is the first lesson, so start with what you already know.",
+      "prompts": [
+        "How many essays will you write, and how long does the paper give you for each?",
+        "What exactly may you take into the exam room?",
+        "Look at the plan you made this morning for the example question. Which words in the question does it not answer?"
+      ]
+    },
+    "worked_example": {
+      "minutes": 6,
+      "title": "The example Question 2, taken apart",
+      "intro": "One long sentence hides five jobs.",
+      "header": [
+        "Words in the question",
+        "What they ask you to do",
+        "The trap"
+      ],
+      "widths": [
+        4.2,
+        7.0,
+        5.8
+      ],
+      "rows": [
+        [
+          "“how does Shabna Begum examine”",
+          "Explain her method: interviews, archives, her own family, and the ties between Sylhet and London.",
+          "Telling the story and forgetting the author."
+        ],
+        [
+          "“staked a claim to Spitalfields”",
+          "Show claims at several levels: the door, the street, the council and history itself.",
+          "Saying only that people moved into empty houses."
+        ],
+        [
+          "“what influenced them”",
+          "Weigh the influences, and connect each one to something people did.",
+          "Listing causes."
+        ],
+        [
+          "“short-term … consequences”",
+          "Tenancies, new confidence, and the end of the campaign group.",
+          "Stopping at “they won”."
+        ],
+        [
+          "“long-term consequences”",
+          "Co-operatives, councillors, a changed idea of home, and gains that proved fragile.",
+          "Treating the protests of 1978 as the only legacy."
+        ]
+      ],
+      "after": "Go back to your plan from this morning. Tick each job it does. Circle any job that is missing. Do not rewrite the plan. You will need it later."
+    },
+    "notes": {
+      "minutes": 8,
+      "sections": [
+        {
+          "heading": "Two essays, equal weight",
+          "paragraphs": [
+            "The exam is two essays in three hours. Each is worth 50 marks, and the paper gives 90 minutes to each. The second essay is worth exactly as much as the first, so an unfinished second essay costs far more than an unpolished first one. At 2:30 you stop, even in the middle of a paragraph, and change question.",
+            "Use the same shape both times: 10 minutes to plan, 70 to write and 10 to check."
+          ]
+        },
+        {
+          "heading": "Where the marks are",
+          "paragraphs": [
+            "Queen Mary has not given us a marking scheme for this module. We use a practice scheme based on the School’s published criteria. It has seven criteria, and three of them carry 34 of the 50 marks.",
+            "Quality of argument carries 14: a clear line from start to finish, backed by evidence and tested against another view. Addressing the task carries 10: every part of the question answered. Knowledge and understanding carries 10: exact detail, put to use. The other four are range of evidence, structure, clear writing, and giving each view to the right person.",
+            "Markers do not count ticks. They place each criterion in a band, then ask which mark fits the essay as a whole. So one weaker criterion does not rule out a First."
+          ]
+        },
+        {
+          "heading": "What moves an essay up a band",
+          "paragraphs": [
+            "Take one fact from Begum. Abdul Kadir is squatting in an empty council flat. He tells an official to take him to court or give him a rent book (S1).",
+            "A 2:2 essay tells that story. A 2:1 essay explains it: Kadir wants to be a tenant who pays. A First uses it and tests it: if he wanted a tenancy, was squatting a challenge to the housing system, or a way into it? The fact is the same each time. What changes is the work it does."
+          ]
+        },
+        {
+          "heading": "What “open book” really means",
+          "paragraphs": [
+            "You may bring clean, unmarked copies of both books and nothing else. No notes, tabs or underlining. The books can confirm a name, a date or a short phrase. They cannot hold your plan. So we learn the evidence first and practise finding passages second, with a limit of three look-ups for each essay, all in the last ten minutes. Both get easier with practice, and you have a week."
+          ]
+        },
+        {
+          "heading": "What nobody can tell you",
+          "paragraphs": [
+            "We do not know the wording of either question. There is an example for Question 2 and none for Question 1. So we practise a range of questions, of different shapes. We do not guess one and memorise an answer."
+          ]
+        }
+      ]
+    },
+    "key_terms": [
+      {
+        "term": "Criterion",
+        "meaning": "One of the things a marker looks for, such as quality of argument."
+      },
+      {
+        "term": "Band",
+        "meaning": "A range of marks, such as 2:1 or First. Out of 50, a First starts at 35 and a 2:1 starts at 30."
+      },
+      {
+        "term": "Look-up",
+        "meaning": "Opening the book during the exam to check one detail."
+      }
+    ],
+    "task": {
+      "minutes": 12,
+      "title": "Be the marker",
+      "instructions": [
+        "Read paragraphs A, B and C. All three answer the same practice question on Begum (3 minutes).",
+        "Give each one a band: First, 2:1 or 2:2. Write one sentence explaining each decision (5 minutes).",
+        "Choose the weakest paragraph. Write the single change that would help it most (4 minutes)."
+      ],
+      "paragraphs_from": "STD-B",
+      "paragraph_order": [
+        "2:1",
+        "First",
+        "2:2"
+      ]
+    },
+    "exit_check": {
+      "minutes": 4,
+      "questions": [
+        "Which three criteria carry most of the marks?",
+        "What do you do at 2:30 in the exam, and why?",
+        "What is the difference between explaining a piece of evidence and testing it?"
+      ]
+    },
+    "task_check": [
+      "**A is the 2:1.** It opens with a claim and explains the rent book well. But it raises a problem in the last sentence and then drops it.",
+      "**B is the First.** One line of argument runs all the way through: the life stories are Begum’s method. It raises a weakness, answers it, and uses the answer.",
+      "**C is the 2:2.** The facts are right, but it is six sentences of story and one general comment.",
+      "**The best single change to C** is a new first sentence that makes a claim about how Begum uses life stories.",
+      "If you chose differently, reread the first sentence of each paragraph. Which one is about how Begum works?"
+    ]
+  },
+  "tutor": {
+    "aim": "She knows what the marks reward, and can tell a First paragraph from a 2:2 and say why.",
+    "before_you_start": [
+      "She must finish her two practice plans before this lesson. Do not comment on them yet, even if they are thin. They are the starting point you will measure from.",
+      "Read the marking scheme in the assessment pack. Keep that file away from her."
+    ],
+    "opening": "Before she reads anything, ask her to guess: out of 50 marks, how many are for knowing facts? Write her guess down. Our scheme gives 10 for knowledge and 14 for argument, so argument is the largest single criterion. Under our scheme, facts without an argument stop at a 2:2.",
+    "questions_timing": "She can read the teaching notes in about three minutes. Use the other five for two of these questions, and keep the rest for after the task.",
+    "questions": [
+      {
+        "ask": "Why does the first job in the example question matter so much: “how does Begum examine”?",
+        "strong": "It makes the author part of the answer. She has to explain how the book works, not only what happened in Spitalfields.",
+        "weak": "‘It’s just how they word questions.’ That is how the first job gets left out.",
+        "follow_up": "What would an essay look like if you missed that job?"
+      },
+      {
+        "ask": "An essay is full of accurate facts but has no argument. What happens to it?",
+        "strong": "It scores well for knowledge and badly for argument. Our scheme caps it at a 2:2, because retelling is not arguing.",
+        "weak": "‘It would still get a good mark because it is all correct.’",
+        "follow_up": "How could you turn one of those facts into an argument?"
+      },
+      {
+        "ask": "What did the First version of the Kadir example do that the 2:1 version did not?",
+        "strong": "It asked a question of the evidence: was he challenging the system or trying to get into it? That opens a debate.",
+        "weak": "‘It was longer’, or ‘it used better words’.",
+        "follow_up": "Can you think of an answer to that question?"
+      },
+      {
+        "ask": "If you may bring the books, why learn anything by heart?",
+        "strong": "Because there is no time to search, and nothing can be marked. The book confirms a detail. It cannot plan or argue.",
+        "weak": "‘In case I forget something.’ Ask what she would do with the first ten minutes.",
+        "follow_up": "Which details are worth a look-up, and which must be in your head?"
+      }
+    ],
+    "mistakes": [
+      {
+        "mistake": "She thinks a First means more facts.",
+        "correction": "Show her that the First paragraph uses fewer events than the 2:2 one. Ask what each event is doing."
+      },
+      {
+        "mistake": "She judges the paragraphs by how formal they sound.",
+        "correction": "Ask her to underline the sentence that makes a claim in each. One paragraph barely has one."
+      }
+    ],
+    "recall_answers": [
+      {
+        "answer": "Two essays, 90 minutes for each. Each is worth 50 marks.",
+        "source": "Practice paper, and your confirmation of the marks"
+      },
+      {
+        "answer": "Clean, unmarked copies of both books, and nothing else to read from. Notes are banned, whoever wrote them. Bring your student ID and pens too.",
+        "source": "Your confirmation, and Queen Mary’s exam regulations"
+      },
+      {
+        "answer": "Your own answer. The parts that are easiest to miss are ‘how does Shabna Begum examine’ and the long-term consequences. The table in this lesson shows all five jobs.",
+        "source": "Practice paper"
+      }
+    ],
+    "task_guide": [
+      "A is the 2:1. It opens with a claim and explains the rent book well, but the problem it raises in the last sentence is dropped.",
+      "B is the First. One line of argument runs through it: the life stories are Begum’s method. It raises a weakness, answers it, and uses the answer.",
+      "C is the 2:2. The facts are right, but it is six sentences of story and one general comment.",
+      "The best single change to C is a first sentence that makes a claim about how Begum uses life stories.",
+      "If she puts A above B, ask which one is about Begum and which one is mostly about Kadir."
+    ],
+    "exit_answers": [
+      "Quality of argument (14), addressing the task (10), and knowledge and understanding (10).",
+      "Stop and start the second essay, even in the middle of a paragraph. It is worth as much as the first.",
+      "Explaining says what the evidence means. Testing asks how far it holds, or what someone else would say about it."
+    ],
+    "stretch": "Ask her to write one sentence that would lift paragraph A from a 2:1 to a First.",
+    "fifteen_minutes": "Go straight to the task. Then ask the third question and finish with the exit check."
+  }
+}

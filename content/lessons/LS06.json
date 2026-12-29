@@ -1,0 +1,222 @@
+{
+  "id": "LS06",
+  "code": "T1",
+  "title": "Tharoor, Chapter 1: The Looting of India",
+  "book": "tharoor",
+  "chapter": "1",
+  "day": "2026-12-31",
+  "minutes": 35,
+  "outcomes": [
+    "LO1",
+    "LO7"
+  ],
+  "cards": [
+    "M1",
+    "E1",
+    "E2",
+    "E3",
+    "E4",
+    "E5",
+    "E6",
+    "E7",
+    "E8",
+    "E9"
+  ],
+  "student": {
+    "lesson_question": "How does Tharoor argue that Britain’s gain was India’s loss?",
+    "recall": {
+      "minutes": 5,
+      "intro": "From this morning. Write your answers before you look back.",
+      "prompts": [
+        "What did Abdul Kadir demand from the estate officer, and what did it prove?",
+        "What did the name BHAG suggest?",
+        "What is the irony of the 1971 Immigration Act?"
+      ]
+    },
+    "priority_reading": {
+      "minutes": 6,
+      "passages": [
+        {
+          "section": "The Deindustrialization of India: Taxation, Corruption & The ‘Nabobs’",
+          "from": "Crude destruction, however, was not all.",
+          "to": "a direct result of British actions.",
+          "look_for": "The mechanism. Who makes each rule, and who gains from it?"
+        },
+        {
+          "section": "Stealing From Indian Steel (the last pages of the chapter)",
+          "from": "As we know, some apologists for British rule argue",
+          "to": "the British threw Indians under the wheels.",
+          "look_for": "The other side’s best argument, and exactly how he answers it."
+        }
+      ]
+    },
+    "notes": {
+      "minutes": 8,
+      "sections": [
+        {
+          "heading": "What the chapter argues",
+          "paragraphs": [
+            "Tharoor does not only say that Britain grew rich while India grew poor. He says that one caused the other. India, in his words, was ‘governed for the benefit of Britain’ (E7). Its taxes, trade and industries were organised to serve another country."
+          ]
+        },
+        {
+          "heading": "How he makes the case",
+          "paragraphs": [
+            "He argues like a prosecutor. He opens with an outsider, the American Will Durant, so that the accusation does not look like an Indian grievance (M1). He then goes through one industry after another: cloth, land, ships, steel. Each time he asks the same three questions. Who made the rule? How did it work? Who gained?",
+            "Near the end he gives the defence its turn, and answers it (E8). That is worth noticing. A case that takes on the best reply is stronger than one that hides it."
+          ]
+        },
+        {
+          "heading": "Three pieces of evidence to know well",
+          "paragraphs": [
+            "From trade to tax (E1, E3). Victory at Plassey in 1757 gives the Company control of Bengal. In August 1765 it wins the right to collect revenue. A business can now pay for its Indian goods with Indian taxes. From 1793, farmers in Bengal are taxed on their rent and not on their harvest, so a failed crop brings no relief.",
+            "Cloth and ships (E2, E5). Indian cloth meets duties of 70 to 80 per cent, while British goods enter India free. In 1813 and 1814, laws push Indian-built ships out of the main routes. Another rule makes them pay for a British crew on the journey back from England (E9). Each time a rule, not only a better machine, decides who wins.",
+            "Steel (E6). In the twentieth century, the government and railways accept only steel made to a British standard. It sounds technical and neutral. It holds back Indian mills all the same. This is his evidence that the pattern lasted."
+          ]
+        },
+        {
+          "heading": "One thing to question",
+          "paragraphs": [
+            "How much of India’s decline did Britain cause? Its share of the world economy fell from about a quarter to just over 3 per cent (E7). But a share can fall because others are growing quickly. Tharoor replies that a free India could have industrialised too (E8). Perhaps, but nobody can prove what did not happen. The same problem affects Naoroji’s claim that wealth was drained away each year (E4). So ask which parts of the case depend on a number, and which do not."
+          ]
+        },
+        {
+          "heading": "Link to the exam",
+          "paragraphs": [
+            "If a question asks how Britain profited, choose two mechanisms and explain them fully. Two rules explained well beat six examples in a list. Give every large figure to the person who worked it out."
+          ]
+        }
+      ]
+    },
+    "key_terms": [
+      {
+        "term": "Mechanism",
+        "meaning": "The step-by-step way in which a policy produces its effect."
+      },
+      {
+        "term": "Tariff or duty",
+        "meaning": "A tax on goods crossing a border."
+      },
+      {
+        "term": "Revenue",
+        "meaning": "Money a government collects, mostly through tax."
+      },
+      {
+        "term": "Zamindari",
+        "meaning": "A system in which landlords, called zamindars, collected land revenue for the state."
+      },
+      {
+        "term": "Drain theory",
+        "meaning": "Naoroji’s argument that wealth left India for Britain every year with nothing returned."
+      },
+      {
+        "term": "Deindustrialisation",
+        "meaning": "The loss of a country’s manufacturing."
+      },
+      {
+        "term": "Apologist",
+        "meaning": "Someone who defends a cause. Tharoor uses it for defenders of empire."
+      }
+    ],
+    "task": {
+      "minutes": 12,
+      "title": "Explain one mechanism",
+      "instructions": [
+        "Choose one: cloth duties, land revenue, the shipping laws or the steel standard (1 minute).",
+        "Write one paragraph of about 120 words. Say who made the rule, how it worked, who gained and who lost (8 minutes).",
+        "Finish with one sentence beginning ‘A defender of empire might reply that …’ (3 minutes)."
+      ]
+    },
+    "exit_check": {
+      "minutes": 4,
+      "questions": [
+        "What changed in August 1765?",
+        "Why were cloth duties unfair to India even without any violence?",
+        "What is the best argument against Tharoor in this chapter, and how does he answer it?"
+      ]
+    },
+    "task_check": [
+      "Check that your paragraph names a rule-maker, a rule, a winner and a loser.",
+      "**Cloth (E2):** duties on Indian cloth in Britain and none on British goods in India. British mills gain, and Dhaka shrinks.",
+      "**Land (E3):** tax follows the rent and not the crop. The Company gains steady income, and farmers carry all the risk.",
+      "**Ships (E5):** British-based firms petition Parliament, and laws in 1813 and 1814 follow. Crew rules add to the cost (E9). Write ‘Indian-built’ and not ‘Indian-owned’.",
+      "**Steel (E6):** British-controlled buyers insist on a British standard. Indian mills face higher costs and lose other markets.",
+      "**The defender’s best reply:** machines would have changed these industries anyway (E8)."
+    ]
+  },
+  "tutor": {
+    "aim": "She can explain one British rule as a mechanism, and knows the best reply to Tharoor’s case.",
+    "before_you_start": [
+      "Read the two priority passages. Together they are about 860 words.",
+      "This chapter has a great many numbers. She needs only the ones on the cards.",
+      "Leave out the story about weavers’ thumbs. Tharoor himself says here that it cannot be verified."
+    ],
+    "opening": "Ask her: suppose I own the only shop in town, I set the rules for the market, and I collect your taxes. How could I get rich without ever stealing anything? Let her find three ways. That is this chapter.",
+    "questions_timing": "She can read the teaching notes in about three minutes. Use the other five for two of these questions, and keep the rest for after the task.",
+    "questions": [
+      {
+        "ask": "What could the East India Company do after 1765 that an ordinary trading company could not?",
+        "strong": "Collect taxes, and use them to buy the goods it exported. Indians were paying for their own exports.",
+        "weak": "‘Trade with India.’ It could already do that.",
+        "follow_up": "Why does Tharoor think that changed everything?"
+      },
+      {
+        "ask": "Why is a steel standard a good example of unfairness?",
+        "strong": "It looks neutral. But the buyers were British-controlled, and the standard raised Indian costs and shut Indian steel out of other markets.",
+        "weak": "‘Because the British did not want Indian steel.’ True for Tharoor, but it skips how it worked.",
+        "follow_up": "Tharoor says the rule was first aimed at European steel. Does that weaken his point?"
+      },
+      {
+        "ask": "Tharoor gives his opponents’ argument near the end. Why not leave it out?",
+        "strong": "Answering the best objection makes the case stronger. It also shows that he knows the debate.",
+        "weak": "‘To be fair.’ Partly, but he is trying to win.",
+        "follow_up": "Which of his replies convinces you least?"
+      },
+      {
+        "ask": "What does the fall from a quarter to 3 per cent prove?",
+        "strong": "That India’s relative position collapsed. It does not show on its own how much was caused by British policy, because other economies were growing.",
+        "weak": "‘That Britain took it all.’",
+        "follow_up": "What extra evidence would you need?"
+      }
+    ],
+    "mistakes": [
+      {
+        "mistake": "She writes ‘Britain exploited India’ several times in different words.",
+        "correction": "Ban the word ‘exploited’ for one paragraph. She will have to say how."
+      },
+      {
+        "mistake": "She states the figures as settled facts.",
+        "correction": "Add the owner: ‘on Maddison’s figures’, ‘Naoroji calculated’, ‘Tharoor puts it at’."
+      }
+    ],
+    "recall_answers": [
+      {
+        "answer": "That he be taken to court or given a rent book. It showed that he wanted to be a tenant who paid.",
+        "card": "S1"
+      },
+      {
+        "answer": "Both ‘tiger’ and ‘share’.",
+        "card": "S5"
+      },
+      {
+        "answer": "It was meant to limit migration, but it led men who had come and gone to settle and bring their families.",
+        "card": "C4"
+      }
+    ],
+    "task_guide": [
+      "The paragraph should name a rule-maker, a rule, a winner and a loser. If one is missing, ask for it.",
+      "Cloth (E2): duties on Indian cloth in Britain, none on British goods in India. British mills gain, and Dhaka shrinks.",
+      "Land (E3): tax follows the rent and not the crop. The Company gains steady income, and farmers carry all the risk.",
+      "Ships (E5): British-based firms petition Parliament, and laws in 1813 and 1814 follow. Crew rules add to the cost (E9). She should write ‘Indian-built’ and not ‘Indian-owned’.",
+      "Steel (E6): British-controlled buyers insist on a British standard. Indian mills face higher costs and lose other markets.",
+      "For the last sentence, the best reply is that machines would have changed these industries anyway."
+    ],
+    "exit_answers": [
+      "The Company gained the right to collect revenue in Bengal, Bihar and Orissa, so a trader became a tax collector.",
+      "Indian cloth was taxed heavily on its way into Britain, while British goods entered India free. India could not set its own duties in reply.",
+      "That machines and slow innovation caused the decline. He says a free India could have used tariffs and imported technology, but that cannot be proved."
+    ],
+    "stretch": "Tharoor often quotes British officials criticising their own rule. Does that show how bad it was, or that Britain allowed criticism? Could it be both?",
+    "fifteen_minutes": "Read the cloth passage together. Ask the first and fourth questions. She plans the task paragraph aloud in four points."
+  }
+}
