@@ -44,10 +44,17 @@ test('version 1.1 data: every lesson and practice item is there, with an answer 
   expect(more.lessons.LS01.task.sample.paragraphs).toHaveLength(3); expect(JSON.stringify(more.lessons.LS01.task.sample)).not.toMatch(/2:1|2:2|standard/);
   expect(['LS05', 'LS09', 'LS12', 'LS14'].every(i => more.lessons[i].content_note)).toBe(true);
 });
+test('an approved correction reaches the app, and stops the build if its line is not there', () => {
+  const corrections = JSON.parse(readFileSync(path.join(root, 'tools/corrections.json'), 'utf8')) as { was: string; now: string; approved: string }[];
+  const pack = readFileSync(path.join(root, 'server/pack.json'), 'utf8');
+  for (const c of corrections) { expect(pack).toContain(JSON.stringify(c.now)); expect(pack).not.toContain(JSON.stringify(c.was)); expect(c.approved).toBeTruthy(); }
+  const d = copy(), f = path.join(d, 'tools/corrections.json'); writeFileSync(f, readFileSync(f, 'utf8').replace(corrections[0]!.was, 'A line that is not there.'));
+  const r = run(d, 'tools/build-pack.mjs'); expect(r.status).toBe(1); expect(r.stderr).toContain('is there 0 times, not once');
+});
 test('every sentence in the app’s data is approved text, word for word', () => {
   const strings = (v: unknown): string[] => typeof v === 'string' ? [v] : v && typeof v === 'object' ? Object.values(v).flatMap(strings) : [];
   const files = ['find-it', 'debates', 'workshop', 'people', 'timeline', 'glossary', 'conflicts', 'standards', 'programme', 'marking', 'breakdowns', 'questions/open', 'cards/begum', 'cards/tharoor', 'manifest', ...Array.from({ length: 18 }, (_, i) => `lessons/LS${String(i + 1).padStart(2, '0')}`)];
-  const approved = files.flatMap(f => strings(JSON.parse(readFileSync(path.join(root, 'content', f + '.json'), 'utf8')))).join('\n').toLowerCase();
+  const approved = files.flatMap(f => strings(JSON.parse(readFileSync(path.join(root, 'content', f + '.json'), 'utf8')))).concat(JSON.parse(readFileSync(path.join(root, 'tools/corrections.json'), 'utf8')).map((c: { now: string }) => c.now)).join('\n').toLowerCase();
   const pack = JSON.parse(readFileSync(path.join(root, 'server/pack.json'), 'utf8'));
   // Headings may be cut short with …, and the titles of the four essays are put together from their question papers.
   // One entry leaves out its middle sentence, which is about how the pack was made. The rest of it must still be approved.

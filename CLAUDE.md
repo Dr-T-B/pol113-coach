@@ -1,6 +1,6 @@
 # POL113 Coach: rules for anyone working on this code
 
-1. `content/` is the approved teaching pack, version 1.0. Never edit it. Never write facts, questions or study advice in the code.
+1. `content/` is the approved teaching pack, version 1.0. Never edit it. A correction that the client has approved goes in `tools/corrections.json`. Never write facts, questions or study advice in the code.
 2. The app gets its study data only from `server/pack.json`, which `tools/build-pack.mjs` makes. Never import `content/` anywhere else.
 3. Nothing hidden may reach her device: sealed questions, test essays, tutor notes, marker notes, card anchors, or anything with `hold_back`. `npm run build` checks this and fails if it finds any.
 4. The study data is never in the public files. `/api/content` gives it only to a signed-in member.

@@ -8,7 +8,13 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
-const read = f => JSON.parse(readFileSync(path.join(root, 'content', f), 'utf8'));
+// Lines corrected with the client's approval since version 1.0. content/ itself never changes.
+const corrections = JSON.parse(readFileSync(path.join(root, 'tools/corrections.json'), 'utf8'));
+const read = f => JSON.parse(corrections.filter(c => c.file === f).reduce((text, c) => {
+  const parts = text.split(JSON.stringify(c.was));
+  need(parts.length === 2, `the line to correct in ${f} is there ${parts.length - 1} times, not once`);
+  return parts.join(JSON.stringify(c.now));
+}, readFileSync(path.join(root, 'content', f), 'utf8')));
 const need = (ok, why) => { if (!ok) throw new Error(`build-pack: ${why}`); };
 
 // Lines in a question map that speak to the marker and not to her.
