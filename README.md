@@ -1,6 +1,6 @@
 # POL113 Coach
 
-A private revision app for one exam: POL113 Politics in Action, Thursday 7 January 2027, 1pm to 4pm.
+A private, self-paced revision app for POL113 Politics in Action, built around *From Sylhet to Spitalfields* (Shabna Begum) and *Inglorious Empire* (Shashi Tharoor).
 
 | Part | What it does |
 |---|---|
@@ -8,13 +8,13 @@ A private revision app for one exam: POL113 Politics in Action, Thursday 7 Janua
 | `tools/build-pack.mjs` | Makes `server/pack.json`, leaving out everything she must not see |
 | `api/content.ts` | Gives that file to signed-in members only |
 | `supabase/migrations/` | The database: her progress, page numbers, plans and marks |
-| `src/` | The app: Today, Lessons, Recall, Lab, Clock, Mark, Find It, Practice, Reference, and Progress for the parent account |
+| `src/` | The app: Plan, Lessons, Recall, Lab, Exam, Mark, Find It, Practice, Reference, and Progress for the parent account |
 
 ## Set-up
 
 The live services are the Supabase project `pol113-coach` (London) and the Vercel project `pol113-coach`. The app is made for a MacBook, in Safari or Chrome.
 
-1. Create the Supabase project and run the migrations in `supabase/migrations/`. Run them in order. (Both done on 29 December 2026.)
+1. Create the Supabase project and run the migrations in `supabase/migrations/` in order.
 2. In Supabase, under Authentication, turn off new sign-ups. Then add the two users by hand and choose their passwords there.
 3. Give each user access. Run this in the SQL editor, with the real email addresses:
 

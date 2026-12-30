@@ -9,6 +9,6 @@ export default defineConfig({
   },
   projects: [
     { name: 'macbook-safari', use: { ...devices['Desktop Safari'], viewport: { width: 1440, height: 790 } } },
-    { name: 'macbook-chrome', use: { ...devices['Desktop Chrome'], viewport: { width: 1280, height: 680 }, launchOptions: { executablePath: '/usr/bin/google-chrome' } } },
+    { name: 'macbook-chrome', use: { ...devices['Desktop Chrome'], viewport: { width: 1280, height: 680 }, launchOptions: { executablePath: process.platform === 'darwin' ? '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome' : '/usr/bin/google-chrome' } } },
   ],
 });

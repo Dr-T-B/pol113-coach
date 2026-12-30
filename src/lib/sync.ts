@@ -23,17 +23,26 @@ export async function signIn(email: string, password: string): Promise<Result> {
   await syncNow();
   return 'ok';
 }
-export async function signOut() {
+export async function signOut(force = false): Promise<'ok' | 'unsaved'> {
   await syncNow();
+  if (!force && store.dirty().length > 0) return 'unsaved';
   await supabase.auth.signOut({ scope: 'local' }).catch(() => {});
   await disk.put('cursor', null).catch(() => {});
   location.hash = '#/';
   await store.wipe();
+  return 'ok';
 }
 
 async function fetchPack(session: Session, has: string | null): Promise<Result> {
+  const get = (token: string) => fetch(`/api/content${has ? `?has=${has}` : ''}`, { headers: { authorization: `Bearer ${token}` } });
   let r: Response;
-  try { r = await fetch(`/api/content${has ? `?has=${has}` : ''}`, { headers: { authorization: `Bearer ${session.access_token}` } }); } catch { return 'offline'; }
+  try { r = await get(session.access_token); } catch { return 'offline'; }
+  if (r.status === 401) {
+    const { data, error } = await supabase.auth.refreshSession().catch(() => ({ data: { session: null }, error: true }));
+    if (error || !data.session) { store.setSync('signed-out'); return 'trouble'; }
+    try { r = await get(data.session.access_token); } catch { return 'offline'; }
+    if (r.status === 401) { store.setSync('signed-out'); return 'trouble'; }
+  }
   if (r.status === 403) return 'not-a-member';
   if (!r.ok) return 'trouble';
   const body = await r.json().catch(() => null) as { same?: true; role: 'student' | 'parent'; pack?: Pack } | null;
@@ -43,7 +52,7 @@ async function fetchPack(session: Session, has: string | null): Promise<Result> 
   return 'ok';
 }
 
-/** For the parent account: what she has finished, as dates and counts. */
+/** For the parent account: what she has finished, as counts and completed items. */
 export async function fetchProgress(): Promise<Progress | 'offline' | 'trouble'> {
   const { data, error, status } = await supabase.rpc('student_progress');
   return error ? (status ? 'trouble' : 'offline') : data as Progress;

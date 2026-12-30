@@ -1,10 +1,8 @@
 import { expect, type Page } from '@playwright/test';
 export const PASSWORD = 'local-test-only';
-export const at = (s: string) => new Date(s);
-/** Starts from an empty database. Pass a time to move the browser's clock. */
-export async function begin(page: Page, when?: string) {
+/** Starts from an empty database. */
+export async function begin(page: Page) {
   await fetch('http://localhost:4310/__reset?life=99999999');
-  if (when) await page.clock.install({ time: at(when) });
   await page.goto('/'); await signIn(page);
 }
 export async function signIn(page: Page, email = 'her@example.com', password = PASSWORD) {

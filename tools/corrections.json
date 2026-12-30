@@ -5,5 +5,668 @@
     "now": "Give the million deaths to Tharoor. For people displaced, write ‘well over ten million’, because the chapter gives two numbers.",
     "why": "Card V6 and ‘Safe wording’ tell her to write this figure. The printed handbooks have the same correction.",
     "approved": "29 December 2026"
+  },
+  {
+    "file": "lessons/LS13.json",
+    "was": "From Lesson 10. Write your answers before you look back.",
+    "now": "From Lessons 9 and 10. Write your answers before you look back.",
+    "why": "Lesson 13 draws on both Lessons 9 and 10.",
+    "approved": "29 December 2026"
+  },
+  {
+    "file": "lessons/LS08.json",
+    "was": "The whole plan is about eighty words. It took ten minutes because most of the time went on choosing.",
+    "now": "The whole plan is about 120 words. Most of the effort went on choosing.",
+    "why": "Updated word count and removed task duration for self-paced use.",
+    "approved": "29 December 2026"
+  },
+  {
+    "file": "debates.json",
+    "debate": "DB-T-2",
+    "position": 1,
+    "cards_was": ["E7"],
+    "cards_now": ["E4"],
+    "why": "Counter-position in DB-T-2 should reference card E4.",
+    "approved": "29 December 2026"
+  },
+  {
+    "file": "programme.json",
+    "was": "Both printed books, paper, a pen and a timer.",
+    "now": "Both printed books, paper and a pen.",
+    "why": "Remove timer requirement for self-paced use.",
+    "approved": "29 December 2026"
+  },
+  {
+    "file": "programme.json",
+    "was": "Both practice plans are finished, dated and put somewhere safe.",
+    "now": "Both practice plans are finished and put somewhere safe.",
+    "why": "Remove date reference for self-paced use.",
+    "approved": "29 December 2026"
+  },
+  {
+    "file": "programme.json",
+    "was": "Both printed books, paper, a pen and a timer. Take a proper break after Lesson 5.",
+    "now": "Both printed books, paper and a pen. Take a proper break after Lesson 5.",
+    "why": "Remove timer requirement for self-paced use.",
+    "approved": "29 December 2026"
+  },
+  {
+    "file": "programme.json",
+    "was": "Choose one paragraph you wrote today on Begum and one on Tharoor.",
+    "now": "Choose one paragraph you wrote in this unit on Begum and one on Tharoor.",
+    "count": 2,
+    "why": "Remove day-specific wording for self-paced use.",
+    "approved": "29 December 2026"
+  },
+  {
+    "file": "programme.json",
+    "was": "Rewrite each paragraph by hand, fixing those two points only. Allow 20 minutes for each.",
+    "now": "Rewrite each paragraph by hand, fixing those two points only.",
+    "why": "Remove duration for self-paced use.",
+    "approved": "29 December 2026"
+  },
+  {
+    "file": "programme.json",
+    "was": "Check your answers and read today’s cards",
+    "now": "Check your answers and review the unit’s cards",
+    "count": 2,
+    "why": "Remove day-specific wording for self-paced use.",
+    "approved": "29 December 2026"
+  },
+  {
+    "file": "programme.json",
+    "was": "Learn to plan in ten minutes. See how squatters won their homes, and how Tharoor tests Britain’s claims about law and unity.",
+    "now": "Learn to make a short plan. See how squatters won their homes, and how Tharoor tests Britain’s claims about law and unity.",
+    "why": "Remove duration for self-paced use.",
+    "approved": "29 December 2026"
+  },
+  {
+    "file": "programme.json",
+    "was": "Both printed books, paper, a pen and a timer. Take a proper break after Lesson 10.",
+    "now": "Both printed books, paper and a pen. Take a proper break after Lesson 10.",
+    "why": "Remove timer requirement for self-paced use.",
+    "approved": "29 December 2026"
+  },
+  {
+    "file": "programme.json",
+    "was": "Rewrite each paragraph by hand. Allow 15 minutes for each.",
+    "now": "Rewrite each paragraph by hand.",
+    "why": "Remove duration for self-paced use.",
+    "approved": "29 December 2026"
+  },
+  {
+    "file": "programme.json",
+    "was": "I can plan a question in ten minutes.",
+    "now": "I can turn a question into a short plan.",
+    "why": "Remove duration for self-paced use.",
+    "approved": "29 December 2026"
+  },
+  {
+    "file": "programme.json",
+    "was": "Finish both morning lessons, then write your first full essay at 1pm.",
+    "now": "Finish both lessons, then write your first full essay.",
+    "why": "Remove time-of-day and clock time for self-paced use.",
+    "approved": "29 December 2026"
+  },
+  {
+    "file": "programme.json",
+    "was": "Both printed books, plenty of lined paper, two pens and a timer. Find Wednesday’s first practice plan, but do not look at it until you have marked your essay. For the essay, clear everything from the desk except From Sylhet to Spitalfields.",
+    "now": "Both printed books, plenty of lined paper and two pens. Find your first practice plan from Unit 1, but do not look at it until you have marked your essay. For the essay, clear everything from the desk except From Sylhet to Spitalfields.",
+    "why": "Remove weekday and timer references for self-paced use.",
+    "approved": "29 December 2026"
+  },
+  {
+    "file": "programme.json",
+    "was": "Check your answers and read today’s cards. Then lunch",
+    "now": "Check your answers and review the unit’s cards. Then take a break",
+    "count": 2,
+    "why": "Remove day-specific and meal-time wording for self-paced use.",
+    "approved": "29 December 2026"
+  },
+  {
+    "file": "programme.json",
+    "was": "Timed essay 1 (start at 1pm)",
+    "now": "Practice essay 1",
+    "why": "Remove clock time for self-paced use.",
+    "approved": "29 December 2026"
+  },
+  {
+    "file": "programme.json",
+    "was": "I wrote for the full 90 minutes and stopped.",
+    "now": "I wrote a complete essay from start to finish.",
+    "why": "Remove duration for self-paced use.",
+    "approved": "29 December 2026"
+  },
+  {
+    "file": "programme.json",
+    "was": "Finish Tharoor in the morning, then write your second full essay at 1pm.",
+    "now": "Finish Tharoor, then write your second full essay.",
+    "why": "Remove time-of-day and clock time for self-paced use.",
+    "approved": "29 December 2026"
+  },
+  {
+    "file": "programme.json",
+    "was": "Both printed books, plenty of lined paper, two pens and a timer. For the essay, clear everything from the desk except Inglorious Empire. You also need the sealed question.",
+    "now": "Both printed books, plenty of lined paper and two pens. For the essay, clear everything from the desk except Inglorious Empire. You also need the sealed question.",
+    "why": "Remove timer requirement for self-paced use.",
+    "approved": "29 December 2026"
+  },
+  {
+    "file": "programme.json",
+    "was": "Timed essay 2 (start at 1pm)",
+    "now": "Practice essay 2",
+    "why": "Remove clock time for self-paced use.",
+    "approved": "29 December 2026"
+  },
+  {
+    "file": "programme.json",
+    "was": "I planned for ten minutes before I wrote.",
+    "now": "I made a short plan before I wrote.",
+    "why": "Remove duration for self-paced use.",
+    "approved": "29 December 2026"
+  },
+  {
+    "file": "programme.json",
+    "was": "I have three targets, and I have compared them with yesterday’s.",
+    "now": "I have three targets, and I have compared them with my previous ones.",
+    "why": "Remove day-specific wording for self-paced use.",
+    "approved": "29 December 2026"
+  },
+  {
+    "file": "programme.json",
+    "was": "Both printed books, both of your timed essays, Wednesday’s second practice plan, paper, a pen and a timer.",
+    "now": "Both printed books, both of your practice essays, your second practice plan from Unit 1, paper and a pen.",
+    "why": "Remove weekday and timer references for self-paced use.",
+    "approved": "29 December 2026"
+  },
+  {
+    "file": "programme.json",
+    "was": "Rewrite both by hand. Fix that one problem only. Allow 20 minutes for each.",
+    "now": "Rewrite both by hand. Fix that one problem only.",
+    "why": "Remove duration for self-paced use.",
+    "approved": "29 December 2026"
+  },
+  {
+    "file": "programme.json",
+    "was": "Three ten-minute plans",
+    "now": "Three short plans",
+    "why": "Remove duration for self-paced use.",
+    "approved": "29 December 2026"
+  },
+  {
+    "file": "programme.json",
+    "was": "I know what to do at 2:30.",
+    "now": "I know what to do at the midpoint changeover.",
+    "why": "Remove clock time for self-paced use.",
+    "approved": "29 December 2026"
+  },
+  {
+    "file": "programme.json",
+    "was": "Sit the whole exam once, at the real time, so that Thursday feels familiar.",
+    "now": "Sit a full two-essay paper once so that the structure feels familiar.",
+    "why": "Remove weekday and clock-time wording for self-paced use.",
+    "approved": "29 December 2026"
+  },
+  {
+    "file": "programme.json",
+    "was": "Clean copies of both printed books, plenty of lined paper, at least two pens and a clock. You also need the sealed paper. Someone else should keep it until 1pm.",
+    "now": "Clean copies of both printed books, plenty of lined paper and at least two pens. You also need the sealed paper. Someone else should keep it until you begin.",
+    "why": "Remove clock and time-of-day wording for self-paced use.",
+    "approved": "29 December 2026"
+  },
+  {
+    "file": "programme.json",
+    "was": "Full rehearsal (1pm to 4pm)",
+    "now": "Full rehearsal (two essays)",
+    "why": "Remove clock times for self-paced use.",
+    "approved": "29 December 2026"
+  },
+  {
+    "file": "programme.json",
+    "was": "The first essay ran past 2:30",
+    "now": "The first essay ran past the midpoint changeover",
+    "why": "Remove clock time for self-paced use.",
+    "approved": "29 December 2026"
+  },
+  {
+    "file": "programme.json",
+    "was": "Practise stopping. On Thursday, write 2:30 at the top of your plan. When the clock reaches it, finish the sentence and move on.",
+    "now": "Practise stopping at the midpoint changeover. Finish your sentence and move on to the second essay.",
+    "why": "Remove weekday and clock time for self-paced use.",
+    "approved": "29 December 2026"
+  },
+  {
+    "file": "programme.json",
+    "was": "Leave a short line where something is missing and keep writing. Look up three things at most, all in the last ten minutes.",
+    "now": "Leave a short line where something is missing and keep writing. Look up three things at most, all in the final check stage.",
+    "why": "Remove duration for self-paced use.",
+    "approved": "29 December 2026"
+  },
+  {
+    "file": "programme.json",
+    "was": "I stopped the first essay at 2:30.",
+    "now": "I stopped the first essay at the midpoint changeover.",
+    "why": "Remove clock time for self-paced use.",
+    "approved": "29 December 2026"
+  },
+  {
+    "file": "programme.json",
+    "was": "I have put both essays away until tomorrow.",
+    "now": "I have put both essays aside before marking them.",
+    "why": "Remove day-specific wording for self-paced use.",
+    "approved": "29 December 2026"
+  },
+  {
+    "file": "programme.json",
+    "was": "Learn from the rehearsal, check your books and stop by 6pm.",
+    "now": "Learn from the rehearsal and check your books.",
+    "why": "Remove clock time for self-paced use.",
+    "approved": "29 December 2026"
+  },
+  {
+    "file": "programme.json",
+    "was": "Your two rehearsal essays, both printed books, a pen, paper and a timer.",
+    "now": "Your two rehearsal essays, both printed books, a pen and paper.",
+    "why": "Remove timer requirement for self-paced use.",
+    "approved": "29 December 2026"
+  },
+  {
+    "file": "programme.json",
+    "was": "Two five-minute plans",
+    "now": "Two quick plans",
+    "why": "Remove duration for self-paced use.",
+    "approved": "29 December 2026"
+  },
+  {
+    "file": "programme.json",
+    "was": "Rub out any pencil marks. If you find ink or highlighter, decide today which copy to take instead, and ask your School if you are unsure.",
+    "now": "Rub out any pencil marks. If you find ink or highlighter, decide now which copy to take instead, and ask your School if you are unsure.",
+    "why": "Remove day-specific wording for self-paced use.",
+    "approved": "29 December 2026"
+  },
+  {
+    "file": "programme.json",
+    "was": "Check the room and start time on MySIS. Decide when you will leave home.",
+    "now": "Check the room and arrangements on MySIS.",
+    "why": "Remove start time reference for self-paced use.",
+    "approved": "29 December 2026"
+  },
+  {
+    "file": "programme.json",
+    "was": "I have three targets for tomorrow, and no more than three.",
+    "now": "I have three targets, and no more than three.",
+    "why": "Remove day-specific wording for self-paced use.",
+    "approved": "29 December 2026"
+  },
+  {
+    "file": "programme.json",
+    "was": "I know the room, the time and when I am leaving home.",
+    "now": "I know the room and have my books and pens ready.",
+    "why": "Remove time reference for self-paced use.",
+    "approved": "29 December 2026"
+  },
+  {
+    "file": "programme.json",
+    "was": "I have stopped for the day.",
+    "now": "I have finished the programme.",
+    "why": "Remove day-specific wording for self-paced use.",
+    "approved": "29 December 2026"
+  },
+  {
+    "file": "lessons/LS01.json",
+    "was": "Look at the plan you made this morning for the example question. Which words in the question does it not answer?",
+    "now": "Look at the practice plan you made for the example question. Which words in the question does it not answer?",
+    "why": "Remove time-of-day wording for self-paced use.",
+    "approved": "29 December 2026"
+  },
+  {
+    "file": "lessons/LS01.json",
+    "was": "Two essays, 90 minutes for each. Each is worth 50 marks.",
+    "now": "Two essays, worth 50 marks each.",
+    "why": "Remove duration for self-paced use.",
+    "approved": "29 December 2026"
+  },
+  {
+    "file": "lessons/LS01.json",
+    "was": "Go back to your plan from this morning. Tick each job it does. Circle any job that is missing. Do not rewrite the plan. You will need it later.",
+    "now": "Go back to your first practice plan. Tick each job it does. Circle any job that is missing. Do not rewrite the plan. You will need it later.",
+    "why": "Remove time-of-day wording for self-paced use.",
+    "approved": "29 December 2026"
+  },
+  {
+    "file": "lessons/LS01.json",
+    "was": "The exam is two essays in three hours. Each is worth 50 marks, and the paper gives 90 minutes to each. The second essay is worth exactly as much as the first, so an unfinished second essay costs far more than an unpolished first one. At 2:30 you stop, even in the middle of a paragraph, and change question.",
+    "now": "The exam is two essays, worth 50 marks each. The second essay is worth exactly as much as the first, so an unfinished second essay costs far more than an unpolished first one. At the midpoint changeover you stop, even in the middle of a paragraph, and change question.",
+    "why": "Remove durations and clock time for self-paced use.",
+    "approved": "29 December 2026"
+  },
+  {
+    "file": "lessons/LS01.json",
+    "was": "Use the same shape both times: 10 minutes to plan, 70 to write and 10 to check.",
+    "now": "Use the same shape both times: plan, then write, then check.",
+    "why": "Remove durations for self-paced use.",
+    "approved": "29 December 2026"
+  },
+  {
+    "file": "lessons/LS01.json",
+    "was": "You may bring clean, unmarked copies of both books and nothing else. No notes, tabs or underlining. The books can confirm a name, a date or a short phrase. They cannot hold your plan. So we learn the evidence first and practise finding passages second, with a limit of three look-ups for each essay, all in the last ten minutes. Both get easier with practice, and you have a week.",
+    "now": "You may bring clean, unmarked copies of both books and nothing else. No notes, tabs or underlining. The books can confirm a name, a date or a short phrase. They cannot hold your plan. So we learn the evidence first and practise finding passages second, with a limit of three look-ups for each essay, all in the final check stage. Both get easier with practice.",
+    "why": "Remove duration and week schedule wording for self-paced use.",
+    "approved": "29 December 2026"
+  },
+  {
+    "file": "lessons/LS01.json",
+    "was": "Give each one a band: First, 2:1 or 2:2. Write one sentence explaining each decision (5 minutes).",
+    "now": "Give each one a band: First, 2:1 or 2:2. Write one sentence explaining each decision.",
+    "why": "Remove duration for self-paced use.",
+    "approved": "29 December 2026"
+  },
+  {
+    "file": "lessons/LS01.json",
+    "was": "What do you do at 2:30 in the exam, and why?",
+    "now": "What do you do at the midpoint changeover in the exam, and why?",
+    "why": "Remove clock time for self-paced use.",
+    "approved": "29 December 2026"
+  },
+  {
+    "file": "lessons/LS02.json",
+    "was": "Write four short sentences: one for the claim, one for the method, one for the voice and one for the evidence (5 minutes).",
+    "now": "Write four short sentences: one for the claim, one for the method, one for the voice and one for the evidence.",
+    "why": "Remove duration for self-paced use.",
+    "approved": "29 December 2026"
+  },
+  {
+    "file": "lessons/LS03.json",
+    "was": "From yesterday. Write your answers before you look anything up.",
+    "now": "From earlier lessons. Write your answers before you look anything up.",
+    "why": "Remove day-specific wording for self-paced use.",
+    "approved": "29 December 2026"
+  },
+  {
+    "file": "lessons/LS03.json",
+    "was": "How should you divide 90 minutes between planning, writing and checking?",
+    "now": "What are the three stages of writing each essay?",
+    "why": "Remove duration for self-paced use.",
+    "approved": "29 December 2026"
+  },
+  {
+    "file": "lessons/LS03.json",
+    "was": "10 minutes to plan, 70 to write and 10 to check.",
+    "now": "Plan, write and check.",
+    "why": "Remove durations for self-paced use.",
+    "approved": "29 December 2026"
+  },
+  {
+    "file": "lessons/LS06.json",
+    "was": "From this morning. Write your answers before you look back.",
+    "now": "From earlier lessons. Write your answers before you look back.",
+    "why": "Remove time-of-day wording for self-paced use.",
+    "approved": "29 December 2026"
+  },
+  {
+    "file": "lessons/LS06.json",
+    "was": "Choose one: cloth duties, land revenue, the shipping laws or the steel standard (1 minute).",
+    "now": "Choose one: cloth duties, land revenue, the shipping laws or the steel standard.",
+    "why": "Remove duration for self-paced use.",
+    "approved": "29 December 2026"
+  },
+  {
+    "file": "lessons/LS08.json",
+    "was": "How do you turn a question into a plan in ten minutes?",
+    "now": "How do you turn a question into a short plan?",
+    "why": "Remove duration for self-paced use.",
+    "approved": "29 December 2026"
+  },
+  {
+    "file": "lessons/LS08.json",
+    "was": "One question, ten minutes",
+    "now": "One question, one short plan",
+    "why": "Remove duration for self-paced use.",
+    "approved": "29 December 2026"
+  },
+  {
+    "file": "lessons/LS08.json",
+    "was": "Why ten minutes is worth it",
+    "now": "Why planning first is worth it",
+    "why": "Remove duration for self-paced use.",
+    "approved": "29 December 2026"
+  },
+  {
+    "file": "lessons/LS08.json",
+    "was": "A plan feels like lost writing time. It is the opposite. Most weak essays go wrong before the first sentence, because the writer starts with what they remember and not with what was asked. Ten minutes of planning saves you from writing for an hour in the wrong direction.",
+    "now": "A plan feels like lost writing time. It is the opposite. Most weak essays go wrong before the first sentence, because the writer starts with what they remember and not with what was asked. Careful planning saves you from writing in the wrong direction.",
+    "why": "Remove durations for self-paced use.",
+    "approved": "29 December 2026"
+  },
+  {
+    "file": "lessons/LS08.json",
+    "was": "Plan it in five minutes: one-sentence answer, three points, evidence under each, one objection.",
+    "now": "Make a short plan: one-sentence answer, three points, evidence under each, one objection.",
+    "why": "Remove duration for self-paced use.",
+    "approved": "29 December 2026"
+  },
+  {
+    "file": "lessons/LS08.json",
+    "was": "Write your first paragraph by hand, using the four moves (6 minutes).",
+    "now": "Write your first paragraph by hand, using the four moves.",
+    "why": "Remove duration for self-paced use.",
+    "approved": "29 December 2026"
+  },
+  {
+    "file": "lessons/LS08.json",
+    "was": "Put C, E, X and T in the margin where each move begins (1 minute). X is for ‘explain’.",
+    "now": "Put C, E, X and T in the margin where each move begins. X is for ‘explain’.",
+    "why": "Remove duration for self-paced use.",
+    "approved": "29 December 2026"
+  },
+  {
+    "file": "lessons/LS11.json",
+    "was": "Choose one ‘gift’: the press, parliament or the law (1 minute).",
+    "now": "Choose one ‘gift’: the press, parliament or the law.",
+    "why": "Remove duration for self-paced use.",
+    "approved": "29 December 2026"
+  },
+  {
+    "file": "lessons/LS12.json",
+    "was": "Circle the weakest link. Say why in one sentence (1 minute).",
+    "now": "Circle the weakest link. Say why in one sentence.",
+    "why": "Remove duration for self-paced use.",
+    "approved": "29 December 2026"
+  },
+  {
+    "file": "lessons/LS14.json",
+    "was": "Choose one: the Temple wage, the rice exports of 1866, or the fund for General Dyer (1 minute).",
+    "now": "Choose one: the Temple wage, the rice exports of 1866, or the fund for General Dyer.",
+    "why": "Remove duration for self-paced use.",
+    "approved": "29 December 2026"
+  },
+  {
+    "file": "lessons/LS15.json",
+    "was": "Choose railways, English or tea (1 minute).",
+    "now": "Choose railways, English or tea.",
+    "why": "Remove duration for self-paced use.",
+    "approved": "29 December 2026"
+  },
+  {
+    "file": "lessons/LS17.json",
+    "was": "Write down the page, person or fact from the book that you have thought about most (1 minute).",
+    "now": "Write down the page, person or fact from the book that you have thought about most.",
+    "why": "Remove duration for self-paced use.",
+    "approved": "29 December 2026"
+  },
+  {
+    "file": "lessons/LS17.json",
+    "was": "Turn it into three possible research questions. Each must be narrow enough to answer in one essay (5 minutes).",
+    "now": "Turn it into three possible research questions. Each must be narrow enough to answer in one essay.",
+    "why": "Remove duration for self-paced use.",
+    "approved": "29 December 2026"
+  },
+  {
+    "file": "lessons/LS17.json",
+    "was": "Choose the best one. Write four sentences: the question, why it matters, how the book helps, and what else you would need to find out (6 minutes).",
+    "now": "Choose the best one. Write four sentences: the question, why it matters, how the book helps, and what else you would need to find out.",
+    "why": "Remove duration for self-paced use.",
+    "approved": "29 December 2026"
+  },
+  {
+    "file": "programme.json",
+    "was": "Two essays in three hours",
+    "now": "Two essays, stage by stage",
+    "why": "Remove duration from lesson title for self-paced use.",
+    "approved": "29 December 2026"
+  },
+  {
+    "file": "lessons/LS18.json",
+    "was": "Two essays in three hours",
+    "now": "Two essays, stage by stage",
+    "why": "Remove duration from lesson title for self-paced use.",
+    "approved": "29 December 2026"
+  },
+  {
+    "file": "lessons/LS18.json",
+    "was": "The three hours, minute by minute",
+    "now": "The full paper, stage by stage",
+    "why": "Remove duration for self-paced use.",
+    "approved": "29 December 2026"
+  },
+  {
+    "file": "lessons/LS18.json",
+    "was": "This is the plan from Lesson 1, with clock times. Copy it by hand once, so that you remember it. You cannot take it in with you.",
+    "now": "This is the plan from Lesson 1, stage by stage. Copy it by hand once, so that you remember it. You cannot take it in with you.",
+    "why": "Remove clock times for self-paced use.",
+    "approved": "29 December 2026"
+  },
+  {
+    "file": "lessons/LS18.json",
+    "was": "Clock",
+    "now": "Stage",
+    "why": "Remove clock header for self-paced use.",
+    "approved": "29 December 2026"
+  },
+  {
+    "file": "lessons/LS18.json",
+    "was": "1:00–1:10",
+    "now": "Essay 1: Plan",
+    "why": "Remove clock time for self-paced use.",
+    "approved": "29 December 2026"
+  },
+  {
+    "file": "lessons/LS18.json",
+    "was": "1:10–2:20",
+    "now": "Essay 1: Write",
+    "why": "Remove clock time for self-paced use.",
+    "approved": "29 December 2026"
+  },
+  {
+    "file": "lessons/LS18.json",
+    "was": "Write: an introduction, four or five main paragraphs, a conclusion. About 12 minutes for each main paragraph.",
+    "now": "Write: an introduction, four or five main paragraphs, a conclusion. Keep each paragraph focused and concise.",
+    "why": "Remove duration for self-paced use.",
+    "approved": "29 December 2026"
+  },
+  {
+    "file": "lessons/LS18.json",
+    "was": "One favourite paragraph that takes half an hour.",
+    "now": "Spending too long on one favourite paragraph.",
+    "why": "Remove duration for self-paced use.",
+    "approved": "29 December 2026"
+  },
+  {
+    "file": "lessons/LS18.json",
+    "was": "2:20–2:30",
+    "now": "Essay 1: Check",
+    "why": "Remove clock time for self-paced use.",
+    "approved": "29 December 2026"
+  },
+  {
+    "file": "lessons/LS18.json",
+    "was": "Adding new ideas in the last minutes.",
+    "now": "Adding new ideas in the final check.",
+    "why": "Remove duration wording for self-paced use.",
+    "approved": "29 December 2026"
+  },
+  {
+    "file": "lessons/LS18.json",
+    "was": "2:30–2:40",
+    "now": "Essay 2: Plan",
+    "why": "Remove clock time for self-paced use.",
+    "approved": "29 December 2026"
+  },
+  {
+    "file": "lessons/LS18.json",
+    "was": "2:40–3:50",
+    "now": "Essay 2: Write",
+    "why": "Remove clock time for self-paced use.",
+    "approved": "29 December 2026"
+  },
+  {
+    "file": "lessons/LS18.json",
+    "was": "Tiredness. Stretch your hand at 3:15.",
+    "now": "Tiredness. Stretch your hand partway through.",
+    "why": "Remove clock time for self-paced use.",
+    "approved": "29 December 2026"
+  },
+  {
+    "file": "lessons/LS18.json",
+    "was": "3:50–4:00",
+    "now": "Essay 2: Check",
+    "why": "Remove clock time for self-paced use.",
+    "approved": "29 December 2026"
+  },
+  {
+    "file": "lessons/LS18.json",
+    "was": "On Tuesday you will test this plan for real, from 1pm to 4pm.",
+    "now": "You will test this plan for real in the full rehearsal.",
+    "why": "Remove weekday and clock times for self-paced use.",
+    "approved": "29 December 2026"
+  },
+  {
+    "file": "lessons/LS18.json",
+    "was": "Your books are there to confirm, not to teach. When you need a detail, leave a short line in your answer and keep writing. Look everything up in the last ten minutes of the essay. Allow three look-ups, and no more than ninety seconds for each.",
+    "now": "Your books are there to confirm, not to teach. When you need a detail, leave a short line in your answer and keep writing. Look everything up in the final check stage of the essay. Allow three brief look-ups per essay.",
+    "why": "Remove durations for self-paced use.",
+    "approved": "29 December 2026"
+  },
+  {
+    "file": "lessons/LS18.json",
+    "was": "Look up a date, a name or a short phrase. Never look up an argument. If you have not found it after ninety seconds, write around it: ‘in the mid-1970s’ is better than a wrong date.",
+    "now": "Look up a date, a name or a short phrase. Never look up an argument. If you cannot find it quickly, write around it: ‘in the mid-1970s’ is better than a wrong date.",
+    "why": "Remove duration for self-paced use.",
+    "approved": "29 December 2026"
+  },
+  {
+    "file": "lessons/LS18.json",
+    "was": "The last ten minutes of each essay",
+    "now": "The final check of each essay",
+    "why": "Remove duration for self-paced use.",
+    "approved": "29 December 2026"
+  },
+  {
+    "file": "lessons/LS18.json",
+    "was": "Imagine that it is 3:42pm. You have eighteen minutes left, and your second essay has an introduction and one paragraph. Choose either timed essay that you wrote this weekend and cover everything after the first body paragraph (1 minute).",
+    "now": "Imagine that your second essay has an introduction and one paragraph and you are running short of space to finish. Choose either practice essay that you wrote earlier and cover everything after the first body paragraph.",
+    "why": "Remove clock time, weekend reference, and duration for self-paced use.",
+    "approved": "29 December 2026"
+  },
+  {
+    "file": "lessons/LS18.json",
+    "was": "Write one sentence for each point that you still need, with evidence in brackets (6 minutes).",
+    "now": "Write one sentence for each point that you still need, with evidence in brackets.",
+    "why": "Remove duration for self-paced use.",
+    "approved": "29 December 2026"
+  },
+  {
+    "file": "lessons/LS18.json",
+    "was": "What do you do at 2:30?",
+    "now": "What do you do at the midpoint changeover?",
+    "why": "Remove clock time for self-paced use.",
+    "approved": "29 December 2026"
+  },
+  {
+    "file": "lessons/LS18.json",
+    "was": "Three for each essay, ninety seconds each, in the last ten minutes.",
+    "now": "Three brief look-ups for each essay, all in the final check stage.",
+    "why": "Remove durations for self-paced use.",
+    "approved": "29 December 2026"
   }
 ]

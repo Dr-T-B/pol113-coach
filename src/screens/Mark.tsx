@@ -1,10 +1,8 @@
 import { useState } from 'react';
-import { longDay } from '../lib/rules.ts';
 import { tick } from '../lib/progress.ts';
 import { go, href } from '../lib/route.ts';
 import { newId, store, useStore } from '../lib/store.ts';
 import type { Criterion, Grade, MarkData, Rec } from '../lib/types.ts';
-import { useToday } from '../lib/useNow.ts';
 import { BOOK, Choice, Page } from '../ui/bits.tsx';
 
 const GRADES: { value: Grade; label: string }[] = [{ value: 'two_two', label: '2:2' }, { value: 'two_one', label: '2:1' }, { value: 'first', label: 'First' }];
@@ -18,7 +16,7 @@ function Label() {
 }
 
 export function MarkList() {
-  const s = useStore(), today = useToday();
+  const s = useStore();
   if (!s.pack) return null;
   const extras = s.all<MarkData>('mark').filter(m => m.data.essay.startsWith('extra')).sort((a, b) => b.data.made.localeCompare(a.data.made));
   return (
@@ -26,12 +24,12 @@ export function MarkList() {
       <Label />
       <ul className="list">
         {s.pack.essays.map(e => {
-          const m = marksFor(e.key)[0], open = today >= e.mark_from;
-          const state = !open ? `Opens on ${longDay(e.mark_from)}` : m?.data.done ? m.data.paper ? 'Marked on paper' : m.data.editing ? 'Marked. Changes not finished' : 'Marked' : m ? 'Started' : 'Not marked yet';
+          const m = marksFor(e.key)[0];
+          const state = m?.data.done ? m.data.paper ? 'Marked on paper' : m.data.editing ? 'Marked. Changes not finished' : 'Marked' : m ? 'Started' : 'Not marked yet';
           const body = <><span>{e.title}<br /><small>{BOOK[e.book].title}</small></span><span className="muted">{state}</span></>;
-          return <li key={e.key}>{open ? <a className={`rowbtn ${e.book}`} href={href('mark', e.key)}>{body}</a> : <div className={`rowbtn shut ${e.book}`}>{body}</div>}</li>;
+          return <li key={e.key}><a className={`rowbtn ${e.book}`} href={href('mark', e.key)}>{body}</a></li>;
         })}
-        {extras.map(m => <li key={m.id}><a className="rowbtn" href={href('mark', m.data.essay)}><span>Another essay<br /><small>{longDay(m.data.made.slice(0, 10))}</small></span><span className="muted">{m.data.done ? m.data.editing ? 'Marked. Changes not finished' : 'Marked' : 'Started'}</span></a></li>)}
+        {extras.map((m, i) => <li key={m.id}><a className="rowbtn" href={href('mark', m.data.essay)}><span>Another essay {extras.length > 1 ? `#${extras.length - i}` : ''}</span><span className="muted">{m.data.done ? m.data.editing ? 'Marked. Changes not finished' : 'Marked' : 'Started'}</span></a></li>)}
       </ul>
       <p><button type="button" className="btn" onClick={() => go('mark', `extra-${newId()}`)}>Mark another essay</button></p>
     </Page>
@@ -39,12 +37,11 @@ export function MarkList() {
 }
 
 export function MarkEssay({ essay }: { essay: string }) {
-  const s = useStore(), today = useToday(), e = s.pack?.essays.find(x => x.key === essay);
+  const s = useStore(), e = s.pack?.essays.find(x => x.key === essay);
   if (!s.pack) return null;
   if (!e && !essay.startsWith('extra-')) return <Page title="No essay here"><p><a className="btn" href={href('mark')}>Back to your essays</a></p></Page>;
-  if (e && today < e.mark_from) return <Page title={e.title}><p className="note">You can mark this from {longDay(e.mark_from)}.</p><p><a className="btn" href={href('mark')}>Back to your essays</a></p></Page>;
   const list = marksFor(essay), rec = list.find(m => !m.data.paper) ?? null;
-  return rec?.data.done && !rec.data.editing ? <Summary rec={rec} title={e?.title ?? 'Another essay'} question={e?.question ?? null} book={e?.book} /> : <Form rec={rec} essay={essay} title={e?.title ?? 'Another essay'} />;
+  return rec?.data.done && !rec.data.editing ? <Summary rec={rec} title={e?.title ?? 'Another essay'} question={e?.question ?? null} book={e?.book} rehearsal={e?.rehearsal} /> : <Form rec={rec} essay={essay} title={e?.title ?? 'Another essay'} />;
 }
 
 function Form({ rec, essay, title }: { rec: Rec<MarkData> | null; essay: string; title: string }) {
@@ -89,10 +86,9 @@ function Form({ rec, essay, title }: { rec: Rec<MarkData> | null; essay: string;
   );
 }
 
-function Summary({ rec, title, question, book }: { rec: Rec<MarkData>; title: string; question: string | null; book?: 'begum' | 'tharoor' }) {
+function Summary({ rec, title, question, book, rehearsal }: { rec: Rec<MarkData>; title: string; question: string | null; book?: 'begum' | 'tharoor'; rehearsal?: boolean }) {
   const s = useStore(), m = rec.data, cs = s.pack!.marking.criteria;
   const last = s.all<MarkData>('mark').filter(x => x.data.done && x.data.made < m.made && x.data.targets.some(Boolean)).sort((a, b) => b.data.made.localeCompare(a.data.made))[0];
-  const isRehearsal = s.pack!.essays.find(e => e.key === m.essay)?.sat !== s.pack!.essays.find(e => e.key === m.essay)?.mark_from;
   return (
     <Page title={title}>
       <Label />
@@ -102,8 +98,8 @@ function Summary({ rec, title, question, book }: { rec: Rec<MarkData>; title: st
       {last && <><h2>Your targets last time</h2><ol className="muted">{last.data.targets.filter(Boolean).map((t, i) => <li key={i}>{t}</li>)}</ol></>}
       <div className="row">
         {question && <a className="btn main" href={href('lab', question)}>Read the notes on this question</a>}
-        {!question && book && <p className="muted">The notes on this question are in the paper pack{isRehearsal ? '' : ', in today’s essay notes'}.</p>}
-        {book && !isRehearsal && <a className="btn" href={href('lab', 'ways', book)}>Ways to argue about this book</a>}
+        {!question && book && <p className="muted">The notes on this question are in the paper pack{rehearsal ? '' : ', in the essay notes'}.</p>}
+        {book && !rehearsal && <a className="btn" href={href('lab', 'ways', book)}>Ways to argue about this book</a>}
         <button type="button" className="btn" onClick={() => s.set<MarkData>('mark', rec.id, { ...m, editing: true })}>Change my marks</button>
       </div>
     </Page>

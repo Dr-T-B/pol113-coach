@@ -1,5 +1,5 @@
 import { createContext, useContext, useEffect, useId, useRef, useState, type ReactNode } from 'react';
-import { useStore } from '../lib/store.ts';
+import { store, useStore } from '../lib/store.ts';
 import type { Book, Card } from '../lib/types.ts';
 
 export const BOOK: Record<Book, { short: string; title: string; author: string }> = {
@@ -8,7 +8,6 @@ export const BOOK: Record<Book, { short: string; title: string; author: string }
 };
 export const chapterName = (c: Pick<Card, 'chapter'>) => c.chapter === '0' ? 'Introduction' : `Chapter ${c.chapter}`;
 export const plural = (n: number, one: string, many = one + 's') => `${n} ${n === 1 ? one : many}`;
-export const hours = (m: number) => { const h = Math.floor(m / 60), r = m % 60; return h ? r ? `${h} h ${r} min` : `${h} h` : `${r} min`; };
 
 /** Shows **bold** text, and turns codes such as S1 into buttons that open the card. */
 export function Rich({ text, codes = false }: { text: string; codes?: boolean }) {
@@ -18,7 +17,9 @@ export function Rich({ text, codes = false }: { text: string; codes?: boolean })
     // A bracket or comma stays on the same line as the code beside it.
     part.split(/(\(?\b[A-Z]\d{1,2}\b[),.;:]*)/g).map((t, j) => {
       const m = j % 2 ? /^(\(?)([A-Z]\d{1,2})(.*)$/.exec(t) : null;
-      return m && pack?.cards.some(c => c.id === m[2]) ? <span key={`${i}.${j}`} className="nb">{m[1]}<button type="button" className="code" onClick={() => open(m[2]!)} aria-label={`Card ${m[2]}`}>{m[2]}</button>{m[3]}</span> : t;
+      if (!m || !pack?.cards.some(c => c.id === m[2])) return t;
+      const page = store.get<{ page: string }>('page', m[2]!)?.page?.trim();
+      return <span key={`${i}.${j}`} className="nb">{m[1]}<button type="button" className="code" onClick={() => open(m[2]!)} aria-label={`Card ${m[2]}`}>{m[2]}{page ? ` (p. ${page})` : ''}</button>{m[3]}</span>;
     }))}</>;
 }
 
@@ -74,6 +75,7 @@ export function CardAnswer({ card }: { card: Card }) {
       <p><b>Why it matters:</b> <Rich text={card.so_what} /></p>
       {card.quote && <p><b>Short quotation:</b> “{card.quote}”</p>}
       {card.caution && <p className="care"><b>Take care:</b> <Rich text={card.caution} /></p>}
+      {card.check_copy && <p className="care"><b>Check this one in your own copy.</b> Verify the wording and detail in your printed book.</p>}
       <p className="muted"><b>Speaking:</b> {card.speaker}{card.speaker_type !== 'author' && ` (${card.speaker_type})`}. <b>Section:</b> {card.section}</p>
       <PageBox id={card.id} />
     </div>

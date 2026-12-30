@@ -1,29 +1,27 @@
 import { useState } from 'react';
-import { countdown, longDay } from '../lib/rules.ts';
 import { href } from '../lib/route.ts';
 import { store, useStore } from '../lib/store.ts';
 import type { Debate, PracticeData, Task } from '../lib/types.ts';
-import { useNow, useToday } from '../lib/useNow.ts';
 import { BOOK, BookSwitch, Choice, Field, NotYet, Page, Rich, useBook } from '../ui/bits.tsx';
 
 const stateOf = (id: string) => store.get<PracticeData>('practice', id);
 
 export function Practice() {
-  const { pack } = useStore(), today = useToday(), [book, setBook] = useBook();
+  const { pack } = useStore(), [book, setBook] = useBook();
   if (!pack) return null;
   if (!pack.more) return <NotYet title="Practice" />;
   const list = (items: (Debate | Task)[], sub: (x: any) => string) => <ul className="list">{items.filter(x => x.book === book).map(x => {
     const s = stateOf(x.id);
-    return <li key={x.id}><a className={`rowbtn ${x.book}`} href={href('practice', x.id)}><span>{x.title}<br /><small>{sub(x)}</small></span><span className="muted">{s?.done ? 'Done' : s ? 'Started' : x.from > today ? `Uses ${longDay(x.from).split(' ')[0]}’s chapters` : ''}</span></a></li>;
+    return <li key={x.id}><a className={`rowbtn ${x.book}`} href={href('practice', x.id)}><span>{x.title}<br /><small>{sub(x)}</small></span><span className="muted">{s?.done ? 'Done' : s ? 'Started' : ''}</span></a></li>;
   })}</ul>;
   return (
-    <Page title="Practice" intro="Extra practice, for when you have time to spare. The day’s plan comes first.">
+    <Page title="Practice" intro="Extra practice for debates and writing skills.">
       <BookSwitch value={book} onChange={setBook} />
       <h2>Debates</h2>
       <p>Read both sides, then decide. There is no right answer.</p>
       {list(pack.more.debates, (d: Debate) => d.question)}
       <h2>Writing tasks</h2>
-      <p>Ten minutes each, by hand. Each one fixes one problem.</p>
+      <p>By hand. Each one fixes one problem.</p>
       {list(pack.more.tasks, (t: Task) => `Helps with ${t.helps.toLowerCase()}`)}
     </Page>
   );
@@ -61,22 +59,20 @@ function DebatePage({ d }: { d: Debate }) {
 }
 function TaskPage({ t }: { t: Task }) {
   useStore();
-  const s = stateOf(t.id), now = useNow(250), left = s?.started ? s.started + t.minutes * 60_000 - now : 0;
+  const s = stateOf(t.id);
   const checks = t.check.map((_, i) => s?.checks?.[i] ?? false);
   return (
     <Page title={t.title}>
-      <p className={`facts ${t.book}`}>{BOOK[t.book].title} <span className="mins">[{t.minutes}<span className="sr"> minutes</span>]</span></p>
+      <p className={`facts ${t.book}`}>{BOOK[t.book].title}</p>
       <p><b>Question:</b> {t.question}</p>
       <p><b>Start with:</b> <Rich text={t.start_with} codes /></p>
       <ol>{t.steps.map(x => <li key={x}><Rich text={x} codes /></li>)}</ol>
       <p className="muted">Cards: <Rich text={t.cards.join(', ')} codes /></p>
-      {!s?.started ? <button type="button" className="btn main wide" onClick={() => put(t.id, { started: Date.now() })}>Start {t.minutes} minutes</button>
-        : !s.written ? <><p className={`timer ${left <= 0 ? 'over' : ''}`} role="timer" aria-label="Time left">{left > 0 ? countdown(left) : 'Time'}</p><button type="button" className="btn main wide" onClick={() => put(t.id, { written: true })}>I’ve written it. Check it</button></>
-          : <><h2>Check it yourself</h2>
-            <ul className="checks">{t.check.map((c, i) => <li key={c}><label><input type="checkbox" checked={checks[i]} onChange={e => put(t.id, { checks: checks.map((x, j) => j === i ? e.target.checked : x) })} /><span><Rich text={c} /></span></label></li>)}</ul>
-            {s.done ? <><p className="note">Done.</p><div className="row"><button type="button" className="btn" onClick={() => put(t.id, { started: undefined, written: false, checks: [], done: false })}>Do it again</button><a className="btn main" href={href('practice')}>Back to Practice</a></div></>
-              : <button type="button" className="btn main wide" onClick={() => put(t.id, { done: true })}>Finish</button>}</>}
-      {!s?.started && <Back />}
+      {!s?.written ? <><button type="button" className="btn main wide" onClick={() => put(t.id, { written: true })}>I’ve written it. Check it</button><Back /></>
+        : <><h2>Check it yourself</h2>
+          <ul className="checks">{t.check.map((c, i) => <li key={c}><label><input type="checkbox" checked={checks[i]} onChange={e => put(t.id, { checks: checks.map((x, j) => j === i ? e.target.checked : x) })} /><span><Rich text={c} /></span></label></li>)}</ul>
+          {s.done ? <><p className="note">Done.</p><div className="row"><button type="button" className="btn" onClick={() => put(t.id, { written: false, checks: [], done: false })}>Do it again</button><a className="btn main" href={href('practice')}>Back to Practice</a></div></>
+            : <button type="button" className="btn main wide" onClick={() => put(t.id, { done: true })}>Finish</button>}</>}
     </Page>
   );
 }
